@@ -1,0 +1,20 @@
+{
+  "r:斗": { "meanings": ["dipper"], "meaning": "A ladle with a long handle, for dipping." },
+  "r:青": { "meanings": ["azure"], "meaning": "Grass-green sprouts over a moon, in the clear blue before dawn." },
+  "r:色": { "meanings": ["hue"], "meaning": "A person stooping over a wrapped paint pot: dabbing a hue." },
+  "r:巴": { "meanings": ["coil"], "meaning": "A snake coiled up in a spiral." },
+  "r:走": { "meanings": ["runner"], "meaning": "A person on the ground with long strides: a runner." },
+  "r:肉": { "meanings": ["flesh"], "meaning": "A slab of meat hanging from a hook, with two people-shaped ribs." },
+  "r:弓": { "meanings": ["bow"], "meaning": "An archer's bow, string drawn back." },
+  "r:也": { "meanings": ["snake"], "meaning": "A snake with a hooked head sliding along the ground." },
+
+  "k:図": { "meanings": ["diagram", "map", "plan"], "asked": "on", "meaning": "A dipper inside a cage: a plan drawn on paper.", "reading": "ZOO (ず): a map of the ZOO." },
+  "k:青": { "meanings": ["blue", "green"], "asked": "kun", "meaning": "The azure radical alone: the blue-green before sunrise.", "reading": "AH-OH (あお): 'ah, oh!' the blue sky." },
+  "k:色": { "meanings": ["color"], "asked": "kun", "meaning": "The hue radical alone: a stooping painter with a coiled brush.", "reading": "EE-ROH (いろ): 'eero' — the rainbow color." },
+  "k:走": { "meanings": ["run"], "asked": "kun", "meaning": "The runner radical alone: long strides.", "reading": "HAH-SHEE (はし): the HASHI (chopsticks) race as I run." },
+  "k:肉": { "meanings": ["meat"], "asked": "on", "meaning": "The flesh radical: meat on a hook.", "reading": "KNEE-KOO (にく): the NICK-oo cooks meat." },
+  "k:弟": { "meanings": ["younger brother"], "asked": "kun", "meaning": "A pole and a slash with a bow: the little brother tagging along behind.", "reading": "OH-TOH-TOH (おとうと): 'oh, toe-toe!' little bro stubs his toes." },
+  "k:兄": { "meanings": ["older brother"], "asked": "kun", "meaning": "A mouth on stilts: the big brother, taller, who gives the orders.", "reading": "AH-NEE (あに): 'ah, knee!' big bro hurt his knee." },
+  "k:地": { "meanings": ["ground", "earth"], "asked": "on", "meaning": "The soil beside a snake: the ground is where snakes slither.", "reading": "CHEE (ち): CHEESE on the ground." },
+  "k:明": { "meanings": ["bright", "light"], "asked": "on", "meaning": "Sun and moon together: bright.", "reading": "MAY (めい): MAY the light be with you." }
+}

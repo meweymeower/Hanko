@@ -1,0 +1,18 @@
+{
+  "r:長": { "meanings": ["long hair"], "meaning": "A tall figure with long hair streaming down to the ground." },
+  "r:夂": { "meanings": ["dragging foot"], "meaning": "A foot dragging behind, slow and tired." },
+  "r:幺": { "meanings": ["thread"], "meaning": "A twisted little thread, coiled twice." },
+  "r:刂": { "meanings": ["knife"], "meaning": "A knife standing upright: blade on the right, handle on the left." },
+  "r:食": { "meanings": ["meal"], "meaning": "A lid over a bowl of food, ready to be eaten." },
+  "r:寸": { "meanings": ["inch"], "meaning": "A hand with a tiny mark showing exactly one inch." },
+  "r:高": { "meanings": ["tower"], "meaning": "A tall tower with a lid, a window and a doorway." },
+
+  "k:長": { "meanings": ["long", "leader"], "asked": "on", "meaning": "The long hair radical: someone old and wise whose hair grew long. A leader.", "reading": "CHOW (ちょう): the leader says 'chow down'." },
+  "k:後": { "meanings": ["after", "behind", "later"], "asked": "on", "meaning": "A step, a thread and a dragging foot: the one who lags behind comes after.", "reading": "GO (ご): go on, I'll come later." },
+  "k:前": { "meanings": ["in front", "before"], "asked": "on", "meaning": "A moon and twin flags over a knife: cut the ribbon at the front.", "reading": "ZEN (ぜん): a ZEN master sits in front." },
+  "k:東": { "meanings": ["east"], "asked": "on", "meaning": "The sun caught in the branches of a tree: the sun rises in the east.", "reading": "TOE (とう): your toe points east." },
+  "k:食": { "meanings": ["eat", "food"], "asked": "kun", "meaning": "The meal radical: a lidded bowl of food, time to eat.", "reading": "TAH-BEH (た): 'tah-dah!' dinner is served, let's eat." },
+  "k:南": { "meanings": ["south"], "asked": "on", "meaning": "A shield, a cross and twin flags in a frame: a house facing the warm south.", "reading": "NAN (なん): grandma NAN lives in the south." },
+  "k:時": { "meanings": ["time", "hour"], "asked": "on", "meaning": "The sun above the ground, measured in inches: telling the time.", "reading": "JEE (じ): 'gee, what time is it?'" },
+  "k:高": { "meanings": ["tall", "high", "expensive"], "asked": "kun", "meaning": "The tower radical: tall, high, and costly to build.", "reading": "TAH-KAH (たか): the TAKA (hawk) flies high." }
+}

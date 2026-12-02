@@ -18,6 +18,7 @@ for l in range(1, lv + 1):
         if key.startswith("r:") and a.get("meanings"):
             names.setdefault(key[2:], a["meanings"][0])
 
+cues = {c["kana"]: c for c in json.load(open("content/sound-cues.json"))} if os.path.exists("content/sound-cues.json") else {}
 seen = set(); out = None
 for p in plan:
     new = []
@@ -34,6 +35,10 @@ for p in plan:
             cur = mnem[lv].get(f"k:{ch}", {})
             if "meanings" in cur: k["current_meanings"] = cur["meanings"]
             if "asked" in cur: k["current_asked"] = cur["asked"]
+            asked = cur.get("asked") or k["default_asked"]
+            if src[ch][asked]:
+                k["asked_reading"] = src[ch][asked][0]
+                if k["asked_reading"] in cues: k["cue"] = cues[k["asked_reading"]]
             return k
         out = {"level": lv,
                "radicals": [{"key": f"r:{c}", "also_a_kanji_meaning": src[c]["meanings"][:2] if c in src else None,

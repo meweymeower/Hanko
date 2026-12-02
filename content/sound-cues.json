@@ -1,0 +1,1682 @@
+[
+{
+"kana": "こう",
+"say": "KOH",
+"cue": "a sports coach with a whistle",
+"name": "coach"
+},
+{
+"kana": "しょう",
+"say": "SHOH",
+"cue": "a shogun in ornate armor",
+"name": "shogun"
+},
+{
+"kana": "かん",
+"say": "KAHN",
+"cue": "a dented tin can",
+"name": "tin can"
+},
+{
+"kana": "き",
+"say": "KEE",
+"cue": "a big brass key",
+"name": "key"
+},
+{
+"kana": "し",
+"say": "SHEE",
+"cue": "a fluffy woolly sheep",
+"name": "sheep"
+},
+{
+"kana": "そう",
+"say": "SOH",
+"cue": "a squashy living-room sofa",
+"name": "sofa"
+},
+{
+"kana": "か",
+"say": "KAH",
+"cue": "a small red car",
+"name": "car"
+},
+{
+"kana": "とう",
+"say": "TOH",
+"cue": "a tall carved totem pole",
+"name": "totem pole"
+},
+{
+"kana": "けい",
+"say": "KAY",
+"cue": "a flowing superhero cape",
+"name": "cape"
+},
+{
+"kana": "せい",
+"say": "SAY",
+"cue": "a sailboat with a white sail",
+"name": "sailboat"
+},
+{
+"kana": "ちょう",
+"say": "CHOH",
+"cue": "a thick bar of chocolate",
+"name": "chocolate"
+},
+{
+"kana": "けん",
+"say": "KEN",
+"cue": "a dog kennel with a roof",
+"name": "kennel"
+},
+{
+"kana": "しん",
+"say": "SHIN",
+"cue": "a padded shin guard",
+"name": "shin guard"
+},
+{
+"kana": "ほう",
+"say": "HOH",
+"cue": "a long garden hoe",
+"name": "hoe"
+},
+{
+"kana": "よう",
+"say": "YOH",
+"cue": "a spinning yo-yo on a string",
+"name": "yo-yo"
+},
+{
+"kana": "きょう",
+"say": "KYOH",
+"cue": "an old brass keyhole in a door",
+"name": "keyhole"
+},
+{
+"kana": "ぼう",
+"say": "BOH",
+"cue": "a spotted bowtie",
+"name": "bowtie"
+},
+{
+"kana": "せん",
+"say": "SEN",
+"cue": "a centipede with many legs",
+"name": "centipede"
+},
+{
+"kana": "ゆう",
+"say": "YOO",
+"cue": "a white unicorn with one horn",
+"name": "unicorn"
+},
+{
+"kana": "じょう",
+"say": "JOH",
+"cue": "a baby kangaroo in a pouch",
+"name": "joey"
+},
+{
+"kana": "きゅう",
+"say": "KYOO",
+"cue": "a big ice cube",
+"name": "cube"
+},
+{
+"kana": "りょう",
+"say": "RYOH",
+"cue": "a stretchy dancer's leotard",
+"name": "leotard"
+},
+{
+"kana": "さい",
+"say": "SAH-EE",
+"cue": "a wooden signpost with arrows",
+"name": "signpost"
+},
+{
+"kana": "い",
+"say": "EE",
+"cue": "a slippery electric eel",
+"name": "eel"
+},
+{
+"kana": "てい",
+"say": "TAY",
+"cue": "a roll of sticky tape",
+"name": "tape"
+},
+{
+"kana": "ひ",
+"say": "HEE",
+"cue": "a shoe with a high heel",
+"name": "heel"
+},
+{
+"kana": "ふ",
+"say": "FOO",
+"cue": "a foosball table with spinning rods",
+"name": "foosball"
+},
+{
+"kana": "かい",
+"say": "KAH-EE",
+"cue": "a diamond kite on a string",
+"name": "kite"
+},
+{
+"kana": "しゅう",
+"say": "SHOO",
+"cue": "a muddy boot-like shoe",
+"name": "shoe"
+},
+{
+"kana": "はん",
+"say": "HAHN",
+"cue": "a big slab of ham",
+"name": "ham"
+},
+{
+"kana": "れい",
+"say": "RAY",
+"cue": "a garden rake full of leaves",
+"name": "rake"
+},
+{
+"kana": "えん",
+"say": "EN",
+"cue": "a sealed paper envelope",
+"name": "envelope"
+},
+{
+"kana": "こ",
+"say": "KO",
+"cue": "a silver cod fish",
+"name": "cod"
+},
+{
+"kana": "きん",
+"say": "KIN",
+"cue": "a king with a gold crown",
+"name": "king"
+},
+{
+"kana": "かく",
+"say": "KAH-KOO",
+"cue": "a spiky potted cactus",
+"name": "cactus"
+},
+{
+"kana": "すい",
+"say": "SOO-EE",
+"cue": "a street sweeper with a broom",
+"name": "sweeper"
+},
+{
+"kana": "じ",
+"say": "JEE",
+"cue": "a pair of blue jeans",
+"name": "jeans"
+},
+{
+"kana": "ご",
+"say": "GO",
+"cue": "a turkey gobbler fanning its tail",
+"name": "gobbler"
+},
+{
+"kana": "たい",
+"say": "TAH-EE",
+"cue": "a striped tiger",
+"name": "tiger"
+},
+{
+"kana": "せき",
+"say": "SEH-KEE",
+"cue": "a sketchbook with a pencil",
+"name": "sketchbook"
+},
+{
+"kana": "じゅん",
+"say": "JOON",
+"cue": "a shiny green junebug",
+"name": "junebug"
+},
+{
+"kana": "さん",
+"say": "SAHN",
+"cue": "a leather sandal with straps",
+"name": "sandal"
+},
+{
+"kana": "げん",
+"say": "GEN",
+"cue": "a rumbling portable generator",
+"name": "generator"
+},
+{
+"kana": "おう",
+"say": "OH",
+"cue": "a long black oboe",
+"name": "oboe"
+},
+{
+"kana": "ぎ",
+"say": "GEE",
+"cue": "a big metal cog gear",
+"name": "gear"
+},
+{
+"kana": "ちゅう",
+"say": "CHOO",
+"cue": "a puffing choo-choo steam train",
+"name": "choo-choo"
+},
+{
+"kana": "しゃ",
+"say": "SHAH",
+"cue": "a grey shark with a fin",
+"name": "shark"
+},
+{
+"kana": "り",
+"say": "REE",
+"cue": "a fishing reel with line",
+"name": "reel"
+},
+{
+"kana": "えい",
+"say": "AY",
+"cue": "a flour-dusted kitchen apron",
+"name": "apron"
+},
+{
+"kana": "へい",
+"say": "HAY",
+"cue": "a tall golden haystack",
+"name": "haystack"
+},
+{
+"kana": "たん",
+"say": "TAN",
+"cue": "a peeled juicy tangerine",
+"name": "tangerine"
+},
+{
+"kana": "さ",
+"say": "SAH",
+"cue": "a hanging salami sausage",
+"name": "salami"
+},
+{
+"kana": "がい",
+"say": "GAH-EE",
+"cue": "a guide dog in a harness",
+"name": "guide dog"
+},
+{
+"kana": "じゅう",
+"say": "JOO",
+"cue": "a sparkling green jewel",
+"name": "jewel"
+},
+{
+"kana": "こん",
+"say": "KON",
+"cue": "a spiral conch shell",
+"name": "conch"
+},
+{
+"kana": "しゅ",
+"say": "SHU",
+"cue": "a feathered badminton shuttlecock",
+"name": "shuttlecock"
+},
+{
+"kana": "きょ",
+"say": "KYO",
+"cue": "a small street kiosk with a window",
+"name": "kiosk"
+},
+{
+"kana": "どう",
+"say": "DOH",
+"cue": "a lump of sticky dough",
+"name": "dough"
+},
+{
+"kana": "ち",
+"say": "CHEE",
+"cue": "a wedge of holey cheese",
+"name": "cheese"
+},
+{
+"kana": "いん",
+"say": "EEN",
+"cue": "a glass inkwell with a quill",
+"name": "inkwell"
+},
+{
+"kana": "はい",
+"say": "HAH-EE",
+"cue": "a buzzing beehive",
+"name": "hive"
+},
+{
+"kana": "そ",
+"say": "SO",
+"cue": "a black-and-white soccer ball",
+"name": "soccer ball"
+},
+{
+"kana": "せつ",
+"say": "SEH-TSOO",
+"cue": "a red Irish setter dog",
+"name": "setter"
+},
+{
+"kana": "ふく",
+"say": "FOO-KOO",
+"cue": "a whale's tail fluke",
+"name": "fluke"
+},
+{
+"kana": "しょ",
+"say": "SHO",
+"cue": "a tiny corner shop with an awning",
+"name": "shop"
+},
+{
+"kana": "ろう",
+"say": "ROH",
+"cue": "a thick coil of rope",
+"name": "rope"
+},
+{
+"kana": "たく",
+"say": "TAH-KOO",
+"cue": "a crunchy folded taco",
+"name": "taco"
+},
+{
+"kana": "りん",
+"say": "RIN",
+"cue": "a gold ring with a gem",
+"name": "ring"
+},
+{
+"kana": "じん",
+"say": "JIN",
+"cue": "a silver jingle bell",
+"name": "jingle bell"
+},
+{
+"kana": "かつ",
+"say": "KAH-TSOO",
+"cue": "a tabby cat on a cushion",
+"name": "cat"
+},
+{
+"kana": "だん",
+"say": "DAHN",
+"cue": "a fluffy dandelion puffball",
+"name": "dandelion"
+},
+{
+"kana": "そく",
+"say": "SOH-KOO",
+"cue": "a kick scooter with two wheels",
+"name": "scooter"
+},
+{
+"kana": "と",
+"say": "TO",
+"cue": "a wooden spinning top",
+"name": "top"
+},
+{
+"kana": "さつ",
+"say": "SAH-TSOO",
+"cue": "a little satsuma orange",
+"name": "satsuma"
+},
+{
+"kana": "さく",
+"say": "SAH-KOO",
+"cue": "a curved brass saxophone",
+"name": "saxophone"
+},
+{
+"kana": "らん",
+"say": "RAHN",
+"cue": "a rancher in a wide hat",
+"name": "rancher"
+},
+{
+"kana": "しゅん",
+"say": "SHOON",
+"cue": "a schooner with tall white sails",
+"name": "schooner"
+},
+{
+"kana": "ぼく",
+"say": "BOH-KOO",
+"cue": "a thick hardback book",
+"name": "book"
+},
+{
+"kana": "てん",
+"say": "TEN",
+"cue": "a striped camping tent",
+"name": "tent"
+},
+{
+"kana": "めい",
+"say": "MAY",
+"cue": "a red roadside mailbox",
+"name": "mailbox"
+},
+{
+"kana": "ぜん",
+"say": "ZEN",
+"cue": "a tray of raked sand and stones",
+"name": "zen garden"
+},
+{
+"kana": "く",
+"say": "KOO",
+"cue": "a cuckoo popping out of a clock",
+"name": "cuckoo"
+},
+{
+"kana": "しつ",
+"say": "SHEE-TSOO",
+"cue": "a fluffy shih tzu dog",
+"name": "shih tzu"
+},
+{
+"kana": "や",
+"say": "YAH",
+"cue": "a wooden yardstick",
+"name": "yardstick"
+},
+{
+"kana": "ゆ",
+"say": "YU",
+"cue": "a chocolate yule log cake",
+"name": "yule log"
+},
+{
+"kana": "じょ",
+"say": "JO",
+"cue": "a jogger in running shoes",
+"name": "jogger"
+},
+{
+"kana": "ひょう",
+"say": "HYOH",
+"cue": "a wide-mouthed hippo",
+"name": "hippo"
+},
+{
+"kana": "は",
+"say": "HAH",
+"cue": "a rope hammock between trees",
+"name": "hammock"
+},
+{
+"kana": "りゅう",
+"say": "RYOO",
+"cue": "a rooster crowing on a fence",
+"name": "rooster"
+},
+{
+"kana": "れん",
+"say": "REN",
+"cue": "a heavy steel wrench",
+"name": "wrench"
+},
+{
+"kana": "ぞう",
+"say": "ZOH",
+"cue": "a round zodiac wheel of signs",
+"name": "zodiac"
+},
+{
+"kana": "しょく",
+"say": "SHOH-KOO",
+"cue": "a glass showcase in a museum",
+"name": "showcase"
+},
+{
+"kana": "ほ",
+"say": "HO",
+"cue": "a hopping grasshopper",
+"name": "hopper"
+},
+{
+"kana": "ばい",
+"say": "BAH-EE",
+"cue": "a bicycle with a basket",
+"name": "bicycle"
+},
+{
+"kana": "ふん",
+"say": "FOON",
+"cue": "a metal funnel in a bottle",
+"name": "funnel"
+},
+{
+"kana": "ちん",
+"say": "CHIN",
+"cue": "a fluffy grey chinchilla",
+"name": "chinchilla"
+},
+{
+"kana": "よ",
+"say": "YO",
+"cue": "a mountain yodeler with horn",
+"name": "yodeler"
+},
+{
+"kana": "が",
+"say": "GAH",
+"cue": "a pink-fleshed guava fruit",
+"name": "guava"
+},
+{
+"kana": "う",
+"say": "OO",
+"cue": "a small four-string ukulele",
+"name": "ukulele"
+},
+{
+"kana": "とく",
+"say": "TOH-KOO",
+"cue": "a toucan with a huge beak",
+"name": "toucan"
+},
+{
+"kana": "えき",
+"say": "EH-KEE",
+"cue": "a glowing green exit sign",
+"name": "exit sign"
+},
+{
+"kana": "やく",
+"say": "YAH-KOO",
+"cue": "a shaggy mountain yak",
+"name": "yak"
+},
+{
+"kana": "へん",
+"say": "HEN",
+"cue": "a brown hen laying eggs",
+"name": "hen"
+},
+{
+"kana": "しゅく",
+"say": "SHOO-KOO",
+"cue": "a husked ear of corn",
+"name": "shucked corn"
+},
+{
+"kana": "のう",
+"say": "NOH",
+"cue": "a garden gnome with a pointy hat",
+"name": "gnome"
+},
+{
+"kana": "てき",
+"say": "TEH-KEE",
+"cue": "a torn paper ticket",
+"name": "ticket"
+},
+{
+"kana": "はく",
+"say": "HAH-KOO",
+"cue": "a metal-frame hacksaw",
+"name": "hacksaw"
+},
+{
+"kana": "もう",
+"say": "MOH",
+"cue": "a small digging mole",
+"name": "mole"
+},
+{
+"kana": "だい",
+"say": "DAH-EE",
+"cue": "a pair of white dice",
+"name": "dice"
+},
+{
+"kana": "ど",
+"say": "DO",
+"cue": "a wooden dock on a lake",
+"name": "dock"
+},
+{
+"kana": "ねん",
+"say": "NEN",
+"cue": "a fishing net",
+"name": "net"
+},
+{
+"kana": "でん",
+"say": "DEN",
+"cue": "a dentist with a mirror",
+"name": "dentist"
+},
+{
+"kana": "ぎょう",
+"say": "GYOH",
+"cue": "a pan-fried gyoza dumpling",
+"name": "gyoza"
+},
+{
+"kana": "びょう",
+"say": "BYOH",
+"cue": "a red floating buoy",
+"name": "buoy"
+},
+{
+"kana": "ぞく",
+"say": "ZOH-KOO",
+"cue": "a long green zucchini",
+"name": "zucchini"
+},
+{
+"kana": "ひん",
+"say": "HEEN",
+"cue": "a squeaky door hinge",
+"name": "hinge"
+},
+{
+"kana": "ごう",
+"say": "GOH",
+"cue": "a goat with curved horns",
+"name": "goat"
+},
+{
+"kana": "けつ",
+"say": "KEH-TSOO",
+"cue": "a squeezy ketchup bottle",
+"name": "ketchup"
+},
+{
+"kana": "すう",
+"say": "SOO",
+"cue": "a steaming bowl of soup",
+"name": "soup"
+},
+{
+"kana": "び",
+"say": "BEE",
+"cue": "a fuzzy striped bee",
+"name": "bee"
+},
+{
+"kana": "ろ",
+"say": "RO",
+"cue": "a clanking tin robot",
+"name": "robot"
+},
+{
+"kana": "そん",
+"say": "SON",
+"cue": "a stone sundial in a garden",
+"name": "sundial"
+},
+{
+"kana": "こく",
+"say": "KOH-KOO",
+"cue": "a chocolate chip cookie",
+"name": "cookie"
+},
+{
+"kana": "ざい",
+"say": "ZAH-EE",
+"cue": "a rainbow-colored xylophone",
+"name": "xylophone"
+},
+{
+"kana": "よく",
+"say": "YOH-KOO",
+"cue": "a cup of fruit yogurt",
+"name": "yogurt"
+},
+{
+"kana": "ぼ",
+"say": "BO",
+"cue": "a spotted bobcat on a log",
+"name": "bobcat"
+},
+{
+"kana": "てつ",
+"say": "TEH-TSOO",
+"cue": "a heavy school textbook",
+"name": "textbook"
+},
+{
+"kana": "しゃく",
+"say": "SHAH-KOO",
+"cue": "a tumbledown wooden shack",
+"name": "shack"
+},
+{
+"kana": "ろく",
+"say": "ROH-KOO",
+"cue": "a big grey boulder",
+"name": "rock"
+},
+{
+"kana": "まん",
+"say": "MAHN",
+"cue": "a ripe orange mango",
+"name": "mango"
+},
+{
+"kana": "がく",
+"say": "GAH-KOO",
+"cue": "a stone gargoyle on a roof",
+"name": "gargoyle"
+},
+{
+"kana": "らい",
+"say": "RAH-EE",
+"cue": "a grey rhino with a horn",
+"name": "rhino"
+},
+{
+"kana": "なん",
+"say": "NAHN",
+"cue": "a puffy round naan bread",
+"name": "naan"
+},
+{
+"kana": "きょく",
+"say": "KYOH-KOO",
+"cue": "a mug of hot cocoa",
+"name": "cocoa"
+},
+{
+"kana": "ばん",
+"say": "BAHN",
+"cue": "a banjo with a round body",
+"name": "banjo"
+},
+{
+"kana": "くん",
+"say": "KOON",
+"cue": "a silky cocoon on a twig",
+"name": "cocoon"
+},
+{
+"kana": "ぶ",
+"say": "BOO",
+"cue": "a curved wooden boomerang",
+"name": "boomerang"
+},
+{
+"kana": "がん",
+"say": "GAHN",
+"cue": "a big brass gong",
+"name": "gong"
+},
+{
+"kana": "れつ",
+"say": "REH-TSOO",
+"cue": "a crisp head of lettuce",
+"name": "lettuce"
+},
+{
+"kana": "む",
+"say": "MOO",
+"cue": "a moose with wide antlers",
+"name": "moose"
+},
+{
+"kana": "にん",
+"say": "NEEN",
+"cue": "a white bowling ninepin",
+"name": "ninepin"
+},
+{
+"kana": "ばつ",
+"say": "BAH-TSOO",
+"cue": "a flapping bat in a cave",
+"name": "bat"
+},
+{
+"kana": "えつ",
+"say": "EH-TSOO",
+"cue": "a speckled egg in a cup",
+"name": "egg"
+},
+{
+"kana": "ちく",
+"say": "CHEE-KOO",
+"cue": "a fluffy yellow chick",
+"name": "chick"
+},
+{
+"kana": "ま",
+"say": "MAH",
+"cue": "a glass marble with swirls",
+"name": "marble"
+},
+{
+"kana": "だ",
+"say": "DAH",
+"cue": "a rag doll with button eyes",
+"name": "doll"
+},
+{
+"kana": "じゅ",
+"say": "JU",
+"cue": "a clay water jug",
+"name": "jug"
+},
+{
+"kana": "に",
+"say": "NEE",
+"cue": "a bandaged knee",
+"name": "knee"
+},
+{
+"kana": "ほん",
+"say": "HON",
+"cue": "a loud brass horn",
+"name": "horn"
+},
+{
+"kana": "まい",
+"say": "MAH-EE",
+"cue": "a pair of tiny mice",
+"name": "mice"
+},
+{
+"kana": "はな",
+"say": "HAH-NAH",
+"cue": "a wire coat hanger",
+"name": "hanger"
+},
+{
+"kana": "りつ",
+"say": "REE-TSOO",
+"cue": "a green holiday wreath",
+"name": "wreath"
+},
+{
+"kana": "はし",
+"say": "HAH-SHEE",
+"cue": "a plate of crispy hash browns",
+"name": "hash browns"
+},
+{
+"kana": "あつ",
+"say": "AH-TSOO",
+"cue": "a dusty attic with boxes",
+"name": "attic"
+},
+{
+"kana": "の",
+"say": "NO",
+"cue": "a tight knot in a rope",
+"name": "knot"
+},
+{
+"kana": "あく",
+"say": "AH-KOO",
+"cue": "an acrobat on a tightrope",
+"name": "acrobat"
+},
+{
+"kana": "べん",
+"say": "BEN",
+"cue": "a wooden park bench",
+"name": "bench"
+},
+{
+"kana": "もん",
+"say": "MON",
+"cue": "a gold-rimmed monocle",
+"name": "monocle"
+},
+{
+"kana": "つ",
+"say": "TSOO",
+"cue": "a gleaming white tooth",
+"name": "tooth"
+},
+{
+"kana": "まつ",
+"say": "MAH-TSOO",
+"cue": "a rolled-up yoga mat",
+"name": "mat"
+},
+{
+"kana": "み",
+"say": "MEE",
+"cue": "a meerkat standing on watch",
+"name": "meerkat"
+},
+{
+"kana": "きゃく",
+"say": "KYAH-KOO",
+"cue": "a bright yellow kayak",
+"name": "kayak"
+},
+{
+"kana": "ぐ",
+"say": "GOO",
+"cue": "a lumpy orange gourd",
+"name": "gourd"
+},
+{
+"kana": "らく",
+"say": "RAH-KOO",
+"cue": "a tennis racket",
+"name": "racket"
+},
+{
+"kana": "つい",
+"say": "TSOO-EE",
+"cue": "a pair of steel tweezers",
+"name": "tweezers"
+},
+{
+"kana": "あん",
+"say": "AHN",
+"cue": "a tiny ant carrying a crumb",
+"name": "ant"
+},
+{
+"kana": "めん",
+"say": "MEN",
+"cue": "a menu card in a restaurant",
+"name": "menu"
+},
+{
+"kana": "るい",
+"say": "ROO-EE",
+"cue": "a deep red ruby",
+"name": "ruby"
+},
+{
+"kana": "げい",
+"say": "GAY",
+"cue": "a creaky garden gate",
+"name": "gate"
+},
+{
+"kana": "ぐう",
+"say": "GOO-OO",
+"cue": "a honking white goose",
+"name": "goose"
+},
+{
+"kana": "おん",
+"say": "OHN",
+"cue": "a papery brown onion",
+"name": "onion"
+},
+{
+"kana": "ぐん",
+"say": "GOON",
+"cue": "a sugary gumdrop sweet",
+"name": "gumdrop"
+},
+{
+"kana": "げき",
+"say": "GEH-KEE",
+"cue": "a green gecko on a wall",
+"name": "gecko"
+},
+{
+"kana": "ちょ",
+"say": "CHO",
+"cue": "a single wooden chopstick",
+"name": "chopstick"
+},
+{
+"kana": "ばく",
+"say": "BAH-KOO",
+"cue": "a smoking backyard barbecue",
+"name": "barbecue"
+},
+{
+"kana": "とん",
+"say": "TON",
+"cue": "a pair of kitchen tongs",
+"name": "tongs"
+},
+{
+"kana": "へき",
+"say": "HEH-KEE",
+"cue": "a six-sided hex nut",
+"name": "hex nut"
+},
+{
+"kana": "ずい",
+"say": "ZOO-EE",
+"cue": "a squeegee wiping a window",
+"name": "squeegee"
+},
+{
+"kana": "いち",
+"say": "EE-CHEE",
+"cue": "a green inchworm on a leaf",
+"name": "inchworm"
+},
+{
+"kana": "にゅう",
+"say": "NYOO",
+"cue": "an orange-bellied newt",
+"name": "newt"
+},
+{
+"kana": "はち",
+"say": "HAH-CHEE",
+"cue": "a hatchling poking from its shell",
+"name": "hatchling"
+},
+{
+"kana": "かわ",
+"say": "KAH-WAH",
+"cue": "a spotted dairy cow",
+"name": "cow"
+},
+{
+"kana": "やす",
+"say": "YAH-SOO",
+"cue": "a white sailing yacht",
+"name": "yacht"
+},
+{
+"kana": "ぶん",
+"say": "BOON",
+"cue": "a baboon with a red face",
+"name": "baboon"
+},
+{
+"kana": "ひろ",
+"say": "HEE-RO",
+"cue": "a tall grey heron by water",
+"name": "heron"
+},
+{
+"kana": "つう",
+"say": "TSOO",
+"cue": "a huge coiled brass tuba",
+"name": "tuba"
+},
+{
+"kana": "あさ",
+"say": "AH-SAH",
+"cue": "a bunch of asparagus spears",
+"name": "asparagus"
+},
+{
+"kana": "はつ",
+"say": "HAH-TSOO",
+"cue": "a floppy sun hat",
+"name": "hat"
+},
+{
+"kana": "ぎん",
+"say": "GIN",
+"cue": "a knobbly ginger root",
+"name": "ginger"
+},
+{
+"kana": "た",
+"say": "TAH",
+"cue": "a blue plastic tarp",
+"name": "tarp"
+},
+{
+"kana": "ちょく",
+"say": "CHOH-KOO",
+"cue": "a velvet neck choker",
+"name": "choker"
+},
+{
+"kana": "みん",
+"say": "MIN",
+"cue": "a tiny silver minnow",
+"name": "minnow"
+},
+{
+"kana": "わ",
+"say": "WAH",
+"cue": "a sizzling wok with a handle",
+"name": "wok"
+},
+{
+"kana": "さけ",
+"say": "SAH-KEH",
+"cue": "a red sockeye salmon leaping",
+"name": "sockeye"
+},
+{
+"kana": "いく",
+"say": "EE-KOO",
+"cue": "an eagle with spread wings",
+"name": "eagle"
+},
+{
+"kana": "じゅつ",
+"say": "JOO-TSOO",
+"cue": "a kitchen juicer with oranges",
+"name": "juicer"
+},
+{
+"kana": "ざん",
+"say": "ZAHN",
+"cue": "a long-toothed zander fish",
+"name": "zander"
+},
+{
+"kana": "しき",
+"say": "SHEE-KEE",
+"cue": "a pair of long skis",
+"name": "skis"
+},
+{
+"kana": "あい",
+"say": "EYE",
+"cue": "a wide-open eyeball",
+"name": "eyeball"
+},
+{
+"kana": "とつ",
+"say": "TOH-TSOO",
+"cue": "a canvas tote bag",
+"name": "tote bag"
+},
+{
+"kana": "ぜつ",
+"say": "ZEH-TSOO",
+"cue": "a fat silver zeppelin airship",
+"name": "zeppelin"
+},
+{
+"kana": "ふつ",
+"say": "FOO-TSOO",
+"cue": "a padded footstool",
+"name": "footstool"
+},
+{
+"kana": "ぎょ",
+"say": "GYO",
+"cue": "a spinning toy gyro",
+"name": "gyro"
+},
+{
+"kana": "おく",
+"say": "OH-KOO",
+"cue": "a huge oak tree with acorns",
+"name": "oak"
+},
+{
+"kana": "かた",
+"say": "KAH-TAH",
+"cue": "a fluffy ball of cotton",
+"name": "cotton"
+},
+{
+"kana": "そつ",
+"say": "SOH-TSOO",
+"cue": "a pinstriped business suit",
+"name": "suit"
+},
+{
+"kana": "どく",
+"say": "DOH-KOO",
+"cue": "a yellow rubber duck",
+"name": "duck"
+},
+{
+"kana": "きつ",
+"say": "KEE-TSOO",
+"cue": "a first-aid kit bag",
+"name": "kit bag"
+},
+{
+"kana": "れき",
+"say": "REH-KEE",
+"cue": "a black vinyl record",
+"name": "record"
+},
+{
+"kana": "わん",
+"say": "WAHN",
+"cue": "a sparkly magic wand",
+"name": "wand"
+},
+{
+"kana": "ひつ",
+"say": "HEE-TSOO",
+"cue": "a glowing electric heater",
+"name": "heater"
+},
+{
+"kana": "ぎゃく",
+"say": "GYAH-KOO",
+"cue": "a thin sandy jackal",
+"name": "jackal"
+},
+{
+"kana": "お",
+"say": "O",
+"cue": "an otter floating on its back",
+"name": "otter"
+},
+{
+"kana": "ふう",
+"say": "FOO-OO",
+"cue": "a fuse with a short wick",
+"name": "fuse"
+},
+{
+"kana": "どん",
+"say": "DON",
+"cue": "a donkey carrying baskets",
+"name": "donkey"
+},
+{
+"kana": "びん",
+"say": "BEEN",
+"cue": "a pair of binoculars",
+"name": "binoculars"
+},
+{
+"kana": "だつ",
+"say": "DAH-TSOO",
+"cue": "a round dartboard on a wall",
+"name": "dartboard"
+},
+{
+"kana": "も",
+"say": "MO",
+"cue": "a wet floor mop",
+"name": "mop"
+},
+{
+"kana": "くつ",
+"say": "KOO-TSOO",
+"cue": "a fork, knife and spoon set",
+"name": "cutlery"
+},
+{
+"kana": "じゅく",
+"say": "JOO-KOO",
+"cue": "a glowing retro jukebox",
+"name": "jukebox"
+},
+{
+"kana": "まく",
+"say": "MAH-KOO",
+"cue": "a red horseshoe magnet",
+"name": "magnet"
+},
+{
+"kana": "な",
+"say": "NAH",
+"cue": "a cheesy tortilla nacho chip",
+"name": "nacho"
+},
+{
+"kana": "だく",
+"say": "DAH-KOO",
+"cue": "a long sausage-shaped dachshund",
+"name": "dachshund"
+},
+{
+"kana": "りょ",
+"say": "RYO",
+"cue": "a small curved lyre harp",
+"name": "lyre"
+},
+{
+"kana": "ら",
+"say": "RAH",
+"cue": "a log raft on a river",
+"name": "raft"
+},
+{
+"kana": "ぼん",
+"say": "BON",
+"cue": "a frilly baby bonnet",
+"name": "bonnet"
+},
+{
+"kana": "じゃ",
+"say": "JAH",
+"cue": "a glass jar with a lid",
+"name": "jar"
+},
+{
+"kana": "ちつ",
+"say": "CHEE-TSOO",
+"cue": "a spotted cheetah sprinting",
+"name": "cheetah"
+},
+{
+"kana": "あ",
+"say": "AH",
+"cue": "an aardvark sniffing for ants",
+"name": "aardvark"
+},
+{
+"kana": "しち",
+"say": "SHEE-CHEE",
+"cue": "a brown shiitake mushroom",
+"name": "shiitake"
+},
+{
+"kana": "にち",
+"say": "NEE-CHEE",
+"cue": "a shiny nickel coin",
+"name": "nickel"
+},
+{
+"kana": "しゅつ",
+"say": "SHOO-TSOO",
+"cue": "a steep playground chute",
+"name": "chute"
+},
+{
+"kana": "げつ",
+"say": "GEH-TSOO",
+"cue": "a small jet plane",
+"name": "jet plane"
+},
+{
+"kana": "ひゃく",
+"say": "HYAH-KOO",
+"cue": "a purple hyacinth in a pot",
+"name": "hyacinth"
+},
+{
+"kana": "ず",
+"say": "ZOO",
+"cue": "a zookeeper with a bucket",
+"name": "zookeeper"
+},
+{
+"kana": "にく",
+"say": "NEE-KOO",
+"cue": "a tiny knickknack on a shelf",
+"name": "knickknack"
+},
+{
+"kana": "ちゃ",
+"say": "CHAH",
+"cue": "a black lump of charcoal",
+"name": "charcoal"
+},
+{
+"kana": "うん",
+"say": "OON",
+"cue": "a big open umbrella",
+"name": "umbrella"
+},
+{
+"kana": "べつ",
+"say": "BEH-TSOO",
+"cue": "a leather belt with buckle",
+"name": "belt"
+},
+{
+"kana": "ない",
+"say": "NAH-EE",
+"cue": "a glowing plug-in nightlight",
+"name": "nightlight"
+},
+{
+"kana": "じつ",
+"say": "JEE-TSOO",
+"cue": "a jigsaw puzzle with pieces",
+"name": "jigsaw"
+},
+{
+"kana": "ねつ",
+"say": "NEH-TSOO",
+"cue": "a twiggy bird nest",
+"name": "nest"
+},
+{
+"kana": "たつ",
+"say": "TAH-TSOO",
+"cue": "a wriggling black tadpole",
+"name": "tadpole"
+},
+{
+"kana": "ざ",
+"say": "ZAH",
+"cue": "a buzzing bug zapper",
+"name": "zapper"
+},
+{
+"kana": "じゃく",
+"say": "JAH-KOO",
+"cue": "a zip-up winter jacket",
+"name": "jacket"
+},
+{
+"kana": "ろん",
+"say": "RON",
+"cue": "a growling lawnmower",
+"name": "lawnmower"
+},
+{
+"kana": "ざつ",
+"say": "ZAH-TSOO",
+"cue": "a pizza in a flat box",
+"name": "pizza"
+},
+{
+"kana": "こつ",
+"say": "KOH-TSOO",
+"cue": "a long wool winter coat",
+"name": "coat"
+},
+{
+"kana": "ぶつ",
+"say": "BOO-TSOO",
+"cue": "a pair of rubber boots",
+"name": "boots"
+},
+{
+"kana": "ぜい",
+"say": "ZAY",
+"cue": "a zany jester juggling balls",
+"name": "zany jester"
+},
+{
+"kana": "いき",
+"say": "EH-KEE",
+"cue": "a spiny echidna snuffling",
+"name": "echidna"
+},
+{
+"kana": "りゃく",
+"say": "RYAH-KOO",
+"cue": "a raccoon in a trash can",
+"name": "raccoon"
+},
+{
+"kana": "りく",
+"say": "REE-KOO",
+"cue": "a squashy reclining armchair",
+"name": "recliner"
+},
+{
+"kana": "でい",
+"say": "DAY",
+"cue": "a white daisy with yellow centre",
+"name": "daisy"
+},
+{
+"kana": "ぜ",
+"say": "ZEH",
+"cue": "a striped zebra",
+"name": "zebra"
+},
+{
+"kana": "わく",
+"say": "WAH-KOO",
+"cue": "a chunky walkie-talkie radio",
+"name": "walkie-talkie"
+},
+{
+"kana": "みょう",
+"say": "MYOH",
+"cue": "a squeezy jar of mayo",
+"name": "mayo"
+},
+{
+"kana": "みゃく",
+"say": "MYAH-KOO",
+"cue": "a bright red macaw",
+"name": "macaw"
+},
+{
+"kana": "みつ",
+"say": "MEE-TSOO",
+"cue": "a knitted woollen mitten",
+"name": "mitten"
+},
+{
+"kana": "ごく",
+"say": "GOH-KOO",
+"cue": "a pair of swim goggles",
+"name": "goggles"
+},
+{
+"kana": "わい",
+"say": "WAH-EE",
+"cue": "a windshield wiper",
+"name": "wiper"
+},
+{
+"kana": "じく",
+"say": "JEE-KOO",
+"cue": "a round brown jicama root",
+"name": "jicama"
+},
+{
+"kana": "めつ",
+"say": "MEH-TSOO",
+"cue": "a gold medal on a ribbon",
+"name": "medal"
+},
+{
+"kana": "きち",
+"say": "KEE-CHEE",
+"cue": "a busy kitchen with pots",
+"name": "kitchen"
+},
+{
+"kana": "すん",
+"say": "SOON",
+"cue": "a big silver spoon",
+"name": "spoon"
+},
+{
+"kana": "きく",
+"say": "KEE-KOO",
+"cue": "a red rubber kickball",
+"name": "kickball"
+},
+{
+"kana": "もく",
+"say": "MOH-KOO",
+"cue": "a grey mockingbird on a branch",
+"name": "mockingbird"
+},
+{
+"kana": "ねい",
+"say": "NAY",
+"cue": "a bent iron nail",
+"name": "nail"
+},
+{
+"kana": "ば",
+"say": "BAH",
+"cue": "a red barn with hay",
+"name": "barn"
+},
+{
+"kana": "じょく",
+"say": "JOH-KOO",
+"cue": "a joker playing card",
+"name": "joker card"
+},
+{
+"kana": "ゆい",
+"say": "YOO-EE",
+"cue": "a bumpy yellow yuzu fruit",
+"name": "yuzu"
+},
+{
+"kana": "す",
+"say": "SOO",
+"cue": "a tray of sushi rolls",
+"name": "sushi"
+},
+{
+"kana": "ぼつ",
+"say": "BOH-TSOO",
+"cue": "a little rowing boat",
+"name": "boat"
+},
+{
+"kana": "いつ",
+"say": "EE-TSOO",
+"cue": "a tiny itsy spider",
+"name": "itsy spider"
+},
+{
+"kana": "にょう",
+"say": "NYOH",
+"cue": "a buzzing neon sign",
+"name": "neon sign"
+},
+{
+"kana": "おつ",
+"say": "OH-TSOO",
+"cue": "a bowl of rolled oats",
+"name": "oats"
+},
+{
+"kana": "る",
+"say": "ROO",
+"cue": "a wooden ruler",
+"name": "ruler"
+},
+{
+"kana": "ちゃく",
+"say": "CHAH-KOO",
+"cue": "a stick of white chalk",
+"name": "chalk"
+},
+{
+"kana": "なつ",
+"say": "NAH-TSOO",
+"cue": "a cloud of tiny gnats",
+"name": "gnats"
+},
+{
+"kana": "け",
+"say": "KEH",
+"cue": "a whistling kettle",
+"name": "kettle"
+}
+]

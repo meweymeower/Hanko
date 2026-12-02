@@ -1,0 +1,17 @@
+{
+  "r:門": { "meanings": ["gate"], "meaning": "Two swinging doors of a gate, with a latch on each." },
+  "r:言": { "meanings": ["speech"], "meaning": "A lid of sound over lines of words coming out of a mouth." },
+  "r:舌": { "meanings": ["tongue"], "meaning": "A tongue sticking out of a mouth, with a bit of ground under it." },
+  "r:耳": { "meanings": ["ear"], "meaning": "The curve of an ear with its fold and lobe." },
+  "r:士": { "meanings": ["samurai"], "meaning": "A samurai: short blade of loyalty over a long one of duty." },
+  "r:聿": { "meanings": ["brush"], "meaning": "A hand holding a calligraphy brush, ready to write." },
+
+  "k:校": { "meanings": ["school"], "asked": "on", "meaning": "A tree, a lid and an axe: school is where you chop and shape raw wood into something useful.", "reading": "KOH (こう): the school bell goes 'ko!'." },
+  "k:間": { "meanings": ["interval", "space", "between"], "asked": "on", "meaning": "The sun shining through a gate: the gap between the doors.", "reading": "CAN (かん): a CAN fits in the space between." },
+  "k:話": { "meanings": ["talk", "story"], "asked": "kun", "meaning": "Speech and a tongue on the ground: the tongue wags and tells a story.", "reading": "HAH-NAH (はな): 'ha, nah!' I talk nonstop." },
+  "k:電": { "meanings": ["electricity"], "asked": "on", "meaning": "Rain over a field with a twist: lightning bolts down from the storm.", "reading": "DEN (でん): a DEN full of electric gadgets." },
+  "k:語": { "meanings": ["word", "language"], "asked": "on", "meaning": "Speech plus five and a mouth: five spoken words make a language.", "reading": "GO (ご): GO ahead, say the word." },
+  "k:聞": { "meanings": ["hear", "listen", "ask"], "asked": "kun", "meaning": "An ear at the gate: you listen at the door.", "reading": "KEY (き): hear the click of the KEY in the lock." },
+  "k:読": { "meanings": ["read"], "asked": "kun", "meaning": "Speech from a samurai on stilts under a cover: a scholar reading aloud.", "reading": "YO (よ): 'yo!' read this." },
+  "k:書": { "meanings": ["write"], "asked": "kun", "meaning": "A brush and a sun: write your name in the morning light.", "reading": "KAH (か): CARrying a pen to write." }
+}

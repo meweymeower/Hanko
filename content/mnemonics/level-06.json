@@ -1,0 +1,20 @@
+{
+  "r:見": { "meanings": ["looker"], "meaning": "An eye perched on a pair of walking legs: someone out looking." },
+  "r:目": { "meanings": ["eye"], "meaning": "An eye turned on its side, with the pupil as the middle bar." },
+  "r:气": { "meanings": ["steam"], "meaning": "Steam curling up and bending away from a kettle." },
+  "r:丶": { "meanings": ["dot"], "meaning": "One lonely dot, like a drop of ink." },
+  "r:田": { "meanings": ["field"], "meaning": "A rice field divided into four plots by little paths." },
+  "r:力": { "meanings": ["power"], "meaning": "A flexed arm: power in the bicep." },
+  "r:車": { "meanings": ["cart"], "meaning": "A cart seen from above: axle through the middle, a wheel at each end." },
+  "r:⺅": { "meanings": ["leaning person"], "meaning": "A person leaning on something, drawn as a slash and a line." },
+
+  "k:年": { "meanings": ["year"], "asked": "on", "meaning": "A slash and a shield over a long line: carrying a shield through a whole year.", "reading": "NEN (ねん): 'nan, nan' — what a long year." },
+  "k:見": { "meanings": ["see", "look"], "asked": "kun", "meaning": "The looker radical: an eye on legs, going to see.", "reading": "ME (み): use your ME-eyes to see." },
+  "k:気": { "meanings": ["spirit", "energy", "mind"], "asked": "on", "meaning": "Steam curling off a pot, with a dot and a slash: spirit rising.", "reading": "KEY (き) to your spirit." },
+  "k:百": { "meanings": ["hundred"], "asked": "on", "meaning": "A line over a pearl: one pearl in a hundred.", "reading": "HE-YAH-KU (ひゃく): 'he yaks' a hundred words a minute." },
+  "k:先": { "meanings": ["before", "previous", "ahead"], "asked": "on", "meaning": "A slash, ground and stilts: the person who walked here before you.", "reading": "SEN (せん): a SENsei (teacher) comes before." },
+  "k:名": { "meanings": ["name"], "asked": "on", "meaning": "At evening, a mouth calls out a name.", "reading": "MAY (めい): MAY I have your name?" },
+  "k:男": { "meanings": ["man", "male"], "asked": "kun", "meaning": "A field with power: a man works the field.", "reading": "OH-TOKO (おとこ): 'oh, Toko' — the man shouts." },
+  "k:車": { "meanings": ["car"], "asked": "kun", "meaning": "The cart radical: wheels and axle, a car.", "reading": "KURUMA (くるま): a CURE-OOM-ah, the car that cures you of walking." },
+  "k:休": { "meanings": ["rest", "day off"], "asked": "kun", "meaning": "A person leaning against a tree: taking a rest.", "reading": "YAH-SU (やす): 'yeah, sue me', I'm resting." }
+}

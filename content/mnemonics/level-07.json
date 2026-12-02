@@ -1,0 +1,22 @@
+{
+  "r:行": { "meanings": ["crossroads"], "meaning": "Two streets crossing, with people heading off in every direction." },
+  "r:彳": { "meanings": ["step"], "meaning": "Three little strokes like footprints: one step after another." },
+  "r:金": { "meanings": ["gold"], "meaning": "A pile of gold nuggets under a roof, with a bar across them." },
+  "r:⺌": { "meanings": ["sparkle"], "meaning": "Three little sparks flying up off a flint." },
+  "r:冖": { "meanings": ["cover"], "meaning": "A cloth cover draped over a table." },
+  "r:米": { "meanings": ["rice"], "meaning": "A grain of rice on a stalk, with grains scattered on all sides." },
+  "r:西": { "meanings": ["basket"], "meaning": "A woven basket with a lid, hanging in the evening sun." },
+  "r:亅": { "meanings": ["hook"], "meaning": "A hanging pole with a little hook on the end." },
+  "r:雨": { "meanings": ["rain"], "meaning": "A cloud over a window, with raindrops falling in four places." },
+  "r:王": { "meanings": ["king"], "meaning": "Three bars for heaven, humans and earth, joined by the king in the middle." },
+
+  "k:行": { "meanings": ["go", "journey"], "asked": "on", "meaning": "The crossroads radical: you stand at a crossing and go.", "reading": "KO (こう): 'ko!' shouts the traveller as they go." },
+  "k:金": { "meanings": ["gold", "money"], "asked": "on", "meaning": "The gold radical alone: nuggets that mean money.", "reading": "KEEN (きん) on gold." },
+  "k:学": { "meanings": ["study", "learning"], "asked": "on", "meaning": "A child under a cover with sparkles above: a child learning, their mind sparkling.", "reading": "GAH-KU (がく): 'gack!' says the student, studying hard." },
+  "k:来": { "meanings": ["come"], "asked": "on", "meaning": "Rice grains and a tree with a lid: the harvest comes.", "reading": "RYE (らい) bread comes out of the oven." },
+  "k:西": { "meanings": ["west"], "asked": "kun", "meaning": "The basket radical: where the sun sets, to the west.", "reading": "KNEE-SHE (にし): her knee points west." },
+  "k:何": { "meanings": ["what"], "asked": "kun", "meaning": "A leaning person, a mouth and a hook: a person asking 'what?'", "reading": "NAH-NEE (なに): 'nah, nee?' — what?" },
+  "k:毎": { "meanings": ["every"], "asked": "on", "meaning": "A mom with a person-slash: mom does it every single day.", "reading": "MY (まい): every day is MY day." },
+  "k:雨": { "meanings": ["rain"], "asked": "kun", "meaning": "The rain radical: cloud, window, drops.", "reading": "AH-MEH (あめ): 'ah, May!' it's raining again." },
+  "k:国": { "meanings": ["country"], "asked": "kun", "meaning": "A king in a cage with a dot: the king rules his country's borders.", "reading": "COO-KNEE (くに): a coo-ing knee in each country." }
+}

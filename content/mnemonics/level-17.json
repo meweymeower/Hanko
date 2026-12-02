@@ -3,31 +3,31 @@
   "meanings": [
    "arrive"
   ],
-  "meaning": "An arrow that has landed in the ground: arrived."
+  "meaning": "A swooping shape with a pointed head dives toward a flat floor and seems to arrive with a thump."
  },
  "r:マ": {
   "meanings": [
    "kink"
   ],
-  "meaning": "A pole with a sharp kink in the top."
+  "meaning": "A bent line that ends in a sharp kink, like a garden hose someone stepped on."
  },
  "r:里": {
   "meanings": [
    "village"
   ],
-  "meaning": "A field over the ground: a village where people farm."
+  "meaning": "A field stacked on top of a patch of earth, a small village with its farmland at the heart."
  },
  "r:未": {
   "meanings": [
    "unfinished"
   ],
-  "meaning": "A tree with its upper crossbar longer than its lower one."
+  "meaning": "A tree with a short top branch and a long lower branch, unfinished, as if the painter ran out of ink."
  },
  "r:市": {
   "meanings": [
    "market"
   ],
-  "meaning": "A lid over a cloth with a long single vertical stroke through the middle."
+  "meaning": "A flag on a tall pole with a crossbar stands in the middle of a noisy market."
  },
  "k:店": {
   "meanings": [
@@ -35,56 +35,56 @@
    "store"
   ],
   "asked": "kun",
-  "meaning": "A shelter with a mouth under a signpost: the shop's stall.",
-  "reading": "MEE-SEH (みせ): 'me, say!' at the shop."
+  "meaning": "A lean-to leans against a wall beside the road, and a signpost stands out front with a mouth painted on it, calling to passers-by. The mouth shouts prices all day, and people duck under the lean-to to buy things. It is a tiny shop, and that mouth is its only salesperson.",
+  "reading": "A mouse in a tiny tie hops onto the counter and squeaks, 'Me, say!' to get attention. MEE-SEH (みせ): the mouse is the loudest clerk in the whole shop."
  },
  "k:夜": {
   "meanings": [
    "night"
   ],
   "asked": "kun",
-  "meaning": "A person, a lid and an evening: when the evening has gone to bed, it's night.",
-  "reading": "YOH-RUH (よる): 'yo, rule!' the night rules."
+  "meaning": "A leaning person grabs a giant lid and pulls it over the evening sky, tugging it shut like a blanket. The light fades and the whole town goes dark beneath it. The lid stays down until sunrise, and that long darkness is the night.",
+  "reading": "On top of the lid stands a mountain yodeler with a long horn, belting one note to the stars. YO (よ): the yodeler sings all night."
  },
  "k:室": {
   "meanings": [
    "room"
   ],
   "asked": "on",
-  "meaning": "A canopy over ground where something has arrived: the room you've arrived in.",
-  "reading": "SHEETS (しつ): SHEETS in the room."
+  "meaning": "A canopy hangs over a small space where visitors arrive one by one, wiping their feet. Each of them steps through the door and stops, because everything inside is arranged just for them. The canopy and its four walls hold the warmth in, and that cozy enclosure is a room.",
+  "reading": "A fluffy shih tzu is the first to arrive and curls up on the rug as if it owns the place. SHEE-TSOO (しつ): the shih tzu claims the whole room."
  },
  "k:歩": {
   "meanings": [
    "walk"
   ],
   "asked": "kun",
-  "meaning": "A stop sign over little steps: walk, stop, walk.",
-  "reading": "AH-RUH-KOO (ある): 'a rock!' while I walk."
+  "meaning": "A stop sign stands on a lonely path, and a tiny slash of a figure runs up to it, hits the brakes, then shuffles around it. It stops, edges forward, stops again, lifting one foot and then the other. That slow, careful rhythm is how you walk.",
+  "reading": "Beside the sign a kangaroo, a roo, hops along next to the traveller. AH-ROO (ある): the roo hops while you walk."
  },
  "k:茶": {
   "meanings": [
    "tea"
   ],
   "asked": "on",
-  "meaning": "Grass, a roof and a tree: tea leaves picked under the sky.",
-  "reading": "CHA (ちゃ): 'cha' — tea!"
+  "meaning": "Grass grows thick on a small roof, and beneath it a tree drips its leaves into a steaming pot. The leaves are picked, dried and steeped until the water turns golden brown. A warm cup of what comes out is tea.",
+  "reading": "The pot sits over a glowing black lump of charcoal that smells of smoke. CHAH (ちゃ): the charcoal makes the tea hot."
  },
  "k:妹": {
   "meanings": [
    "younger sister"
   ],
   "asked": "kun",
-  "meaning": "A woman beside a tree that hasn't grown yet: the younger sister.",
-  "reading": "EE-MOH-OH-TOH (いもうと): 'ee, mo, oh, toe' little sis."
+  "meaning": "A woman is halfway through building a sandcastle, and it is still unfinished, with one tower missing. The smaller woman in the family keeps patting the sand, always a step behind and always trying to catch up. She is the younger sister, still growing into everything.",
+  "reading": "Out of the unfinished tower pops a mole holding a toad, and the younger sister squeals, 'Eek, mole, oh, toad!' EE-MOH-OH-TOH (いもうと) is how that squeal sounds."
  },
  "k:姉": {
   "meanings": [
    "older sister"
   ],
   "asked": "kun",
-  "meaning": "A woman beside a cloth market: big sis does the shopping.",
-  "reading": "AH-NEH (あね): 'ah, neigh!' sis rides a horse."
+  "meaning": "A woman strides through the busy market, haggling with the stallholders and carrying every bag. A line of family members trails behind her, and she keeps looking back to make sure no one is lost. She went first at everything, which makes her the older sister.",
+  "reading": "A horse trots up behind her and gives a long, sad 'Ah, neigh' when she says no to more apples. AH-NEH (あね): the horse follows the older sister everywhere."
  },
  "k:通": {
   "meanings": [
@@ -93,8 +93,8 @@
    "commute"
   ],
   "asked": "on",
-  "meaning": "A road, a bucket and a kink: pass through the route.",
-  "reading": "TSOO (つう): 'two' go through."
+  "meaning": "A bucket rolls along the road, hits a kink in the pavement, and bounces right into the traffic. Cars swerve and honk, but the bucket slips through every gap and keeps rolling like a commuter late for work. Anything that gets by like that can pass through.",
+  "reading": "A tuba player in the back seat of a car blasts the horn to clear a path through the traffic. TSOO (つう): the tuba helps the bucket pass through."
  },
  "k:理": {
   "meanings": [
@@ -102,7 +102,7 @@
    "logic"
   ],
   "asked": "on",
-  "meaning": "A king in a village: the king's reasons make the rules.",
-  "reading": "REE (り): 'ree-son' is reason."
+  "meaning": "A king wanders into a village and orders everyone to paint their doors purple. The villagers ask why, and the king, who has no answer, starts to sweat. They will not obey until he gives them a reason, and only logic makes a village follow a king.",
+  "reading": "He tries to haul the argument back with a fishing reel, casting the line over the village. REE (り): the reel winds up the king's reason, and logic follows."
  }
 }

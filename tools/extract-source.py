@@ -4,13 +4,13 @@ Usage: python3 tools/extract-source.py JAMDICT_DB KRADFILE_U_GZ KANJI_DATA_JSON 
   JAMDICT_DB      jamdict.db from the `jamdict-data` PyPI package (KANJIDIC2 + JMdict)
   KRADFILE_U_GZ   kradfile-u.gz from the `jamdict` PyPI package (KRADFILE)
   KANJI_DATA_JSON kanji.json from github.com/davidluzgouveia/kanji-data (only `jlpt_new` is read)
-Keeps JLPT N5+N4 kanji and common JMdict words written only with those kanji.
+Keeps JLPT N5-N1 kanji and common JMdict words written only with those kanji.
 """
 import gzip, json, re, sqlite3, sys, unicodedata
 
 db_path, krad_path, kd_path, out = sys.argv[1:5]
 kd = json.load(open(kd_path))
-levels = {k: v["jlpt_new"] for k, v in kd.items() if v.get("jlpt_new") in (4, 5)}
+levels = {k: v["jlpt_new"] for k, v in kd.items() if v.get("jlpt_new") in (1, 2, 3, 4, 5)}
 c = sqlite3.connect(db_path)
 kata2hira = lambda s: "".join(chr(ord(ch) - 0x60) if "ァ" <= ch <= "ヶ" else ch for ch in s)
 
@@ -34,7 +34,7 @@ for lit, jlpt in sorted(levels.items()):
     on, kun = [], []
     for t, v in c.execute(f"select r_type, value from reading where gid in ({ph}) and r_type in ('ja_on','ja_kun') order by rowid", gids):
         if t == "ja_on":
-            r = kata2hira(v)
+            r = kata2hira(v).replace("-", "")
             if r not in on: on.append(r)
         else:
             r = v.replace("-", "").split(".")[0]

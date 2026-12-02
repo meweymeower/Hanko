@@ -1,0 +1,14 @@
+{
+  "r:廴": { "meanings": ["long stride"], "meaning": "A long stride stretching out and forward." },
+  "r:厂": { "meanings": ["cliff"], "meaning": "A cliff overhang with a flat top and a drop." },
+
+  "k:館": { "meanings": ["building", "hall"], "asked": "on", "meaning": "A meal and a roof over a mouth: a place with food and a roof.", "reading": "KAHN (かん): 'can' of food in the hall." },
+  "k:駅": { "meanings": ["station"], "asked": "on", "meaning": "A horse and a sprawled body: horses rested at the station.", "reading": "EH-KEE (えき): 'ay, key' at the station." },
+  "k:計": { "meanings": ["measure", "plan"], "asked": "on", "meaning": "Speech and a cross: ten words, measured.", "reading": "KAY (けい): 'K!' measure it." },
+  "k:建": { "meanings": ["build"], "asked": "kun", "meaning": "A brush and a long stride: draw the plan, then build.", "reading": "TAH (た): 'ta-da!' the building." },
+  "k:英": { "meanings": ["England", "English"], "asked": "on", "meaning": "Grass, a slash and a big thing: a big flower of England.", "reading": "AY (えい): 'A' for England." },
+  "k:帰": { "meanings": ["return", "go home"], "asked": "kun", "meaning": "A comb, a knife, a cloth and a cover: return to the covered home.", "reading": "KAH-EH-RUH (かえ): 'ka, eh' goes home." },
+  "k:春": { "meanings": ["spring"], "asked": "kun", "meaning": "Three lines, two people and a sun: the sun shines on spring.", "reading": "HAH-RUH (はる): 'hall, ooh' it's spring." },
+  "k:秋": { "meanings": ["autumn", "fall"], "asked": "kun", "meaning": "Grain and fire: the grain harvest, fires burn in autumn.", "reading": "AH-KEE (あき): 'ah, key' of autumn." },
+  "k:飯": { "meanings": ["meal", "cooked rice"], "asked": "on", "meaning": "A meal radical, a claw and a cliff: a cooked meal.", "reading": "HAHN (はん): 'han' (ham) for dinner." }
+}

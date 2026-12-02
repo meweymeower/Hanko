@@ -3,43 +3,43 @@
   "meanings": [
    "dipper"
   ],
-  "meaning": "A ladle with a long handle, for dipping."
+  "meaning": "A long-handled dipper with a short crossbar, scooping soup out of a giant pot."
  },
  "r:青": {
   "meanings": [
    "azure"
   ],
-  "meaning": "Grass-green sprouts over a moon, in the clear blue before dawn."
+  "meaning": "A thin strip of azure painted above a round pond, so blue that it seems to glow."
  },
  "r:色": {
   "meanings": [
    "hue"
   ],
-  "meaning": "A person stooping over a wrapped paint pot: dabbing a hue."
+  "meaning": "A person bending over a paint pot, dipping a brush into a rich and shifting hue."
  },
  "r:走": {
   "meanings": [
    "runner"
   ],
-  "meaning": "A person on the ground with long strides: a runner."
+  "meaning": "A runner caught mid-stride, with one arm swung forward and one leg kicking back along the ground."
  },
  "r:肉": {
   "meanings": [
    "flesh"
   ],
-  "meaning": "A slab of meat hanging from a hook, with two people-shaped ribs."
+  "meaning": "A thick slab of flesh with white lines of fat running through it, hanging in a market stall."
  },
  "r:弓": {
   "meanings": [
    "bow"
   ],
-  "meaning": "An archer's bow, string drawn back."
+  "meaning": "A bent bow with its string pulled tight, ready to loose an arrow."
  },
  "r:也": {
   "meanings": [
    "snake"
   ],
-  "meaning": "A snake with a hooked head sliding along the ground."
+  "meaning": "A snake with a raised head and a looping tail, hissing in a coil."
  },
  "k:図": {
   "meanings": [
@@ -48,8 +48,8 @@
    "plan"
   ],
   "asked": "on",
-  "meaning": "A dipper inside a cage: a plan drawn on paper.",
-  "reading": "ZOO (ず): a map of the ZOO."
+  "meaning": "A planner stands inside an empty cage with a dipper full of black ink and sketches lines across the floor. Paths, ponds and animal pens appear one by one, until the cage has turned into a map of a whole zoo. Everyone agrees it is the best diagram they have ever seen.",
+  "reading": "A zookeeper with a bucket walks the lines of the diagram, checking each pen. ZOO (ず): the zookeeper follows the diagram to feed every animal."
  },
  "k:青": {
   "meanings": [
@@ -57,48 +57,48 @@
    "green"
   ],
   "asked": "kun",
-  "meaning": "The azure radical alone: the blue-green before sunrise.",
-  "reading": "AH-OH (あお): 'ah, oh!' the blue sky."
+  "meaning": "A painter dips a brush into a pot of azure and sweeps it across the sky until even the sea below turns the same color. A curious frog jumps into the pot and climbs out glowing with the deepest blue, with a tinge of green at its toes.",
+  "reading": "The painter slips and cries 'Uh-oh!' as the pot tips over. AH-OH (あお): the blue splashes across everything and leaves a green puddle on the floor."
  },
  "k:色": {
   "meanings": [
    "color"
   ],
   "asked": "kun",
-  "meaning": "The hue radical alone: a stooping painter with a coiled brush.",
-  "reading": "EE-ROH (いろ): 'eero' — the rainbow color."
+  "meaning": "A person leans over a paint pot, stirs it with a stick, and watches the hue swirl and shift as new pigment drops in. Every stir changes the shade, from rose to lemon to deep violet. Wherever the stick goes, a new color blooms.",
+  "reading": "An eerie row of jars glows on the shelf behind them. EE-ROH (いろ): each jar in the eerie row holds one hue, and together they make every color."
  },
  "k:走": {
   "meanings": [
    "run"
   ],
   "asked": "kun",
-  "meaning": "The runner radical alone: long strides.",
-  "reading": "HAH-SHEE (はし): the HASHI (chopsticks) race as I run."
+  "meaning": "A runner with one arm swung forward and one leg kicking backward streaks across the playground, throwing up dust. A crowd of surprised pigeons scatters. The runner never slows, and the whole street learns what it looks like to run.",
+  "reading": "A plate of crispy hash browns waits at the finish line as a prize. HAH-SHEE (はし): the hash browns make the runner run faster."
  },
  "k:肉": {
   "meanings": [
    "meat"
   ],
   "asked": "on",
-  "meaning": "The flesh radical: meat on a hook.",
-  "reading": "KNEE-KOO (にく): the NICK-oo cooks meat."
+  "meaning": "A butcher hangs a thick slab of flesh from a hook, and the white lines of fat run through it like roads on a map. The flesh sways in the breeze while customers line up to buy it. At the butcher's shop, flesh like that is called meat.",
+  "reading": "A tiny china knickknack sits on the counter beside the scale. NEE-KOO (にく): the knickknack watches as the meat is weighed."
  },
  "k:弟": {
   "meanings": [
    "younger brother"
   ],
   "asked": "kun",
-  "meaning": "A pole and a slash with a bow: the little brother tagging along behind.",
-  "reading": "OH-TOH-TOH (おとうと): 'oh, toe-toe!' little bro stubs his toes."
+  "meaning": "A little boy with a bow as tall as himself runs along on short legs after his big brother, trying to shoot arrows at a fence. The bow keeps wobbling and the arrows go sideways, but he keeps trying. He is the younger brother, always chasing and always a step behind.",
+  "reading": "He steps on a rock and yelps, 'Oh, two toes!' OH-TOH-OH-TOH (おとうと): the younger brother hops home on one foot to show off his bruised toes."
  },
  "k:兄": {
   "meanings": [
    "older brother"
   ],
   "asked": "kun",
-  "meaning": "A mouth on stilts: the big brother, taller, who gives the orders.",
-  "reading": "AH-NEE (あに): 'ah, knee!' big bro hurt his knee."
+  "meaning": "An older brother walks tall on a pair of stilts and shouts through a wide mouth from high above the crowd. He tells the little ones where to go, who has to share, and when dinner is. From way up there he looks like a giant, which is exactly how an older brother sees himself.",
+  "reading": "He wobbles and bangs a knee against a lamppost. AH-NEE (あに): 'a knee!' groans the older brother, but he refuses to climb down."
  },
  "k:地": {
   "meanings": [
@@ -106,8 +106,8 @@
    "earth"
   ],
   "asked": "on",
-  "meaning": "The soil beside a snake: the ground is where snakes slither.",
-  "reading": "CHEE (ち): CHEESE on the ground."
+  "meaning": "A snake slithers over bare ground and drills down into the soft dirt, leaving a spiral hole behind. The dirt closes up around its tail, and the earth trembles as the snake burrows deep. By sundown the snake has gone back into the ground.",
+  "reading": "A wedge of holey cheese pops out of the hole the snake left behind. CHEE (ち): the cheese is the treasure buried in the ground."
  },
  "k:明": {
   "meanings": [
@@ -115,7 +115,7 @@
    "clear"
   ],
   "asked": "on",
-  "meaning": "Sun and moon together: bright.",
-  "reading": "MAY (めい): MAY the light be with you."
+  "meaning": "The sun and the moon hang side by side in the same sky, shining together at noon, and the whole valley is lit up like a stage. Shadows vanish and every leaf and pebble shows clearly. Nothing has ever been so bright.",
+  "reading": "A red roadside mailbox gleams in the double light, with a letter poking out. MAY (めい): in the bright light the mailbox is clear to see from a mile away."
  }
 }

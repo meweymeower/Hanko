@@ -3,37 +3,37 @@
   "meanings": [
    "altar"
   ],
-  "meaning": "A shrine altar with offerings on a stand."
+  "meaning": "A tiny stone altar with two offerings on top, standing alone at the roadside."
  },
  "r:斤": {
   "meanings": [
    "hatchet"
   ],
-  "meaning": "A hatchet with a short head and a long handle."
+  "meaning": "A short hatchet with a heavy head and a stubby handle, buried deep in a log."
  },
  "r:辶": {
   "meanings": [
    "road"
   ],
-  "meaning": "A winding road with a person walking along it."
+  "meaning": "A winding road that curls forward and then flattens into a long straight path."
  },
  "r:⺹": {
   "meanings": [
    "cane"
   ],
-  "meaning": "An old person bent over a cane."
+  "meaning": "A thin cane with a hooked top, held by an old person as they walk."
  },
  "r:穴": {
   "meanings": [
    "hole"
   ],
-  "meaning": "A cave opening with a roof and two legs at the entrance."
+  "meaning": "A dark hole under a roof of packed earth, like the entrance to a cave."
  },
  "r:乍": {
   "meanings": [
    "sawblade"
   ],
-  "meaning": "A slanted stroke over a bar and a hooked toothed stroke, like a saw edge."
+  "meaning": "A toothed sawblade with a slanted edge, spinning and ready to bite into wood."
  },
  "k:社": {
   "meanings": [
@@ -42,8 +42,8 @@
    "society"
   ],
   "asked": "on",
-  "meaning": "An altar on the ground: a shrine, and from it comes the idea of a company gathering.",
-  "reading": "SHA (しゃ): the company goes 'sha!' when it wins."
+  "meaning": "A small altar stands on bare ground, and office workers in suits bow to it every morning before heading in. A shrine grows around the altar, then a glass tower, until the whole place is one giant company.",
+  "reading": "A grey shark with a fin circles the altar, eyeing the lunch boxes. SHAH (しゃ): the shark has applied to join the company."
  },
  "k:言": {
   "meanings": [
@@ -51,16 +51,16 @@
    "word"
   ],
   "asked": "on",
-  "meaning": "The speech radical alone: say it out loud.",
-  "reading": "GEN (げん): a GENtle word."
+  "meaning": "A tall loudspeaker booms out a stream of speech, and each word falls out and lands in a neat stack on the pavement. Passersby gather the words and read them aloud. All it takes to say something is to let the speech flow.",
+  "reading": "A rumbling generator powers the loudspeaker and shakes the whole street. GEN (げん): without the generator, no one could say a word."
  },
  "k:体": {
   "meanings": [
    "body"
   ],
   "asked": "kun",
-  "meaning": "A person next to a tree with a line: a person standing straight, a body.",
-  "reading": "KAH-RAH-DAH (からだ): 'car, rah, dah!' my body."
+  "meaning": "A leaning person presses against a tree trunk while someone ties a single line of rope around them. All afternoon the bark prints itself over every limb until the tree and the person look like one creature. That tangle of arms and branches is a single body.",
+  "reading": "A dad drives up in a car and rubs the bark marks off with a cloth. KAH-RAH-DAH (からだ): car, dad, and a clean body at last."
  },
  "k:作": {
   "meanings": [
@@ -68,8 +68,8 @@
    "create"
   ],
   "asked": "kun",
-  "meaning": "A person with a slash, a pole and a line: someone building something.",
-  "reading": "TSOO-KOO (つく): 'two cooks' make it."
+  "meaning": "A leaning person grabs a spinning sawblade and starts carving a chair out of a fat log, with sawdust flying in every direction. Slice after slice, the shape appears: legs, seat, back. That is how you make something from nothing.",
+  "reading": "Two cooks arrive with hungry faces and pull up to the new chair. TSOO-KOO (つく): two cooks both want to make dinner at the same table."
  },
  "k:多": {
   "meanings": [
@@ -77,8 +77,8 @@
    "much"
   ],
   "asked": "kun",
-  "meaning": "Two evenings stacked: many nights.",
-  "reading": "OH (おお): 'oh!' so many."
+  "meaning": "Evening arrives and stacks itself up, one evening on top of another, until the sky holds a tall tower of dusk piled over the village. Every night adds another layer, and the pile keeps growing. Nobody can count the layers, because there are many.",
+  "reading": "The villagers stare up and gasp, 'Oh, oh!' OH-OH (おお): there is so much sky and so many evenings that all they can say is oh."
  },
  "k:近": {
   "meanings": [
@@ -86,8 +86,8 @@
    "close"
   ],
   "asked": "kun",
-  "meaning": "A hatchet beside a road: the lumberjack lives near the road.",
-  "reading": "CHEE-KAH (ちか): 'cheek' close to cheek, so near."
+  "meaning": "A hatchet rolls down the road and keeps spinning toward a lumberjack's boot. It gets nearer and nearer until it stops a hair from his toe. The blade is so near that he can feel the breeze of it.",
+  "reading": "A cheetah crouches in the road, a short pounce away from the hatchet. CHEE-KAH (ちか): the cheetah is always close behind a near miss."
  },
  "k:考": {
   "meanings": [
@@ -95,8 +95,8 @@
    "consider"
   ],
   "asked": "kun",
-  "meaning": "An old person with a cane and a wrap: thinking it over.",
-  "reading": "KAHN-GAH (かんが): 'can, gah!' I can think."
+  "meaning": "A stooped old person leans on a cane, with a scarf wrapped tightly around their head, staring at nothing for an entire afternoon. Pigeons land on the cane and take off again, and still they do not move. This is what it looks like to think.",
+  "reading": "A kangaroo bounces past and the thinker never notices. KAN-GAH (かんが): the start of the word kangaroo, which the thinker will only consider after lunch."
  },
  "k:空": {
   "meanings": [
@@ -104,8 +104,8 @@
    "empty"
   ],
   "asked": "kun",
-  "meaning": "A hole with a girder through it: the empty sky.",
-  "reading": "SOH-RAH (そら): 'so, rah!' look at the sky."
+  "meaning": "A hole opens in the roof of a half-built tower, and a girder tips over and swings out into the open air. Through the hole you can see nothing but sky, with no clouds and no birds. The girder swings through empty space, and the sky has never looked so wide.",
+  "reading": "The workers on the girder shout 'So, rah!' and cheer the view. SOH-RAH (そら): so, rah, for the sky that is so empty it echoes."
  },
  "k:音": {
   "meanings": [
@@ -113,7 +113,7 @@
    "noise"
   ],
   "asked": "kun",
-  "meaning": "The chime radical alone: it rings with a sound.",
-  "reading": "OH-TOH (おと): 'oh, toe!' the sound of tapping."
+  "meaning": "A standing figure on a hilltop shouts at the sun to hurry up, and the sun answers with a rumble that shakes the grass. Windows rattle and dogs howl. After that morning, everyone in town knows the sound of dawn.",
+  "reading": "Someone stubs a toe on a rock and cries 'Oh, toe!' while the echo bounces back across the valley. OH-TOH (おと): the cry adds one more sound to the noise of the morning."
  }
 }

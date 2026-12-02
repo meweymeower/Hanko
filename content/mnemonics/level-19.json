@@ -3,53 +3,53 @@
   "meanings": [
    "bird"
   ],
-  "meaning": "A bird with a beak, an eye and a long tail."
+  "meaning": "A small bird perched on a branch, with a pointed beak and a long tail."
  },
  "r:魚": {
   "meanings": [
    "fish"
   ],
-  "meaning": "A fish with a head, a body in the middle and a tail of fins."
+  "meaning": "A fish with a round eye, a scaly body and a fanned tail, swimming upright."
  },
  "r:勿": {
   "meanings": [
    "streamers"
   ],
-  "meaning": "Colorful streamers flapping in the wind."
+  "meaning": "Two thin streamers fluttering from a pole, snapping back and forth in the wind."
  },
  "r:首": {
   "meanings": [
    "neck"
   ],
-  "meaning": "A head with horns and an eye sitting on a thin neck."
+  "meaning": "A long neck stretching upward with a round head balanced on top, like a giraffe."
  },
  "r:石": {
   "meanings": [
    "stone"
   ],
-  "meaning": "A boulder hanging over a cliff edge."
+  "meaning": "A heavy stone with a flat edge sitting on the lip of a cliff."
  },
  "r:开": {
   "meanings": [
    "even frame"
   ],
-  "meaning": "Two flat bars joined by two slanting legs, like a level stand."
+  "meaning": "An even frame of two flat bars held side by side, perfectly level."
  },
  "k:鳥": {
   "meanings": [
    "bird"
   ],
   "asked": "kun",
-  "meaning": "The bird radical with four little feet at the bottom.",
-  "reading": "TOH-REE (とり): a TOE-REE bird."
+  "meaning": "A bird with a sharp beak pecks at the glass of a bakery window, hoping for crumbs. When the baker opens the door, the bird hops in, snatches a whole loaf and flaps away, leaving a single feather behind. That feather is all anyone needs to know it was a bird.",
+  "reading": "The baker chases it and trips over his own toe, shouting, 'Toe, Ree!' to his apprentice. TOH-REE (とり): the bird got away."
  },
  "k:魚": {
   "meanings": [
    "fish"
   ],
   "asked": "kun",
-  "meaning": "The fish radical: body in a field, tail below.",
-  "reading": "SAH-KAH-NAH (さかな): 'sock, a nah!' a fish in a sock."
+  "meaning": "A fish leaps out of the harbour and lands on a fisherman's dinner table, wriggling among the plates. The diners stare as it flaps its tail and gulps for air, then slides onto a plate of its own. Never before had a fish asked for a seat.",
+  "reading": "The diners all gasp, 'Oo-oh!' OO-OH (うお) is the sound you make when you meet a fish that behaves like a guest."
  },
  "k:者": {
   "meanings": [
@@ -57,8 +57,8 @@
    "one who"
   ],
   "asked": "on",
-  "meaning": "A sun over an old man with a cane: the person who has seen many days.",
-  "reading": "SHA (しゃ): SHARP person."
+  "meaning": "Someone with a cane walks slowly beneath the hot sun, leaning on the stick with every step. They are not famous or important, only one who keeps going all day long through the heat. A cane and a sun are all it takes to describe someone like that.",
+  "reading": "A grey shark fin cuts through the dunes beside them, and they do not even look. SHAH (しゃ): someone who walks calmly past a shark is fearless."
  },
  "k:場": {
   "meanings": [
@@ -66,8 +66,8 @@
    "venue"
   ],
   "asked": "on",
-  "meaning": "Ground with a sun and streamers: a place with banners where people gather.",
-  "reading": "JOE (じょう): JOE's place."
+  "meaning": "A patch of ground bakes in the sun, and long streamers flap from poles all around it, marking off a spot. People arrive from every direction to find the sunny square flagged out with ribbons. They have found the place, the only venue in town where the streamers fly.",
+  "reading": "A baby kangaroo, a joey, bounces in its mother's pouch across the ribbons. JOH (じょう): the joey's favourite place is that flagged venue."
  },
  "k:道": {
   "meanings": [
@@ -75,16 +75,16 @@
    "way"
   ],
   "asked": "kun",
-  "meaning": "A road with a nose, twin flags and a neck: the road leads heads forward.",
-  "reading": "MEE-CHEE (みち): 'me, cheese' on the road."
+  "meaning": "A road stretches out like a long neck, with a head-shaped hill at the very end. Travellers walk up the neck of the road as if crossing a giraffe, one careful step at a time. A road like that shows you the way.",
+  "reading": "A fellow named Mitchy stands at the head of the neck, waving a flag for everyone to follow. MEE-CHEE (みち): Mitchy knows the road and the way."
  },
  "k:朝": {
   "meanings": [
    "morning"
   ],
   "asked": "kun",
-  "meaning": "A ten of suns and moons: it's morning when the sun and moon still share the sky.",
-  "reading": "AH-SAH (あさ): 'ah, saw!' the morning sun."
+  "meaning": "A cross stands on a hill, with the sun just rising on one side and the moon still hanging on the other, as if they were changing shifts. Neither wants to leave first, so they argue over the cross until the sun wins. That shared sky is the morning.",
+  "reading": "A farmer picks a bunch of asparagus spears from the hill as the sun climbs. AH-SAH (あさ): fresh asparagus for breakfast every morning."
  },
  "k:住": {
   "meanings": [
@@ -92,8 +92,8 @@
    "reside"
   ],
   "asked": "on",
-  "meaning": "A person with a king and a dot: a king lives in his house.",
-  "reading": "JEW (じゅう): JEW-ell lives here."
+  "meaning": "A leaning person invites a king to stay, and the king moves in with a single dot, one glowing candle for the window. The two of them unpack, hang pictures and settle in, and they live there happily ever after. After all that, nobody doubts that the king will reside there for good.",
+  "reading": "The king's crown holds a sparkling green jewel, which he sets proudly on the shelf. JOO (じゅう): the jewel is why he chose to live there."
  },
  "k:研": {
   "meanings": [
@@ -101,8 +101,8 @@
    "sharpen"
   ],
   "asked": "on",
-  "meaning": "A stone, a pole and clasped hands: polishing a stone with both hands.",
-  "reading": "KEN (けん): KEN is polishing."
+  "meaning": "A stone is clamped in an even frame while a craftsman rubs it back and forth until it gleams. The frame holds the surface perfectly flat while the sparks fly. Hours later the stone is smooth enough to sharpen any blade, and to polish it too.",
+  "reading": "He keeps his tools in a dog kennel beside the workshop, and the dog watches him polish. KEN (けん): the kennel guard stays awake for the polish."
  },
  "k:究": {
   "meanings": [
@@ -110,7 +110,7 @@
    "investigate"
   ],
   "asked": "on",
-  "meaning": "A hole and a nine: research digs deep into the hole.",
-  "reading": "KYOO (きゅう): 'queue' up to research."
+  "meaning": "A scientist crawls into a hole in the hillside, lowering a fishhook on a rope to snag clues. She hauls up strange pebbles and old bones and investigates each one carefully. Her research takes patience, and the hook never rests.",
+  "reading": "At the bottom she finds a big ice cube sealed in the rock. KYOO (きゅう): the cube is the subject of all her research."
  }
 }

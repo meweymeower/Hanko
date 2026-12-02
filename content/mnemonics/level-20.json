@@ -3,49 +3,49 @@
   "meanings": [
    "box"
   ],
-  "meaning": "A box with its lid off, open to the right."
+  "meaning": "An open box lying on its side, with the lid gone and the opening facing right."
  },
  "r:竹": {
   "meanings": [
    "bamboo"
   ],
-  "meaning": "Two stalks of bamboo with leaves on top."
+  "meaning": "Two stalks of bamboo with feathery leaves, swaying together in the breeze."
  },
  "r:貝": {
   "meanings": [
    "shell"
   ],
-  "meaning": "A cowrie shell, once used as money."
+  "meaning": "A round shell with two little legs underneath, like a clam out for a stroll."
  },
  "r:罒": {
   "meanings": [
    "net"
   ],
-  "meaning": "A fishing net laid sideways."
+  "meaning": "A sagging fishing net hung sideways over the top of a character, full of holes."
  },
  "r:ヨ": {
   "meanings": [
    "comb"
   ],
-  "meaning": "A comb with three teeth, facing right."
+  "meaning": "A comb with three long teeth and a spine running down the right side."
  },
  "r:癶": {
   "meanings": [
    "footsteps"
   ],
-  "meaning": "Two footprints splayed apart, walking away."
+  "meaning": "Two sets of footsteps splayed out in the mud, marching away from each other."
  },
  "r:辛": {
   "meanings": [
    "needle"
   ],
-  "meaning": "A needle with a stand: sharp, spicy and bitter."
+  "meaning": "A long needle with a short crossbar, ready to prick through the cloth."
  },
  "r:扌": {
   "meanings": [
    "hand on left"
   ],
-  "meaning": "A hand drawn small on the left side, reaching out."
+  "meaning": "A hand on left of the word, with its fingers reaching out toward the right."
  },
  "k:楽": {
   "meanings": [
@@ -54,8 +54,8 @@
    "fun"
   ],
   "asked": "on",
-  "meaning": "White over wood and ice: a lute made of wood, played for fun.",
-  "reading": "GAH-KOO (がく): the GOCK-oo plays music."
+  "meaning": "A glowing pearl dangles from a branch of a tree, and when the wind rocks the branch, the pearl rings out a clear note. Birds join in, then crickets, and soon the whole forest is a band. It is the most fun anyone has had in the woods, and the sound is music.",
+  "reading": "A stone gargoyle on a nearby roof taps its claws to the beat. GAH-KOO (がく): the gargoyle loves the music."
  },
  "k:医": {
   "meanings": [
@@ -63,24 +63,24 @@
    "medicine"
   ],
   "asked": "on",
-  "meaning": "An arrow in a box: the doctor's kit includes an arrow-shaped lancet.",
-  "reading": "EE (い): 'ee, ow!' goes to the doctor."
+  "meaning": "A doctor opens a box in the clinic and pulls out an arrow that some archer left behind. She lays it carefully back in the box, labels it lost property, and hands the patient a bottle of medicine instead. In that clinic, a box and an arrow mean there is a doctor in the house.",
+  "reading": "A slippery electric eel flops out of the medicine box and gives the doctor a harmless tingle. EE (い): the eel is the doctor's new assistant."
  },
  "k:答": {
   "meanings": [
    "answer"
   ],
   "asked": "kun",
-  "meaning": "Bamboo, a roof and a mouth: the answer is written on a bamboo slip.",
-  "reading": "KOH-TAH (こた): 'coat, ah!' that's the answer."
+  "meaning": "Bamboo stands in the courtyard under a little roof, and someone has carved a mouth into the tallest stalk. Visitors lean in and ask questions, and the mouth rattles back a neat reply every time. That bamboo always has an answer.",
+  "reading": "The stalk wears a tiny coat against the rain and finishes each reply with 'ta-da!' KOH-TAH (こた): coat, ta-da, and out comes the answer."
  },
  "k:買": {
   "meanings": [
    "buy"
   ],
   "asked": "kun",
-  "meaning": "A net over a shell: buy up the shells with a net.",
-  "reading": "KAH (か): 'car', I want to buy."
+  "meaning": "A shopper casts a net across the market stall and scoops up the shiniest shell on the table, then drops her coins in the seller's hand. Net full and wallet empty, she walks off grinning. That is how she likes to buy.",
+  "reading": "She hauls the heavy net of shells to her small red car and drives home. KAH (か): the car is parked outside every place she likes to buy things."
  },
  "k:事": {
   "meanings": [
@@ -89,8 +89,8 @@
    "fact"
   ],
   "asked": "on",
-  "meaning": "A line, a mouth, a hook and a comb: the matter at hand.",
-  "reading": "JEE (じ): 'gee, that matter'."
+  "meaning": "A comb runs along a straight line of tangled hair while a mouth announces each stroke aloud. The mouth reports what the comb finds: a button, a feather, a tiny hat. Each thing is a fact, and together they settle the matter.",
+  "reading": "A pair of blue jeans hangs from the same line, and the comb checks all the pockets. JEE (じ): the jeans are the last matter to settle."
  },
  "k:発": {
   "meanings": [
@@ -99,16 +99,16 @@
    "start"
   ],
   "asked": "on",
-  "meaning": "Footsteps on stilts with a two: departure begins with a first step.",
-  "reading": "HAH-TSOO (はつ): 'hot sue!' we depart."
+  "meaning": "A trail of footsteps leads to a starting line where a pair of runners strap on tall stilts. A whistle blows, and the stilts clatter off down the road in a cloud of dust while the runners whoop and emit sparks of joy. Everyone waves goodbye at the moment of departure.",
+  "reading": "One runner's floppy sun hat blows off right at the start. HAH-TSOO (はつ): the hat flies behind them at the departure."
  },
  "k:新": {
   "meanings": [
    "new"
   ],
   "asked": "on",
-  "meaning": "Standing, a needle and a tree beside a hatchet: new wood from the axe.",
-  "reading": "SHEEN (しん): a SHINy new thing."
+  "meaning": "A woodcutter swings a hatchet at a tree and splits it clean, then threads a needle through the fresh wood to stitch two planks together. The splinters smell sweet and the stitching shines. The wood has never been used before, which makes it new.",
+  "reading": "He straps a padded shin guard on in case the hatchet slips. SHIN (しん): the shin guard is shiny and new."
  },
  "k:度": {
   "meanings": [
@@ -116,8 +116,8 @@
    "times"
   ],
   "asked": "on",
-  "meaning": "A shelter, a claw and ground: counting degrees on a ruler.",
-  "reading": "DOH (ど): 'doh!' it's ninety degrees."
+  "meaning": "A lean-to stands beside a lake, and a claw scrapes tally marks on its wall, one for every boat that ties up. The marks pile up until they cover the whole wall. Then the claw turns the tally into a degree of how busy the day was, counting the times.",
+  "reading": "The boats tie up at a wooden dock on the lake, and the claw counts each one. DO (ど): at the dock, count the times and mark the degree."
  },
  "k:持": {
   "meanings": [
@@ -125,7 +125,7 @@
    "have"
   ],
   "asked": "kun",
-  "meaning": "A hand on the left and a temple: hold it carefully.",
-  "reading": "MOH (も): 'mo' for me to hold."
+  "meaning": "A hand on left reaches out and grabs the corner of a temple's roof, trying to hold it up. The temple is heavy and the pilgrims gasp, but the hand does not shake. As long as it can hold on, the temple stands.",
+  "reading": "With the other hand he grabs a wet floor mop and scrubs the temple steps while he holds the roof. MO (も): the mop helps him hold on and keep the temple clean."
  }
 }

@@ -3,81 +3,81 @@
   "meanings": [
    "sword"
   ],
-  "meaning": "A curved sword with a handle on top."
+  "meaning": "A curved sword with a short blade and a tall handle, hanging from a belt."
  },
  "r:牛": {
   "meanings": [
    "cow"
   ],
-  "meaning": "A cow's head: two horns and a long nose."
+  "meaning": "A cow seen from the front, with a pair of horns on top and a long body below."
  },
  "r:弋": {
   "meanings": [
    "stake"
   ],
-  "meaning": "A stake with a notch driven in at an angle."
+  "meaning": "A wooden stake with a notched side and a slanted top, hammered into soft ground."
  },
  "r:世": {
   "meanings": [
    "mat"
   ],
-  "meaning": "A woven mat laid flat with a pole through the middle."
+  "meaning": "A woven mat rolled out flat, with strips crossing through its center."
  },
  "r:足": {
   "meanings": [
    "foot"
   ],
-  "meaning": "A foot with a mouth-shaped ankle and a toe."
+  "meaning": "A big foot with a square heel and a toe, stomping down on the ground."
  },
  "r:丶": {
   "meanings": [
    "dot"
   ],
-  "meaning": "One lonely dot, like a drop of ink."
+  "meaning": "A single dot, like one fat drop of ink falling from a pen onto a clean page."
  },
  "r:王": {
   "meanings": [
    "king"
   ],
-  "meaning": "Three bars for heaven, humans and earth, joined by the king in the middle."
+  "meaning": "A king in a tall robe with three golden stripes, joined by one long belt down the middle."
  },
  "r:丁": {
   "meanings": [
    "nail"
   ],
-  "meaning": "A flat bar with a long vertical stroke ending in a hook, like a nail."
+  "meaning": "A nail with a flat head on top and a long shaft that hooks at the bottom."
  },
  "k:切": {
   "meanings": [
    "cut"
   ],
   "asked": "on",
-  "meaning": "A spoon and a sword: cut with a blade.",
-  "reading": "SETSU (せつ): SET SUshi on the board and cut."
+  "meaning": "A chef swings a sword at a giant wheel of cheese and carves a bent cross into the top. The wheel splits into four tidy pieces with a crisp snap. Swords make poor kitchen knives, but nothing else gives such a clean cut.",
+  "reading": "A red Irish setter dog trots up and snatches a wedge. SEH-TSOO (せつ): the setter wants a slice of the cut cheese."
  },
  "k:古": {
   "meanings": [
    "old"
   ],
   "asked": "kun",
-  "meaning": "A cross on a mouth: ten generations of stories, very old.",
-  "reading": "FOO-RU (ふる): FOOL the old man."
+  "meaning": "In a dusty graveyard a stone cross leans over a cracked tomb, and a wide mouth in the stone gapes open to whisper stories from long ago. The cross is covered in moss and the mouth has no teeth left. Everything about the place is old.",
+  "reading": "Someone has thrown a fur rug over the cross to keep it warm. FOO-ROO (ふる): a fur rug, ancient and threadbare, as old as the stones."
  },
  "k:冬": {
   "meanings": [
    "winter"
   ],
   "asked": "kun",
-  "meaning": "A dragging foot and two drops of ice: trudging through winter.",
-  "reading": "FOO-YOO (ふゆ): a FUR YOU wear in winter."
+  "meaning": "A tired traveler staggers out of the blizzard, dragging one foot behind and leaving a long trail. A single white dot of snow lands on the traveler's nose, then thousands more. The dragging foot, heavy with ice, announces that the season is winter.",
+  "reading": "At the roadside stand a few yew trees, bare and glittering with frost. FOO-YOO (ふゆ): a few yews are all that survive the winter."
  },
  "k:牛": {
   "meanings": [
    "cow"
   ],
   "asked": "kun",
-  "meaning": "The cow radical alone.",
-  "reading": "OOSH (うし): 'oosh!' the cow shoves you."
+  "meaning": "A cow stands in the doorway of a tiny kitchen with her horns scraping the frame, chewing slowly while the cook tries to work around her. She will not budge, and she helps herself to the lettuce. Nothing in the room is bigger than that cow.",
+  "reading": "The cook gasps, 'Ooh, she ate it!' OO-SHEE (うし): that is what everyone says when the cow swallows a whole head of lettuce."
  },
  "k:代": {
   "meanings": [
@@ -86,8 +86,8 @@
    "era"
   ],
   "asked": "on",
-  "meaning": "A person next to a stake: someone stands in as a substitute.",
-  "reading": "DIE (だい): in each era someone must die."
+  "meaning": "A leaning person hammers a stake into the ground to mark a spot, then wanders off, and a younger person takes over the hammer. Each generation drives in a new stake where the last one rotted away. The substitute carries on the same work, again and again, era after era.",
+  "reading": "At every handover the old worker tosses a pair of white dice to see who goes next. DAH-EE (だい): the dice pick the substitute for the next generation."
  },
  "k:主": {
   "meanings": [
@@ -96,8 +96,8 @@
    "lord"
   ],
   "asked": "on",
-  "meaning": "A king with a flame on top: the master of the house.",
-  "reading": "SHOE (しゅ): the master's shoe."
+  "meaning": "A glowing dot hovers over the head of a king and will not leave, no matter how he waves at it. The servants decide the dot has chosen him, and they bow to their new master. From that day the king is lord of the main hall.",
+  "reading": "The master serves a feathered shuttlecock across the great hall, and it lands on the head of the royal servant. SHU (しゅ): the shuttlecock makes the whole court laugh at their lord."
  },
  "k:不": {
   "meanings": [
@@ -106,8 +106,8 @@
    "not"
   ],
   "asked": "on",
-  "meaning": "A pole and a slash blocked by a line and a dot: not allowed.",
-  "reading": "FOO (ふ): 'phew', not that!"
+  "meaning": "A single line is drawn across a doorway, and a tiny guard stands behind it with arms folded. He shakes his head at everyone who approaches and says 'not today.' The tiny guard cannot be argued with, so the answer is always negative.",
+  "reading": "Behind him a foosball table spins its rods, and no ball ever gets through. FOO (ふ): the foosball goalie blocks every shot with a firm 'not' and a negative nod."
  },
  "k:世": {
   "meanings": [
@@ -115,8 +115,8 @@
    "generation"
   ],
   "asked": "on",
-  "meaning": "The mat radical: a world laid out flat.",
-  "reading": "SAY (せい): say hi to the world."
+  "meaning": "A woven mat unrolls over the whole planet like a picnic blanket, and every generation sits on a different square of it. Grandparents, children and grandchildren pass bread along the same mat. The mat holds the entire world.",
+  "reading": "A sailboat with a white sail glides across the mat as though the floor were water. SAY (せい): the sailboat carries the whole world from one generation to the next."
  },
  "k:町": {
   "meanings": [
@@ -124,8 +124,8 @@
    "block"
   ],
   "asked": "kun",
-  "meaning": "A field with a hook: farmland that grew into a town.",
-  "reading": "MAH-CHEE (まち): 'ma, cheese!' in the town."
+  "meaning": "Farmers hammer a giant nail into the middle of an empty field and hang a lantern from it. Houses, shops and a bakery sprout around the nail until the field is covered in tiny streets. Block by block, the field has grown into a town.",
+  "reading": "A child tugs on a coat and shouts, 'Ma, cheese!' MAH-CHEE (まち): the whole town can smell the cheese shop on the next block."
  },
  "k:足": {
   "meanings": [
@@ -134,7 +134,7 @@
    "sufficient"
   ],
   "asked": "kun",
-  "meaning": "The foot radical: that's all you need to walk.",
-  "reading": "AH-SHEE (あし): 'ah, she's got big feet'."
+  "meaning": "A giant foot stomps down in the middle of the town square, and the cobblestones ripple outward. Its leg is as thick as a pillar, and a single step is sufficient to cross the plaza. The only thing anyone remembers about the visit is that huge foot.",
+  "reading": "The foot stops beside an ash tree and kicks it, and acorns rain down on the crowd. AH-SHEE (あし): the ash tree sheds every leaf when the foot stomps on its roots."
  }
 }

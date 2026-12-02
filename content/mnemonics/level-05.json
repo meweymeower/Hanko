@@ -3,103 +3,103 @@
   "meanings": [
    "roof"
   ],
-  "meaning": "A simple pitched roof, like a tent."
+  "meaning": "A pointed roof like a little hat, slanting down on both sides over whatever sits underneath."
  },
  "r:夕": {
   "meanings": [
    "evening"
   ],
-  "meaning": "A crescent moon just rising, with a slash: the evening sky."
+  "meaning": "A crescent moon rising in the evening sky, with one small mark beside it for the first star."
  },
  "r:爿": {
   "meanings": [
    "bed"
   ],
-  "meaning": "A bed seen from the side: tall headboard on the left, mattress on the right."
+  "meaning": "A narrow bed stood on its end, with legs at the bottom and a headboard along one side."
  },
  "r:干": {
   "meanings": [
    "shield"
   ],
-  "meaning": "A tall shield with a crossbar to hold it."
+  "meaning": "A shield with a bar across the top and a stake down the middle, braced to block anything thrown at it."
  },
  "r:母": {
   "meanings": [
    "mom"
   ],
-  "meaning": "A woman holding two little ones close, one in each arm."
+  "meaning": "A mom kneeling with her arms wrapped around her family, with two dots inside for the two kids she is hugging."
  },
  "r:又": {
   "meanings": [
    "claw"
   ],
-  "meaning": "A hand with a hooked claw, ready to grab."
+  "meaning": "A claw with a hooked hand and one more stroke reaching out, grabbing at the air."
  },
  "r:父": {
   "meanings": [
    "axe"
   ],
-  "meaning": "Two hands holding an axe, raised to chop."
+  "meaning": "An axe with a long handle and a blade made of two strokes crossing at the top, ready to chop."
  },
  "r:匕": {
   "meanings": [
    "spoon"
   ],
-  "meaning": "A small spoon with a short handle."
+  "meaning": "A spoon with a curved bowl and a short handle jutting out, ready to scoop up soup."
  },
  "r:ノ": {
   "meanings": [
    "slash"
   ],
-  "meaning": "One quick slash, like a sword cut from top right."
+  "meaning": "One quick slash of a pen, sweeping down from the upper right to the lower left."
  },
  "k:今": {
   "meanings": [
    "now"
   ],
   "asked": "on",
-  "meaning": "A roof with a line under it: shelter right now.",
-  "reading": "KON (こん): 'con'-gratulations, it is now!"
+  "meaning": "A roof is hammered down over a flat line of floorboards just as the first raindrops fall. Everyone at the picnic dashes under it, laughing, and drops their plates onto the line. Not later, not yesterday: right now.",
+  "reading": "A spiral conch shell is blown to call everybody under the roof, and the honk rolls across the whole field. KON (こん): the conch says come in now, before the rain."
  },
  "k:外": {
   "meanings": [
    "outside"
   ],
   "asked": "on",
-  "meaning": "A signpost pointing out into the evening: outside.",
-  "reading": "GUY (がい) standing outside."
+  "meaning": "In the evening, a signpost stands alone in the cold beyond the garden gate, its arm pointing at the first star. Everyone else has gone in for dinner, and the signpost shivers by itself. Out there past the gate is outside.",
+  "reading": "A guide dog in a harness trots through the dusk to fetch the lost traveler from outside. GAH-EE (がい): the guide dog barks and leads everyone back from the dark."
  },
  "k:北": {
   "meanings": [
    "north"
   ],
   "asked": "kun",
-  "meaning": "Two people sitting back to back, turning away from the cold north.",
-  "reading": "KEY-TA (きた): the key is in the north."
+  "meaning": "A bed is pushed against the frosty wall of a cabin, and a giant spoon stands in a frozen bowl of porridge beside it. A compass needle on the bedpost trembles and points straight at the icy wall. That cold direction is north.",
+  "reading": "A walrus in a woolly hat stands beside the bed and plays a keytar. KEE-tah (きた): the keytar wails so loudly that it carries across the whole frozen north."
  },
  "k:午": {
   "meanings": [
    "noon"
   ],
   "asked": "on",
-  "meaning": "A slash over a shield over a cross: the sun is overhead at noon.",
-  "reading": "GO (ご) eat lunch at noon."
+  "meaning": "A cross stands in the village square like a sundial, and a long slanted slash of shadow falls beside it. As the morning goes on, the slash shrinks until it tucks right under the cross. When the shadow disappears, the town bell rings for noon.",
+  "reading": "A gobbler perches on top of the cross at noon and gobbles loudly, waiting for the lunch bell. GO (ご): the cook shouts 'go!' and the whole village runs to eat."
  },
  "k:半": {
   "meanings": [
    "half"
   ],
   "asked": "on",
-  "meaning": "Two dots, then a cross cut right down the middle: split in half.",
-  "reading": "HAN (はん): HAM sandwich cut in half."
+  "meaning": "Two legs stand on top of a round shield as if it were a stage. A butcher slices the shield straight down the middle with one swing, and each side wobbles away on its own. Each piece is exactly half.",
+  "reading": "A big slab of ham is cut in two beside the shield, and the legs take one portion each. HAHN (はん): the ham is sliced so that every guest gets half."
  },
  "k:万": {
   "meanings": [
    "ten thousand"
   ],
   "asked": "on",
-  "meaning": "A pole, a line and a slash: a huge heap of ten thousand.",
-  "reading": "MAN (まん): a MAN with ten thousand coins."
+  "meaning": "A single line of ants marches across the kitchen floor from wall to wall, and a bright slash of sunlight cuts across them like a spotlight. The cook tries to count them, loses track after a few hundred, and decides there must be ten thousand.",
+  "reading": "A ripe orange mango drops from the fruit bowl and lands in the middle of the parade, and the ants swarm over it. MAHN (まん): the mango is big enough to feed all ten thousand of them."
  },
  "k:母": {
   "meanings": [
@@ -107,16 +107,16 @@
    "mom"
   ],
   "asked": "kun",
-  "meaning": "The mom radical: a woman holding her children.",
-  "reading": "HA-HA (はは): Mom laughs 'ha ha'."
+  "meaning": "A mom in an apron stands at the stove at dawn, flipping pancakes with one hand and tying a lunch bag with the other. She hands you a packed lunch and a warm jacket before you have even said good morning. Nobody notices everything the way a mother does.",
+  "reading": "Your mom bursts out laughing when the pancake lands on the dog. HAH-hah (はは): ha ha, the mother's laugh is the loudest in the whole house."
  },
  "k:友": {
   "meanings": [
    "friend"
   ],
   "asked": "on",
-  "meaning": "A slash, a line and a claw: friends reach out and grab your hand.",
-  "reading": "YOU (ゆう) are my friend."
+  "meaning": "A reaching arm stretches across a fence, and a furry claw reaches back from the other side. They grab each other in a hearty handshake, and neither one will let go. A friend is someone who holds on like that.",
+  "reading": "A white unicorn with one horn hops over the fence and bows to the pair. YOO (ゆう): the unicorn says 'you!' to the friend who showed up first."
  },
  "k:父": {
   "meanings": [
@@ -124,7 +124,7 @@
    "dad"
   ],
   "asked": "kun",
-  "meaning": "The axe radical: dad chops the firewood.",
-  "reading": "CHEE-CHEE (ちち): Dad's axe goes chee-chee."
+  "meaning": "A dad in a plaid shirt splits firewood in the backyard with a shiny axe, and each crack sends logs flying. The kids cheer, and he stacks the wood neatly so that the whole family stays warm all winter. Nobody splits wood like a father.",
+  "reading": "A little chick follows him around the woodpile, cheeping 'chee-chee' at every swing. CHEE-chee (ちち): the chick is sure that dad is its father too."
  }
 }

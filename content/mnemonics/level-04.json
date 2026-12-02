@@ -3,51 +3,51 @@
   "meanings": [
    "water drop"
   ],
-  "meaning": "A stream with drops splashing off both sides."
+  "meaning": "A single water drop falls down the middle, with a splash of spray flying out on each side."
  },
  "r:土": {
   "meanings": [
    "ground"
   ],
-  "meaning": "A sapling poking up from the ground line."
+  "meaning": "A flat line of ground with a short post stuck upright into it and a crossbar near the top."
  },
  "r:白": {
   "meanings": [
    "pearl"
   ],
-  "meaning": "A pearl with a tiny ray shining off its top."
+  "meaning": "A round pearl with one tiny glint of light on top, gleaming inside its shell."
  },
  "r:火": {
   "meanings": [
    "flame"
   ],
-  "meaning": "A campfire: a flame in the middle, sparks flying to both sides."
+  "meaning": "A flame leaping up from a log, with a spark flying off on each side."
  },
  "r:工": {
   "meanings": [
    "girder"
   ],
-  "meaning": "An I-beam girder: top flange, web, bottom flange."
+  "meaning": "A steel girder shaped like a capital I, with a flat flange at the top and another at the bottom."
  },
  "r:生": {
   "meanings": [
    "sprout"
   ],
-  "meaning": "A sprout pushing up through layers of soil."
+  "meaning": "A green sprout pushing up out of a line of ground, with leaves unfolding on both sides."
  },
  "r:ナ": {
   "meanings": [
    "reaching arm"
   ],
-  "meaning": "A horizontal stroke with a slanting stroke falling down-left from it, like an arm reaching out."
+  "meaning": "A reaching arm stretched out sideways, with a hooked hand and a long slanting limb behind it."
  },
  "k:水": {
   "meanings": [
    "water"
   ],
   "asked": "on",
-  "meaning": "The water drop radical: a stream with splashes.",
-  "reading": "A SWEET (すい) drink of water."
+  "meaning": "A fat water drop falls from a leaky ceiling and splits into little streaks that fly out to each side. Soon the whole kitchen has a puddle on the floor, and a duck in rain boots paddles in. That is what water does when nobody stops it.",
+  "reading": "A street sweeper arrives with a broom and pushes the puddle out the door. SOO-EE (すい): the sweeper swishes the water away in one long stroke."
  },
  "k:土": {
   "meanings": [
@@ -56,8 +56,8 @@
    "ground"
   ],
   "asked": "on",
-  "meaning": "A sapling growing out of the soil.",
-  "reading": "DOH! (ど) I stepped in the dirt."
+  "meaning": "A short stake is pounded into the ground with a wooden mallet, with a flat line at the bottom and a crossbar near the top. Worms wriggle up around it, and a farmer kneels to scoop up a fistful of dark, crumbly soil. That is the soil under your feet.",
+  "reading": "He carries the soil down to a wooden dock on the lake and spreads it over a garden bed built on the planks. DO (ど): on the dock, the soil is all the ground the plants have."
  },
  "k:木": {
   "meanings": [
@@ -65,16 +65,16 @@
    "wood"
   ],
   "asked": "on",
-  "meaning": "Trunk, branches and roots: a tree.",
-  "reading": "A MOCK (もく) tree made of wood."
+  "meaning": "A tree stands alone in a meadow with a straight trunk, two branches stretching sideways, and roots splayed below like toes. A woodpecker drums on the trunk while a squirrel stuffs acorns into a knot in the bark. Birds, squirrels, and beetles all live in the same tree.",
+  "reading": "A thick hardback book lies at its foot, bound in covers of wood from the tree. BOH-KOO (ぼく): the book is so heavy that the woodpecker needs both feet to carry it."
  },
  "k:白": {
   "meanings": [
    "white"
   ],
   "asked": "kun",
-  "meaning": "A pearl glowing pure white.",
-  "reading": "SHE-ROW (しろ): she rows a white boat."
+  "meaning": "A giant pearl sits in an open oyster with a small ray of light on top, and it glows so brightly that the whole seabed turns pale. Every fish that swims past is bleached the color of snow. The pearl makes everything white.",
+  "reading": "A diver sees the glow from above and rows out in a boat painted white to match. SHEE-roh (しろ): 'she row' the white boat all the way to the pearl."
  },
  "k:天": {
   "meanings": [
@@ -82,32 +82,32 @@
    "sky"
   ],
   "asked": "on",
-  "meaning": "A big person with a line above their head: the sky is right there.",
-  "reading": "TEN (てん) angels live in heaven."
+  "meaning": "A big camper stands in a meadow with a long line of silver cloud stretched just above his head. He reaches both arms up as far as they go and swears he can touch the sky. Whatever lies past that line is heaven.",
+  "reading": "That night he pitches a striped camping tent under the clouds and unzips the roof to stare at the sky. TEN (てん): the tent is his little window onto heaven."
  },
  "k:火": {
   "meanings": [
    "fire"
   ],
   "asked": "on",
-  "meaning": "The flame radical: a fire with sparks.",
-  "reading": "A CAR (か) is on fire."
+  "meaning": "A flame leaps up from a pile of logs at a campsite, with a spark flying out on each side. A marshmallow on a stick gets too close and bursts into a tiny torch. The stick is smoking and the marshmallow is black: that is what fire does.",
+  "reading": "A small red car skids into the campsite, and its driver leaps out to stamp on the sparks. KAH (か): the car arrived just in time to stop the fire spreading."
  },
  "k:右": {
   "meanings": [
    "right"
   ],
   "asked": "kun",
-  "meaning": "A slash, a line and a mouth: you eat with the hand on the right.",
-  "reading": "ME-GEE (みぎ): 'me, gee!' as I turn right."
+  "meaning": "A reaching arm stretches across the dinner table, carrying a bite of noodles straight to a hungry mouth. Most people use the same arm every time, the one that also shakes hands. That is the right hand doing its job.",
+  "reading": "The arm waves at the mouth and shouts, 'Me, gee, pick me!' because it always wants the next bite. MEE-gee (みぎ): the right arm is the one yelling 'me, gee!'"
  },
  "k:左": {
   "meanings": [
    "left"
   ],
   "asked": "kun",
-  "meaning": "A slash, a line and a girder: you hold your tools in your left.",
-  "reading": "HE-DAH-REE (ひだり): 'he dared me' to go left."
+  "meaning": "A reaching arm grabs a heavy girder swinging from a crane and steadies it while the builder hammers with the other hand. This is the helper arm, the one that holds the beam and never gets any credit. It is the left.",
+  "reading": "The foreman yells, 'Hey, Darry!' so Darry knows to hold the girder with his left arm. HEE-dah-ree (ひだり): Darry's left arm is the one that does the holding."
  },
  "k:生": {
   "meanings": [
@@ -116,7 +116,7 @@
    "raw"
   ],
   "asked": "on",
-  "meaning": "A sprout bursting through the soil: new life.",
-  "reading": "SAY (せい) hello to new life."
+  "meaning": "A tiny sprout pushes up through a crack in a concrete sidewalk and lifts the slab a little as it grows. A passing jogger stops, kneels, and watches the first two leaves unfold. A new life has just begun out of nothing.",
+  "reading": "A sailboat with a white sail floats by on the puddle beside the crack, and the jogger says hello. SAY (せい): the sailboat sets off to celebrate the first day of the sprout's life."
  }
 }

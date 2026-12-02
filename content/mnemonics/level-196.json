@@ -1,0 +1,89 @@
+{
+ "k:逝": {
+  "meanings": [
+   "die",
+   "depart"
+  ],
+  "asked": "on",
+  "meaning": "An axe and a road with a hand: you travel the road to depart this life.",
+  "reading": "SEH-ee (せい): SAY goodbye."
+ },
+ "k:匿": {
+  "meanings": [
+   "hide",
+   "shelter"
+  ],
+  "asked": "on",
+  "meaning": "A box with grass and a mouth: hide inside the box.",
+  "reading": "TOH-koo (とく): TOKE-oo hides."
+ },
+ "k:寡": {
+  "meanings": [
+   "widow",
+   "few"
+  ],
+  "asked": "on",
+  "meaning": "A roof over a face and a blade: under the roof alone is the widow.",
+  "reading": "KAH (か): CAR for the widow."
+ },
+ "k:痢": {
+  "meanings": [
+   "diarrhea"
+  ],
+  "asked": "on",
+  "meaning": "A sickness frame with grain and a knife: grain cuts through the sick stomach.",
+  "reading": "REE (り): a RE-ally bad stomach."
+ },
+ "k:坑": {
+  "meanings": [
+   "pit",
+   "mine shaft"
+  ],
+  "asked": "on",
+  "meaning": "Soil and a lid and a table: soil dug into a pit.",
+  "reading": "KOH (こう): KO-al mine pit."
+ },
+ "k:藍": {
+  "meanings": [
+   "indigo"
+  ],
+  "asked": "on",
+  "meaning": "Grass over a dish and a retainer: indigo plant in a dish.",
+  "reading": "RAHN (らん): RAN to buy indigo."
+ },
+ "k:畔": {
+  "meanings": [
+   "paddy ridge",
+   "bank"
+  ],
+  "asked": "on",
+  "meaning": "A field and a half: the half-wall of a field is the ridge.",
+  "reading": "HAHN (はん): HAM on the ridge."
+ },
+ "k:唄": {
+  "meanings": [
+   "ballad",
+   "song"
+  ],
+  "asked": "on",
+  "meaning": "A mouth and a shell: you open your mouth for a shell-song.",
+  "reading": "BAI (ばい): BYE ballad."
+ },
+ "k:拷": {
+  "meanings": [
+   "torture"
+  ],
+  "asked": "on",
+  "meaning": "A hand and an old man: an old man's hand tortures.",
+  "reading": "GOH (ごう): GO away torture."
+ },
+ "k:渓": {
+  "meanings": [
+   "valley",
+   "mountain stream"
+  ],
+  "asked": "on",
+  "meaning": "Water and a claw over soil: a stream clawing through soil into a valley.",
+  "reading": "KEH-ee (けい): KAY valley."
+ }
+}

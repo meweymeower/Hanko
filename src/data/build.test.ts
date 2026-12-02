@@ -67,7 +67,8 @@ describe('real content', () => {
     for (const l of levels) {
       expect(l.kanji.length).toBeGreaterThanOrEqual(8);
       expect(l.kanji.length).toBeLessThanOrEqual(10);
-      expect(l.vocab.length).toBeGreaterThan(0);
+      if (l.level <= 27) expect(l.vocab.length).toBeGreaterThan(0); // later levels have rarer kanji and can have none
     }
+    expect(levels.flatMap((l) => l.vocab).length).toBeGreaterThan(1000);
   });
 });

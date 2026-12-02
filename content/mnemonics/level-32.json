@@ -1,0 +1,14 @@
+{
+  "r:舟": { "meanings": ["boat"], "meaning": "A little rowboat seen from the side, with a hull and a bench." },
+  "r:支": { "meanings": ["branch"], "meaning": "A cross with a claw hanging off it, like a hand holding a branch." },
+  "k:失": { "meanings": ["lose", "error"], "asked": "on", "meaning": "A slash, a person and a pair under a big person: the person slips from a pair of big hands and loses what he held.", "reading": "SHEE-TSOO (しつ): 'She, sue!' she says, having lost her keys." },
+  "k:末": { "meanings": ["end", "tip"], "asked": "on", "meaning": "A tree with a long line across the top: the long branch reaches out to the very end, the tip of the tree.", "reading": "MAH-TSOO (まつ): the pine tree 'matsu' stands at the end of the road." },
+  "k:未": { "meanings": ["not yet"], "asked": "on", "meaning": "A tree with a short top branch: the tree's top is not yet as long as the one below. It has not grown yet.", "reading": "ME (み): 'Me?' says the sprout. 'Not yet.'" },
+  "k:船": { "meanings": ["ship"], "asked": "kun", "meaning": "A boat with a mouth and legs: a big ship has a mouth for cargo and legs holding it up.", "reading": "FOO-NEH (ふね): the 'foo' of the ship's horn, 'neh!'" },
+  "k:欠": { "meanings": ["lack", "gap"], "asked": "on", "meaning": "A person wrapped in a yawn: the yawning person lacks sleep.", "reading": "KEH-TSOO (けつ): 'Ketchup!' he says, still lacking something to eat." },
+  "k:雪": { "meanings": ["snow"], "asked": "kun", "meaning": "Rain with a comb under it: snow falls like rain, combing across the ground.", "reading": "YOO-KEE (ゆき): 'You key!' you say, handing me the snow-shovel key." },
+  "k:対": { "meanings": ["opposite", "versus"], "asked": "on", "meaning": "A tattoo and an inch: two opposite sides stand an inch apart, each marked with a tattoo.", "reading": "TIE (たい): the opposite team wears a tie." },
+  "k:決": { "meanings": ["decide"], "asked": "on", "meaning": "A splash, a person and a big pair: you decide to jump into the water with a big splash.", "reading": "KEH-TSOO (けつ): he decides with a coin toss, keh-tsoo!" },
+  "k:数": { "meanings": ["number", "count"], "asked": "on", "meaning": "Rice grains and a woman with a whip: the woman counts each grain, and the whip keeps her counting numbers.", "reading": "SOO (すう): 'Sue, count them!' is the number." },
+  "k:支": { "meanings": ["support", "branch"], "asked": "on", "meaning": "A cross with a claw on it: the claw supports a branch from below.", "reading": "SHE (し): she supports the branch." }
+}

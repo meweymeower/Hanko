@@ -32,7 +32,10 @@ export function renderDashboard(root: HTMLElement, ctx: Ctx) {
   };
 
   const open = unlockedLevels(ctx.items, ctx.progress);
-  const levels = [...new Set(ctx.items.map((i) => i.level))].sort((a, b) => a - b).map((lv) => {
+  const allLevels = [...new Set(ctx.items.map((i) => i.level))].sort((a, b) => a - b);
+  // Show every open level plus the next two locked ones; 200+ rows would bury the page.
+  const lastShown = Math.max(0, ...open) + 2;
+  const levels = allLevels.filter((lv) => lv <= lastShown).map((lv) => {
     const b = levelBreakdown(ctx.items, ctx.progress, lv);
     const total = GROUPS.reduce((s, g) => s + b[g], 0);
     const kp = levelProgress(ctx.items, ctx.progress, lv);

@@ -1,0 +1,14 @@
+{
+  "r:面": { "meanings": ["mask"], "meaning": "A flat mask with a frame and an eye slit in the middle." },
+
+  "k:治": { "meanings": ["reign", "peace"], "asked": "on", "meaning": "A splash, an elbow and a mouth: the ruler calms the water to reign in peace.", "reading": "JEE (じ): 'Gee!' the ruler cheers (じ)." },
+  "k:取": { "meanings": ["take", "fetch"], "asked": "on", "meaning": "An ear and a claw: grab the ear to take it.", "reading": "SHOO (しゅ): 'Shoo!' you take the fly away (しゅ)." },
+  "k:面": { "meanings": ["face", "mask"], "asked": "on", "meaning": "A mask with an eye: the face behind the mask.", "reading": "MEHN (めん): a MEN (めん) face." },
+  "k:係": { "meanings": ["person in charge", "duty"], "asked": "on", "meaning": "A leaning person with a string, a thread and tiny dots: the person in charge ties the strings.", "reading": "KAY (けい): the person in charge says 'KAY' (けい)." },
+  "k:守": { "meanings": ["protect", "guard"], "asked": "on", "meaning": "A canopy over an inch: a canopy protects you.", "reading": "SHOO (しゅ): you SHOO away thieves (しゅ) to guard the house." },
+  "k:存": { "meanings": ["exist"], "asked": "on", "meaning": "A child under a line: a child exists.", "reading": "SOHN (そん): the SON (そん) exists." },
+  "k:危": { "meanings": ["danger", "dangerous"], "asked": "on", "meaning": "A wrapped seal on a cliff: a dangerous place.", "reading": "KEE (き): the KEY (き) is in a dangerous place." },
+  "k:園": { "meanings": ["park", "garden"], "asked": "on", "meaning": "A cage of robes and ground: a park with a fence.", "reading": "EHN (えん): the park is full of EN (えん) money." },
+  "k:辞": { "meanings": ["resign", "word"], "asked": "on", "meaning": "A tongue and a needle: sharp words make you resign.", "reading": "JEE (じ): 'Gee' (じ), I resign." },
+  "k:険": { "meanings": ["steep", "dangerous place"], "asked": "on", "meaning": "A mound with a mouth and a roof: a steep mountain.", "reading": "KEHN (けん): KEN (けん) climbs the steep mountain." }
+}

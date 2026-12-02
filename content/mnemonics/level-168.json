@@ -1,0 +1,91 @@
+{
+ "k:邸": {
+  "meanings": [
+   "residence",
+   "mansion"
+  ],
+  "asked": "on",
+  "meaning": "A clan with a town on the right: the clan's own grand town house is a residence.",
+  "reading": "TEH-EE (てい): 'TAY, eee!' the butler squeals in the mansion hall."
+ },
+ "k:郡": {
+  "meanings": [
+   "county",
+   "district"
+  ],
+  "asked": "on",
+  "meaning": "A line, a mouth and a slash beside a town on the right: the mayor shouts orders across the whole county.",
+  "reading": "GOON (ぐん): the GOON guards patrol the county."
+ },
+ "k:浦": {
+  "meanings": [
+   "bay",
+   "inlet"
+  ],
+  "asked": "on",
+  "meaning": "Splash, cross, bucket and dot: a bucket splashed into the water makes ripples in a calm bay.",
+  "reading": "HOH (ほ): 'HO!' sailors cry as they sail into the bay."
+ },
+ "k:釈": {
+  "meanings": [
+   "explanation"
+  ],
+  "asked": "on",
+  "meaning": "A paw print, rice, and a sprawl with a dot: you follow the paw prints in the rice to find the explanation.",
+  "reading": "SHAH-KOO (しゃく): SHACK-oo, the explanation comes from a cuckoo in a shack."
+ },
+ "k:喚": {
+  "meanings": [
+   "yell",
+   "scream"
+  ],
+  "asked": "on",
+  "meaning": "A mouth, a big person on stilts, wrapped in a frame: a big mouth in a frame yelling for help.",
+  "reading": "KAHN (かん): 'CAN!' he yells, 'I can get out!'"
+ },
+ "k:貞": {
+  "meanings": [
+   "chastity",
+   "fidelity"
+  ],
+  "asked": "on",
+  "meaning": "A shell, an eye and legs under a signpost: she keeps her eyes on the one shell she was promised, faithful.",
+  "reading": "TEH-EE (てい): 'TAY!' she says, tea for the faithful one."
+ },
+ "k:玄": {
+  "meanings": [
+   "mysterious",
+   "black"
+  ],
+  "asked": "on",
+  "meaning": "A lid over thread: a thread hidden under a lid is a deep, dark mystery.",
+  "reading": "GEN (げん): GEN the wizard guards the mysterious secret."
+ },
+ "k:聡": {
+  "meanings": [
+   "wise",
+   "clever"
+  ],
+  "asked": "on",
+  "meaning": "An ear, a heart, legs and an elbow: wise people listen with the ear and think with the heart.",
+  "reading": "SOH (そう): 'SO,' says the wise one, 'so listen.'"
+ },
+ "k:苗": {
+  "meanings": [
+   "seedling",
+   "sapling"
+  ],
+  "asked": "on",
+  "meaning": "Grass over a field: tiny green shoots poking up in the field are seedlings.",
+  "reading": "BYOH (びょう): BYOH, a beautiful yo-yo hangs on the seedling."
+ },
+ "k:媛": {
+  "meanings": [
+   "princess",
+   "beautiful woman"
+  ],
+  "asked": "on",
+  "meaning": "A woman with a slash, claw and talons: the princess has claws, grabbing everything.",
+  "reading": "EN (えん): the princess is on the phone, 'N-N, ENd the call.'"
+ }
+}

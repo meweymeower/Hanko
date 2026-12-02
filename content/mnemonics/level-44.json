@@ -1,0 +1,14 @@
+{
+  "r:犭": { "meanings": ["dog on left"], "meaning": "A small dog leaping, drawn as a curved shape on the left side." },
+
+  "k:変": { "meanings": ["change", "strange"], "asked": "on", "meaning": "A lid over a dragging foot: stepping under a lid changes you into something strange.", "reading": "HEN (へん): a HEN (へん) turned into a duck, how strange." },
+  "k:式": { "meanings": ["ceremony", "style"], "asked": "on", "meaning": "A girder tied to a stake: build the stage for the ceremony.", "reading": "SHEE-KEE (しき): the guests are SHEEKy (しき) at the ceremony." },
+  "k:夫": { "meanings": ["husband"], "asked": "on", "meaning": "A big person with a pair on top: a husband stands tall.", "reading": "FOO (ふ): 'Foo!' says the husband (ふ)." },
+  "k:単": { "meanings": ["simple", "single"], "asked": "on", "meaning": "Sparkle over a field and a cross: one simple field with a cross.", "reading": "TAHN (たん): a TAN (たん) is simple." },
+  "k:列": { "meanings": ["row", "file"], "asked": "on", "meaning": "Bones and a knife: bones lined up in a row.", "reading": "REH-TSOO (れつ): LET sue (れつ) stand in the row." },
+  "k:晴": { "meanings": ["sunny", "clear up"], "asked": "on", "meaning": "A sun beside azure sky: the sky is clear and sunny.", "reading": "SAY (せい): 'SAY (せい), it's sunny!'" },
+  "k:晩": { "meanings": ["night"], "asked": "on", "meaning": "A sun on stilts with a pardon: the sun is pardoned and night comes.", "reading": "BAHN (ばん): the BAND (ばん) plays all night." },
+  "k:猫": { "meanings": ["cat"], "asked": "on", "meaning": "A dog on the left and a field of grass: a small animal in the grass, a cat.", "reading": "BYOH (びょう): the cat says 'BYOH' (びょう), a funny meow." },
+  "k:政": { "meanings": ["politics", "government"], "asked": "on", "meaning": "A line, a stop sign and a whip: government stops you with a whip.", "reading": "SEH (せい): 'Say' (せい), the politician talks." },
+  "k:関": { "meanings": ["connection", "barrier"], "asked": "on", "meaning": "A gate with twins and a big person: a connection through the barrier.", "reading": "KAHN (かん): the CAN (かん) is the barrier connection." }
+}

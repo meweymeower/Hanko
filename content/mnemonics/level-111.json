@@ -1,0 +1,104 @@
+{
+ "r:乃": {
+  "meanings": [
+   "bent hook"
+  ],
+  "meaning": "A short slash that bends into a hook, like a bent fishing hook."
+ },
+ "r:鬼": {
+  "meanings": [
+   "ghost"
+  ],
+  "meaning": "A ghost with a big head, a ghostly tail and floating legs."
+ },
+ "k:施": {
+  "meanings": [
+   "give",
+   "bestow"
+  ],
+  "asked": "on",
+  "meaning": "A compass-pointed snake slithers by with a line: it bestows its gifts.",
+  "reading": "SHEE (し): 'SHE' gives alms."
+ },
+ "k:護": {
+  "meanings": [
+   "protect",
+   "safeguard"
+  ],
+  "asked": "on",
+  "meaning": "Speech from a short-tailed bird in the grass, with a claw: it protects its nest by calling.",
+  "reading": "GOH (ご): 'GO!' protect the nest."
+ },
+ "k:幹": {
+  "meanings": [
+   "tree trunk",
+   "main part"
+  ],
+  "asked": "on",
+  "meaning": "A shield with a sun and a roof: the shield-like trunk holds up the sun and shade.",
+  "reading": "KAN (かん): a KAN rests on the trunk."
+ },
+ "k:張": {
+  "meanings": [
+   "stretch",
+   "spread"
+  ],
+  "asked": "on",
+  "meaning": "A bow with long hair: you stretch the bowstring long.",
+  "reading": "CHOH (ちょう): 'CHOW!' stretch it tight."
+ },
+ "k:崎": {
+  "meanings": [
+   "cape",
+   "promontory"
+  ],
+  "asked": "kun",
+  "meaning": "A mountain with a big mouth: a cape juts into the sea like a big mouth.",
+  "reading": "SAH-KEE (さき): the SACKY cape at the edge."
+ },
+ "k:秀": {
+  "meanings": [
+   "excel",
+   "excellence"
+  ],
+  "asked": "on",
+  "meaning": "Grain with a bent hook: the finest grain excels.",
+  "reading": "SHOO (しゅう): 'SHOO' the weeds, the grain excels."
+ },
+ "k:看": {
+  "meanings": [
+   "watch over",
+   "see"
+  ],
+  "asked": "on",
+  "meaning": "A hand over an eye: you shade your eye to watch over a patient.",
+  "reading": "KAN (かん): 'CAN' you watch over him?"
+ },
+ "k:俳": {
+  "meanings": [
+   "haiku",
+   "actor"
+  ],
+  "asked": "on",
+  "meaning": "A leaning person against the opposite wall: an actor reads a haiku.",
+  "reading": "HAI (はい): 'HI,' says the actor."
+ },
+ "k:鬼": {
+  "meanings": [
+   "ghost",
+   "devil"
+  ],
+  "asked": "kun",
+  "meaning": "A ghost with a field for a head, on stilts, with a spoon and an elbow: an ogre.",
+  "reading": "OH-NEE (おに): 'OH, knee!' says the ogre."
+ },
+ "k:展": {
+  "meanings": [
+   "unfold",
+   "expand"
+  ],
+  "asked": "on",
+  "meaning": "A sprawl with a pole and garment: the garment unfolds.",
+  "reading": "TEN (てん): TEN fans expand."
+ }
+}

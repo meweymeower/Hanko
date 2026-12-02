@@ -1,0 +1,14 @@
+{
+  "r:身": { "meanings": ["body"], "meaning": "A side view of a body with a round belly and a leg stretched out." },
+
+  "k:第": { "meanings": ["ordinal prefix", "No."], "asked": "on", "meaning": "Bamboo and a bow: the bamboo arrows are numbered in order, first, second and third.", "reading": "DYE (だい): DIE hard fan, number one." },
+  "k:僕": { "meanings": ["I", "me (male)"], "asked": "on", "meaning": "A leaning person with a sheep and twins: a boy leaning beside his sheep says I am here.", "reading": "BOH-koo (ぼく): BOKU, it's me." },
+  "k:暑": { "meanings": ["hot", "sultry"], "asked": "on", "meaning": "A sun over an old man: the old man sweats under the hot sun.", "reading": "SHOH (しょ): SHOW me the shade, it's hot." },
+  "k:整": { "meanings": ["organize", "arrange"], "asked": "on", "meaning": "A whip, a pole, a line, a mouth and a stop sign: whip the mess into order and stop it from spreading.", "reading": "SAY (せい): SAY who organized this." },
+  "k:器": { "meanings": ["utensil", "vessel"], "asked": "on", "meaning": "Four mouths around a big thing: many vessels around a big plate.", "reading": "KEE (き): KEY in the utensil drawer." },
+  "k:士": { "meanings": ["samurai", "gentleman"], "asked": "on", "meaning": "A short line over a long one, the samurai.", "reading": "SHEE (し): SHE is a samurai." },
+  "k:標": { "meanings": ["signpost", "mark"], "asked": "on", "meaning": "A tree with a basket, an altar and a tiny dot: a signpost made of wood carries the mark.", "reading": "HYOH (ひょう): HEE-YO! follow the signpost." },
+  "k:養": { "meanings": ["foster", "raise"], "asked": "on", "meaning": "A sheep and a meal: feed the sheep a meal to raise it.", "reading": "YOH (よう): YO, raise the lamb." },
+  "k:謝": { "meanings": ["apologize", "thank"], "asked": "on", "meaning": "Speech, a body and an inch: speak and bow your whole body an inch to apologize.", "reading": "SHAH (しゃ): SHAH! sorry." },
+  "k:詩": { "meanings": ["poem", "poetry"], "asked": "on", "meaning": "Speech and ground with an inch: speech measured out an inch at a time is a poem.", "reading": "SHEE (し): SHE writes a poem." }
+}

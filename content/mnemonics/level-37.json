@@ -1,0 +1,14 @@
+{
+  "r:戈": { "meanings": ["halberd"], "meaning": "A long spear with a curved blade and a slash through it, like a halberd." },
+  "r:衤": { "meanings": ["robe"], "meaning": "A small robe on the left with a collar and a sleeve." },
+  "k:顔": { "meanings": ["face"], "asked": "kun", "meaning": "A standing page with a cliff and whiskers: the face is a page with a cliff of a brow and whiskers.", "reading": "KAH-OH (かお): 'Cow!' on your face." },
+  "k:酒": { "meanings": ["sake", "alcohol"], "asked": "kun", "meaning": "A splash and a wine jar: sake splashes out of the wine jar.", "reading": "SAH-KEH (さけ): 'Sack, eh?' of sake." },
+  "k:鳴": { "meanings": ["chirp", "cry"], "asked": "on", "meaning": "A mouth and a bird: the bird opens its mouth and chirps.", "reading": "MAY (めい): 'May' the bird chirp." },
+  "k:戦": { "meanings": ["war", "battle"], "asked": "on", "meaning": "A field, sparkles, a cross and a halberd: soldiers fight over a field with halberds in a battle.", "reading": "SEN (せん): 'Sen' goes to war." },
+  "k:成": { "meanings": ["become"], "asked": "on", "meaning": "A slash and a halberd: the weapon becomes something new with one slash.", "reading": "SAY (せい): 'Say!' what you become." },
+  "k:初": { "meanings": ["first time", "beginning"], "asked": "on", "meaning": "A robe and a sword: the first time you make a robe, you cut with a sword.", "reading": "SHOH (しょ): the show is the first." },
+  "k:指": { "meanings": ["finger"], "asked": "kun", "meaning": "A hand on the left, a spoon and a sun: the finger holds a spoon in the sun.", "reading": "YOO-BEE (ゆび): 'You, B!' says the finger." },
+  "k:共": { "meanings": ["together"], "asked": "on", "meaning": "Legs and a twin pair: both together.", "reading": "KYOH (きょう): 'Key, oh!' together." },
+  "k:利": { "meanings": ["profit", "advantage"], "asked": "on", "meaning": "Grain and a knife: cutting grain gives a profit.", "reading": "REE (り): 'Ree!' for profit." },
+  "k:争": { "meanings": ["contend", "argue"], "asked": "on", "meaning": "A comb, a line and a hook with a wrap: two people contend over a comb on a hook.", "reading": "SOH (そう): 'So!' they argue." }
+}

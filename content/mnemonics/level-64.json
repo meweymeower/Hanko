@@ -1,0 +1,14 @@
+{
+  "r:髟": { "meanings": ["long mane"], "meaning": "A long mane flowing down from the head like a waterfall of hair." },
+  "r:禸": { "meanings": ["paw print"], "meaning": "A frame with an animal paw print stamped inside it." },
+
+  "k:御": { "meanings": ["honorable", "govern"], "asked": "on", "meaning": "A slash, a stop sign, a seal and a step: the honorable lord steps forward and governs.", "reading": "GOH (ご): 'GO!' says the honorable one." },
+  "k:吹": { "meanings": ["blow"], "asked": "on", "meaning": "A yawn from a wide mouth: you blow out air.", "reading": "SWEE (すい): the SWEEt breeze you blow." },
+  "k:到": { "meanings": ["arrival", "reach"], "asked": "on", "meaning": "A knife arrives at the ground with an elbow: the arrival of the fresh arrow.", "reading": "TOH (とう): TOE arrives first." },
+  "k:髪": { "meanings": ["hair"], "asked": "on", "meaning": "A long mane with a whisker, a line and a dragging foot: the hair of your head.", "reading": "HAH-TSOO (はつ): HA, TSU! the hair gets caught." },
+  "k:疲": { "meanings": ["exhausted", "tired"], "asked": "on", "meaning": "A sickbed with a pelt and a claw: you collapse, exhausted.", "reading": "HEE (ひ): 'HEE... I'm tired.'" },
+  "k:歳": { "meanings": ["age", "year-end"], "asked": "on", "meaning": "A slash, stop sign and tiny halberd: another year goes by, and your age grows.", "reading": "SIGH (さい): you SIGH at your age." },
+  "k:偶": { "meanings": ["by chance", "even number"], "asked": "on", "meaning": "A leaning person, a field, a frame and a paw print: by chance you stumble on a track.", "reading": "GOO (ぐう): 'GOO' is by chance on your shoe." },
+  "k:頂": { "meanings": ["top", "receive"], "asked": "on", "meaning": "A nail-like line over a page with a hook: the very top of the head.", "reading": "CHOH (ちょう): a CHOW at the top of the mountain." },
+  "k:偉": { "meanings": ["admirable", "great"], "asked": "on", "meaning": "A leaning person who speaks with a mouth and leather straps: admirable and great.", "reading": "EE (い): 'EE!' you cry in awe." }
+}

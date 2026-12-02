@@ -1,0 +1,15 @@
+{
+  "r:酉": { "meanings": ["wine jar"], "meaning": "A tall jar with a narrow neck and a cross inside, like a pot of wine." },
+  "r:豆": { "meanings": ["beans"], "meaning": "A tall stand with a bowl on top and beans inside." },
+  "r:黄": { "meanings": ["yellow"], "meaning": "A field of yellow with grass on top and legs below." },
+  "k:調": { "meanings": ["tune", "investigate"], "asked": "on", "meaning": "Speech and a mouth, soil and a frame: you tune the speech until the soil of the sound is just right.", "reading": "CHOH (ちょう): choir tunes." },
+  "k:進": { "meanings": ["advance", "progress"], "asked": "on", "meaning": "A road and a short-tailed bird: the bird advances down the road.", "reading": "SHEEN (しん): a shin goes forward." },
+  "k:求": { "meanings": ["request", "want"], "asked": "on", "meaning": "A line, water and a dot: you request a drop of water.", "reading": "KYOO (きゅう): 'Cue!' you request." },
+  "k:配": { "meanings": ["distribute"], "asked": "on", "meaning": "A wine jar and a coiled self: you distribute the wine jar to yourself and others.", "reading": "HIGH (はい): 'Hi!' you say as you distribute." },
+  "k:葉": { "meanings": ["leaf"], "asked": "kun", "meaning": "Grass over a mat and a tree: a leaf is the grass mat on a tree.", "reading": "HAH (は): 'Ha!' says the leaf." },
+  "k:落": { "meanings": ["fall", "drop"], "asked": "on", "meaning": "Grass, a splash, a dragging foot and a mouth: the grass gets a splash as the mouth drops.", "reading": "RAH-KOO (らく): 'Rock!' falls." },
+  "k:頭": { "meanings": ["head"], "asked": "kun", "meaning": "Beans on a page: a head is a bean-shaped page of thoughts.", "reading": "AH-TAH-MAH (あたま): 'Ah, Tom, Ma!' your head hurts." },
+  "k:横": { "meanings": ["sideways", "horizontal"], "asked": "on", "meaning": "A tree and the yellow: a tree lying sideways in a yellow field.", "reading": "OH (おう): 'Oh!' the tree lies sideways." },
+  "k:路": { "meanings": ["path", "route"], "asked": "on", "meaning": "A foot, a dragging foot and a mouth: footsteps along a path, with a mouth giving directions.", "reading": "ROH (ろ): 'Row!' down the path." },
+  "k:速": { "meanings": ["fast"], "asked": "on", "meaning": "A road and a bundle of tree: a fast runner dashes down the road past the trees.", "reading": "SOH-KOO (そく): 'So, quick!' he is fast." }
+}

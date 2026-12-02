@@ -1,0 +1,14 @@
+{
+  "r:血": { "meanings": ["blood"], "meaning": "A dish with one drop of blood sitting on top." },
+
+  "k:州": { "meanings": ["state", "province"], "asked": "on", "meaning": "A pole, a river and dots: three rivers cut a state into regions.", "reading": "SHOO (しゅう): SHOO, a state is not a zoo." },
+  "k:血": { "meanings": ["blood"], "asked": "kun", "meaning": "A single drop of blood in a dish.", "reading": "CHEE (ち): CHEESE with blood." },
+  "k:星": { "meanings": ["star"], "asked": "kun", "meaning": "A sprouting sun: a star sprouts light in the sky.", "reading": "HOH-SHEE (ほし): HO, SHE shines like a star." },
+  "k:辺": { "meanings": ["vicinity", "border"], "asked": "on", "meaning": "A sword along the road marks the border of the vicinity.", "reading": "HEN (へん): a HEN lives in this vicinity." },
+  "k:札": { "meanings": ["tag", "paper money"], "asked": "on", "meaning": "A twist tied to a tree: a wooden tag.", "reading": "SAH-TSOO (さつ): SOT-soo, a banknote." },
+  "k:弱": { "meanings": ["weak", "frail"], "asked": "kun", "meaning": "Two bows with ice on them: too brittle, so weak.", "reading": "YOH-WAH (よわ): YO, so WAH-weak!" },
+  "k:黄": { "meanings": ["yellow"], "asked": "kun", "meaning": "A field and legs under a crown: yellow rice fields.", "reading": "KEE (き): a KEY made of yellow gold." },
+  "k:森": { "meanings": ["forest"], "asked": "kun", "meaning": "Three trees stacked: a thick forest.", "reading": "MOH-REE (もり): MORE trees in the forest." },
+  "k:池": { "meanings": ["pond"], "asked": "kun", "meaning": "Splash and a snake: a snake swims in the pond.", "reading": "EE-KEH (いけ): EE, KEH! the snake in the pond." },
+  "k:雲": { "meanings": ["cloud"], "asked": "kun", "meaning": "Rain, a line, a pair and an elbow: rain cloud above.", "reading": "KOO-MOH (くも): COOL MOOd in a cloud." }
+}

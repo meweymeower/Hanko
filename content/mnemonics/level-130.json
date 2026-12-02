@@ -1,0 +1,12 @@
+{
+  "k:酔": { "meanings": ["drunk", "feel sick"], "asked": "on", "meaning": "Nine and ten beside a wine jar: nine-plus cups from the jar and you are drunk.", "reading": "SWEE (すい): drunk, you SWAY (すい)." },
+  "k:汁": { "meanings": ["soup", "juice"], "asked": "on", "meaning": "Water and ten: ten spoonfuls of water and you have soup.", "reading": "JOO (じゅう): 'JOO-sy!' says the soup (じゅう)." },
+  "k:酢": { "meanings": ["vinegar"], "asked": "on", "meaning": "A wine jar with a slash and a stick: the jar left to sour in the sun becomes vinegar.", "reading": "SAH-KOO (さく): a SACK of vinegar (さく)." },
+  "k:厄": { "meanings": ["misfortune", "bad luck"], "asked": "on", "meaning": "A kneeling person under a cliff: crouching under the cliff-edge, afflicted by bad luck.", "reading": "YAH-KOO (やく): a YAK kicks you, bad luck (やく)." },
+  "k:核": { "meanings": ["nucleus", "core"], "asked": "on", "meaning": "A tree with a lid and a person: the hard core inside a fruit that you must crack.", "reading": "KAH-KOO (かく): the core goes 'KAH-KOO!' when it cracks (かく)." },
+  "k:及": { "meanings": ["reach out"], "asked": "on", "meaning": "A hand grabbing a person from behind: you reach out and catch up.", "reading": "KYOO (きゅう): a CUE-t pup reaches out (きゅう)." },
+  "k:摘": { "meanings": ["pick", "pluck"], "asked": "on", "meaning": "A hand on the left, with a dripping drop on top: your hand plucks a drop-shaped fruit.", "reading": "TEH-KEE (てき): you pluck a TEKKI-ly small berry (てき)." },
+  "k:盟": { "meanings": ["alliance", "oath"], "asked": "on", "meaning": "Sun, moon and a dish: the sun and moon swear an oath over a shared dish.", "reading": "MAY (めい): MAY the alliance last (めい)." },
+  "k:献": { "meanings": ["offering", "present"], "asked": "on", "meaning": "A dog and a dry cup under a lid: a dog brings an offering to the shrine.", "reading": "KEN (けん): KEN makes an offering (けん)." },
+  "k:維": { "meanings": ["fiber", "tie"], "asked": "on", "meaning": "Thread and a bird: a bird pulls a long fiber from a thread to tie it.", "reading": "EE (い): 'Eee!' the bird squeaks at a fiber (い)." }
+}

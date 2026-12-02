@@ -1,0 +1,14 @@
+{
+  "r:屯": { "meanings": ["camp"], "meaning": "A little tent camp with a pole through the middle and a flag curling to the side." },
+
+  "k:純": { "meanings": ["pure"], "asked": "on", "meaning": "String and thread at a tiny camp: the camp only uses pure silk string.", "reading": "JOON (じゅん): JUNE is pure sunshine." },
+  "k:紅": { "meanings": ["crimson"], "asked": "on", "meaning": "String, thread and a girder: dye the string and thread crimson and hang it on a girder.", "reading": "KOH (こう): a COKE can is crimson." },
+  "k:枝": { "meanings": ["twig", "branch"], "asked": "on", "meaning": "A tree with a branch and a claw: a claw snaps a small twig from the tree.", "reading": "SHEE (し): SHE climbs along the twig." },
+  "k:拝": { "meanings": ["worship"], "asked": "on", "meaning": "A hand, a pole and a shield: you lower your hand and kneel before a shield on a pole to worship.", "reading": "HIGH (はい): worship the HIGH altar." },
+  "k:介": { "meanings": ["mediate", "shellfish"], "asked": "on", "meaning": "A roof and legs: a mediator stands under the roof, legs apart, between two sides.", "reading": "KAI (かい): a KITE mediates between the clouds." },
+  "k:講": { "meanings": ["lecture"], "asked": "on", "meaning": "Speech, a frame, a line and a cross: speaking from the frame of a stage, a lecturer draws a cross on the board.", "reading": "KOH (こう): COKE is served at the lecture." },
+  "k:油": { "meanings": ["oil"], "asked": "on", "meaning": "A splash on a pole in a sunny field: oil splashes over a field beneath the sun.", "reading": "YOO (ゆ): 'YOU spilled the oil!'" },
+  "k:測": { "meanings": ["measure"], "asked": "on", "meaning": "A splash, a shell and an eye with a knife: you check the water level, weigh a shell, eye it and cut it to measure.", "reading": "SOH-koo (そく): a SOCK is measured by size." },
+  "k:紹": { "meanings": ["introduce"], "asked": "on", "meaning": "String and thread, a sword and a mouth: use your mouth to cut the string between strangers and introduce them.", "reading": "SHOH (しょう): SHOW the new guest to everyone." },
+  "k:湖": { "meanings": ["lake"], "asked": "on", "meaning": "A splash, a cross, a mouth and the moon: moonlit water you can speak across is a lake.", "reading": "KOH (こ): a COKE by the lake." }
+}

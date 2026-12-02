@@ -34,3 +34,4 @@ header nav { display:flex; gap:16px; } header nav a { color:var(--muted); }
 .totals { display:flex; gap:8px; } .total { flex:1; text-align:center; padding:8px 2px; border-radius:10px; background:var(--card); border:1px solid var(--line); font-size:.7rem; }
 .total b { display:block; font-size:1.4rem; } select { font:inherit; padding:8px; border-radius:8px; border:1px solid var(--line); background:#fff; }
 input[type=search] { width:100%; margin-bottom:12px; }
+details { margin: 6px 0; } summary { cursor: pointer; font-weight: 600; padding: 6px 0; }

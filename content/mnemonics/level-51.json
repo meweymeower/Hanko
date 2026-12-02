@@ -1,0 +1,14 @@
+{
+  "r:冊": {"meanings": ["bound book"], "meaning": "Two tall slips of paper tied together with a cord through the middle, like an old stitched book."},
+  "r:飛": {"meanings": ["flying"], "meaning": "A bird-like shape with a body in the middle and two wings flapping up on either side, caught mid-flight."},
+  "k:論": {"meanings": ["argument", "discourse"], "asked": "on", "meaning": "Speech under a roof, a line and a pole beside a bound book: an argument that needs a whole book of speeches.", "reading": "RON (ろん): RON never ends an argument."},
+  "k:確": {"meanings": ["certain", "firm"], "asked": "on", "meaning": "A stone, a canopy, a mouth and a short-tailed bird: a bird sitting on a stone under shelter is certain not to fly off, firm in place.", "reading": "KAH-koo (かく): a KAH-koo cry says he is certain."},
+  "k:難": {"meanings": ["difficult"], "asked": "on", "meaning": "Grass, a short-tailed bird and a big mouth under a lid: trying to feed a bird in the grass is difficult.", "reading": "NAHN (なん): a hard NAAN bread to chew is difficult."},
+  "k:害": {"meanings": ["harm"], "asked": "on", "meaning": "A canopy over a lid and a mouth on the ground: words buried under a roof cause harm.", "reading": "GUY (がい): that GUY did us harm."},
+  "k:飛": {"meanings": ["fly"], "asked": "on", "meaning": "The flying radical is the kanji itself: a body with two wings, flapping to fly.", "reading": "HEE (ひ): 'hee, hee' laughs the bird as it flies."},
+  "k:余": {"meanings": ["surplus", "too much"], "asked": "on", "meaning": "A roof over a line and a hook above an altar with little legs: a surplus piled up on the altar.", "reading": "YO (よ): 'YO, there's extra!'"},
+  "k:妻": {"meanings": ["wife"], "asked": "on", "meaning": "A pole, a comb and a line on a woman: the wife has a comb ready every day.", "reading": "SIGH (さい): the wife lets out a happy SIGH."},
+  "k:罪": {"meanings": ["guilt", "sin"], "asked": "on", "meaning": "A net over a wrong: you are caught in the net, and now you're guilty.", "reading": "ZIGH (ざい): a zig-ZIGH path of guilt."},
+  "k:倒": {"meanings": ["collapse", "overthrow"], "asked": "on", "meaning": "A leaning person, a knife, and the arrive-on-ground elbow: when a person arrives at a knife on the ground they collapse.", "reading": "TOH (とう): a TOE pushes it and it collapses."},
+  "k:困": {"meanings": ["troubled"], "asked": "on", "meaning": "A tree inside a cage: a tree stuck in a cage is in trouble.", "reading": "KOHN (こん): the cone-headed prisoner is troubled."}
+}

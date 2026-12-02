@@ -1,0 +1,14 @@
+{
+  "r:辰": { "meanings": ["dragon"], "meaning": "A cliff-roofed shape with a coiled tail below, like a small dragon curling up under an overhang." },
+
+  "k:県": { "meanings": ["prefecture"], "asked": "on", "meaning": "A giant eye above a tiny pair of legs: the prefecture's governor watches every tiny citizen from above.", "reading": "KEN (けん): Ken is the prefecture's all-seeing governor." },
+  "k:算": { "meanings": ["calculate", "abacus"], "asked": "on", "meaning": "Bamboo beads, an eye and two clasped hands: you watch your hands slide the bamboo abacus beads to calculate.", "reading": "SAHN (さん): the abacus goes 'sahn-sahn-sahn' as you calculate." },
+  "k:線": { "meanings": ["line", "track"], "asked": "on", "meaning": "A thread, tiny water drops and a pearl: a long line of thread with pearl drops of dew strung along it.", "reading": "SEN (せん): a line of tiny SENtinels stands in single file." },
+  "k:農": { "meanings": ["agriculture", "farming"], "asked": "on", "meaning": "A pole, a garment, a line, a dragon and the sun: the farmer in a work shirt plants a pole and drives the dragon-plow under the sun.", "reading": "NOH (のう): 'NO!' says the farmer, 'my crops are not for sale.'" },
+  "k:鉄": { "meanings": ["iron"], "asked": "on", "meaning": "Gold with a pair of arrows: iron is the cheaper metal that makes arrowheads, not gold.", "reading": "TEH-TSOO (てつ): a TEnt TSOOr of iron bars." },
+  "k:軽": { "meanings": ["light", "unimportant"], "asked": "kun", "meaning": "A cart with ground and a claw: an empty cart with a claw-hook holding the ground barely weighs anything, it is light.", "reading": "KAH-ROO (かる): the CAR rolls light." },
+  "k:低": { "meanings": ["low", "short"], "asked": "on", "meaning": "A leaning person next to a clan: the clan's lowest member leans over to be at the bottom of the ladder.", "reading": "TEH-EE (てい): TAY, he's low, so the tea is below." },
+  "k:岸": { "meanings": ["beach", "shore"], "asked": "kun", "meaning": "A mountain on a cliff with a shield: a rocky shore where the sea shield-breaks against the cliff.", "reading": "KEE-SHEE (きし): the KEY SHE lost fell on the beach." },
+  "k:競": { "meanings": ["compete", "auction"], "asked": "on", "meaning": "Two standing mouths on stilts: two shouting people on stilts compete with their mouths at an auction.", "reading": "KYOH (きょう): 'KYO, I bid more!' they shout." },
+  "k:波": { "meanings": ["wave"], "asked": "kun", "meaning": "A splash next to skin and a claw: the sea's splash grabs your skin with its claw as the wave hits.", "reading": "NAH-MEE (なみ): NAH, Mee is surfing the wave." }
+}

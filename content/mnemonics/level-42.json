@@ -1,0 +1,14 @@
+{
+  "r:比": { "meanings": ["compare"], "meaning": "Two spoons side by side, held up to compare them." },
+
+  "k:宿": { "meanings": ["inn", "lodging"], "asked": "on", "meaning": "A leaning person under a canopy with a pearl: a traveler pays in pearls to sleep at the inn.", "reading": "SHOO-KOO (しゅく): the guest SHOOs the cook (しゅく) out of the inn kitchen." },
+  "k:願": { "meanings": ["wish", "request"], "asked": "on", "meaning": "A shell and a page beside a pearl on a cliff: you write your wish on a page and drop it from the cliff.", "reading": "GAHN (がん): your wish is GONE (がん)." },
+  "k:暗": { "meanings": ["dark", "darkness"], "asked": "on", "meaning": "A chime under a sun standing still: the sun is gone and a chime sounds in the dark.", "reading": "AHN (あん): ANN (あん) is afraid of the dark." },
+  "k:皆": { "meanings": ["all", "everyone"], "asked": "on", "meaning": "Compare pearls side by side: everyone has them.", "reading": "KAI (かい): everyone flies a KITE (かい)." },
+  "k:約": { "meanings": ["promise", "approximately"], "asked": "on", "meaning": "A string, a thread and tiny wrapped dots: tie a string around your finger as a promise.", "reading": "YAH-KOO (やく): the YAK (やく) swears a promise." },
+  "k:性": { "meanings": ["nature", "gender"], "asked": "on", "meaning": "A heart on the left of a sprout: the nature of a person is the sprout of the heart.", "reading": "SAY (せい): 'SAY (せい) what your true nature is.'" },
+  "k:参": { "meanings": ["visit", "go"], "asked": "on", "meaning": "An elbow and a line over three hairs: a visitor goes up to pay respects.", "reading": "SAHN (さん): the SUN (さん) visits you every morning." },
+  "k:能": { "meanings": ["ability", "talent"], "asked": "on", "meaning": "A moon with two spoons: a talent with an ability to eat well.", "reading": "NOH (のう): NO (のう) one has your ability." },
+  "k:格": { "meanings": ["status", "character"], "asked": "on", "meaning": "A tree with a mouth and a dragging foot: the status of the tree is how loud it speaks.", "reading": "KAH-KOO (かく): the CACKLE (かく) of a hen shows her status." },
+  "k:術": { "meanings": ["technique", "art"], "asked": "on", "meaning": "Crossroads with a tree and a dot: the technique of choosing the right path.", "reading": "JOO-TSOO (じゅつ): JUTE (じゅつ) rope for the magic technique." }
+}

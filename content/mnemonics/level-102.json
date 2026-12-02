@@ -1,0 +1,12 @@
+{
+  "k:丁": { "meanings": ["street", "town block"], "asked": "on", "meaning": "A line with a hook: a hooked signpost marks the block of the street.", "reading": "CHOH (ちょう): CHOW time on the street." },
+  "k:刀": { "meanings": ["katana", "knife"], "asked": "on", "meaning": "A single curved sword blade, the sword radical on its own.", "reading": "TOH (とう): TOE gets cut by a katana." },
+  "k:又": { "meanings": ["again", "furthermore"], "asked": "on", "meaning": "A claw swipes once and then swipes again.", "reading": "YOO (ゆう): YOU again!" },
+  "k:矢": { "meanings": ["arrow"], "asked": "kun", "meaning": "A big person with an arrow shaft: the arrow with its slash and feathers.", "reading": "YAH (や): YAH! shoot the arrow." },
+  "k:羊": { "meanings": ["sheep"], "asked": "on", "meaning": "A sheep with twin horns and a king's body.", "reading": "YOH (よう): YO, sheep!" },
+  "k:氏": { "meanings": ["Mr.", "surname", "clan"], "asked": "on", "meaning": "A clan with a hooked mark: your surname brands your clan.", "reading": "SHEE (し): SHE bears the clan name." },
+  "k:保": { "meanings": ["protect", "keep"], "asked": "on", "meaning": "A leaning person, a mouth and a tree: a person leans on the tree and shouts to protect it.", "reading": "HOH (ほ): HOE to protect the garden." },
+  "k:仮": { "meanings": ["temporary", "sham"], "asked": "on", "meaning": "A leaning person with a claw on a cliff: a person hanging on a cliff only temporarily.", "reading": "KAH (か): CAR is temporary." },
+  "k:級": { "meanings": ["class", "grade"], "asked": "on", "meaning": "String, a slash and a claw: you climb the string rungs to reach the next grade.", "reading": "KYOO (きゅう): CUE the next class." },
+  "k:功": { "meanings": ["achievement", "success"], "asked": "on", "meaning": "A girder and power: strong girders built with power are a great achievement.", "reading": "KOH (こう): COKE to celebrate the success." }
+}

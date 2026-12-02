@@ -1,0 +1,15 @@
+{
+  "r:彑": { "meanings": ["pig snout"], "meaning": "A snout with a flat top and a curled lip, like the front of a pig's face." },
+  "r:舛": { "meanings": ["dancing feet"], "meaning": "Two feet facing opposite ways as if shuffling in a dance." },
+  "r:無": { "meanings": ["nothing"], "meaning": "A rack with four flames underneath burning away until there is nothing left." },
+
+  "k:遅": { "meanings": ["slow", "late"], "asked": "on", "meaning": "A king on the road with twins and a sheep sprawling behind: the slow trip makes you late.", "reading": "CHEE (ち): CHEESE is slow to melt." },
+  "k:互": { "meanings": ["mutually", "each other"], "asked": "on", "meaning": "A comb and a line with a pig snout trade places: two things pass mutually back and forth.", "reading": "GOH (ご): 'GO!' we say to each other." },
+  "k:恥": { "meanings": ["shame", "disgrace"], "asked": "on", "meaning": "An ear meets a heart: your ears burn red with shame.", "reading": "CHEE (ち): CHEESY pickup lines bring shame." },
+  "k:舞": { "meanings": ["dance"], "asked": "on", "meaning": "Pole, slash and line over dancing feet beside a pair with evening and nothing: a dance under the sky.", "reading": "BOO (ぶ): the audience says BOO at the dance." },
+  "k:頼": { "meanings": ["trust", "request"], "asked": "on", "meaning": "A pole of shells and eyes with a page and a tree: you trust the page to make the request.", "reading": "RYE (らい): trust the RYE bread." },
+  "k:抱": { "meanings": ["hug", "embrace"], "asked": "on", "meaning": "A hand on the left wraps around the coiled self: you hug.", "reading": "HOH (ほう): HO-HO, a hug from Santa." },
+  "k:戻": { "meanings": ["return"], "asked": "on", "meaning": "A door with a big line and a sprawling body: you must return to the doorway.", "reading": "RAY (れい): a RAY of light guides you to return." },
+  "k:逃": { "meanings": ["escape", "flee"], "asked": "on", "meaning": "On the road, stilts and ice: you slip on ice but still escape.", "reading": "TOH (とう): TOE-ing it away to escape." },
+  "k:緒": { "meanings": ["cord", "beginning"], "asked": "on", "meaning": "A string with tiny threads, the sun and a cane: the cord that starts everything.", "reading": "SHOH (しょ): SHOW is the beginning." }
+}

@@ -1,0 +1,14 @@
+{
+  "r:麦": { "meanings": ["wheat"], "meaning": "A wheat stalk standing tall over a foot dragging through the field." },
+
+  "k:氷": { "meanings": ["ice"], "asked": "kun", "meaning": "A water drop with a dot beside it: water frozen solid into ice.", "reading": "KOH-OH-REE (こおり): a COral RHEE cube of ice." },
+  "k:糸": { "meanings": ["thread"], "asked": "kun", "meaning": "A string, a tiny thread and a tiny drop: a fine thread.", "reading": "EE-TOH (いと): EE, a TOE caught in the thread." },
+  "k:貝": { "meanings": ["shellfish", "clam"], "asked": "kun", "meaning": "A shell with an eye and legs: a shellfish peeking out of its shell.", "reading": "KAH-EE (かい): 'KAI!' the shellfish snaps shut." },
+  "k:皿": { "meanings": ["plate", "dish"], "asked": "kun", "meaning": "A shallow dish on a foot: a plate.", "reading": "SAH-RAH (さら): SARAH sets the plate on the table." },
+  "k:谷": { "meanings": ["valley"], "asked": "kun", "meaning": "A roof and legs above a mouth: the wide open mouth of a valley.", "reading": "TAH-NEE (たに): TANYA yells down the valley." },
+  "k:林": { "meanings": ["grove", "woods"], "asked": "kun", "meaning": "Two trees side by side: a small grove.", "reading": "HAH-YAH-SHEE (はやし): HA, YA, SHE hides in the grove." },
+  "k:羽": { "meanings": ["feathers", "wing"], "asked": "kun", "meaning": "Two wings with ice-like feather lines: a pair of feathers.", "reading": "HAH-NEH (はね): HA, NEH, feathers fly." },
+  "k:角": { "meanings": ["corner", "horn"], "asked": "on", "meaning": "A horn wrapped by a moon with a pole: the sharp corner of a horn.", "reading": "KAH-KOO (かく): the cow's horn goes COCK-oo at the corner." },
+  "k:皮": { "meanings": ["skin", "hide"], "asked": "kun", "meaning": "A claw tearing the pelt off: you peel off the skin.", "reading": "KAH-WAH (かわ): a CAR WA! peels the hide." },
+  "k:麦": { "meanings": ["barley"], "asked": "kun", "meaning": "Wheat on a dragging foot: barley being trampled in a field.", "reading": "MOO-GHEE (むぎ): the cow goes MOO and eats barley." }
+}

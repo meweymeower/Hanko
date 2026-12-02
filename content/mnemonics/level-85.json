@@ -1,0 +1,15 @@
+{
+  "r:屮": { "meanings": ["seedling"], "meaning": "A tiny seedling poking up with a stem and one little leaf on each side." },
+  "r:巨": { "meanings": ["giant"], "meaning": "A giant's huge box-shaped frame with a bar across its middle." },
+
+  "k:並": { "meanings": ["row", "line up"], "asked": "on", "meaning": "Twins standing on a line with a pole: two people stand in a row on the line, side by side.", "reading": "HEH (へい): 'hey!' they all line up in a row." },
+  "k:児": { "meanings": ["baby", "child"], "asked": "on", "meaning": "A pole, a sun and stilts: a baby gets lifted into the sun on little stilts.", "reading": "JEE (じ): the baby says 'gee!'" },
+  "k:逆": { "meanings": ["reverse", "opposite"], "asked": "on", "meaning": "A road, twins and a seedling: on the road the twins and the seedling grow in reverse, upside down.", "reading": "GYAH-koo (ぎゃく): 'GYAH, cook!' the reverse of what I ordered." },
+  "k:清": { "meanings": ["pure", "purify"], "asked": "on", "meaning": "Splash, azure and moon: a splash of azure water under the moon is pure.", "reading": "SAY (せい): 'say, it's pure!'" },
+  "k:庫": { "meanings": ["warehouse"], "asked": "on", "meaning": "A lean-to with a cart inside: a warehouse is a lean-to for carts.", "reading": "KOH (こ): the warehouse is full of KOH-ke (coke)." },
+  "k:巨": { "meanings": ["gigantic", "huge"], "asked": "on", "meaning": "A giant's boxy frame with a box inside: gigantic.", "reading": "KYOH (きょ): 'KYO!' the gigantic man booms." },
+  "k:幼": { "meanings": ["infancy", "childhood"], "asked": "on", "meaning": "A thread and power: the power in your infancy is a thread, small but growing.", "reading": "YOH (よう): the YO-yo is a toy for infants." },
+  "k:凍": { "meanings": ["frozen", "freeze"], "asked": "on", "meaning": "Ice, a tree and a sun with a field: ice covers the tree and field, the sun cannot thaw them, everything is frozen.", "reading": "TOH (とう): 'toe' is frozen." },
+  "k:欧": { "meanings": ["Europe"], "asked": "on", "meaning": "A box, a slash and a dot beside a yawn: a yawn from the box travelling across the slash is Europe.", "reading": "OH (おう): 'Oh, Europe!'" },
+  "k:航": { "meanings": ["navigate", "sail"], "asked": "on", "meaning": "A boat with a lid and a desk: the sailor navigates his boat under the lid of the desk-like deck.", "reading": "KOH (こう): 'KOH!' call the navigator." }
+}

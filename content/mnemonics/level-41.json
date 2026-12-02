@@ -1,0 +1,14 @@
+{
+  "r:忄": { "meanings": ["heart on left"], "meaning": "A heart squeezed into a narrow shape on the left side, with a dot on each side of a line." },
+
+  "k:選": { "meanings": ["choose", "select"], "asked": "on", "meaning": "A pole, a road, a pair and legs on a coiled self: you walk down the road to choose between two paths.", "reading": "SEN (せん): the SENsei (せん) chooses the best student." },
+  "k:感": { "meanings": ["feeling", "sensation"], "asked": "on", "meaning": "A slash and a mouth over a heart with a halberd: a sharp feeling cuts your heart.", "reading": "KAHN (かん): a CAN (かん) of cold soda gives a nice sensation in your hand." },
+  "k:情": { "meanings": ["emotion", "passion"], "asked": "on", "meaning": "A heart on the left of the azure sky: the blue emotion of passion in your heart.", "reading": "JOH (じょう): JOE (じょう) cries with emotion." },
+  "k:疑": { "meanings": ["doubt", "suspect"], "asked": "on", "meaning": "A roll of cloth, a spoon, a kink and an arrow: a bent arrow in a cloth makes you doubt.", "reading": "GHEE (ぎ): a GEEK (ぎ) doubts everything." },
+  "k:想": { "meanings": ["concept", "think"], "asked": "on", "meaning": "A tree and an eye over a heart: you look at a tree and a thought grows in your heart.", "reading": "SOH (そう): 'So...' you think slowly (そう)." },
+  "k:然": { "meanings": ["so", "sort of thing"], "asked": "on", "meaning": "Meat, a dog and evening embers: so the dog gets meat by the evening fire.", "reading": "ZEN (ぜん): in ZEN (ぜん), things are just so." },
+  "k:福": { "meanings": ["blessing", "luck"], "asked": "on", "meaning": "An altar with a mouth and a field: pray at the altar for a full field and a blessing.", "reading": "FOO-KOO (ふく): the lucky FOO cook (ふく) gets a blessing." },
+  "k:様": { "meanings": ["manner", "way"], "asked": "on", "meaning": "A tree, a sheep and water: the way a sheep drinks by the tree is its manner.", "reading": "YOH (よう): 'Yo!' is his usual manner of greeting (よう)." },
+  "k:殺": { "meanings": ["kill", "murder"], "asked": "on", "meaning": "A tree, a slash and a claw: a dark hand cuts the tree to kill.", "reading": "SAH-TSOO (さつ): the cop SAT (さつ), then sued the killer." },
+  "k:熱": { "meanings": ["heat", "fever"], "asked": "on", "meaning": "Ground with a fishhook, stilts and embers: standing on hot embers gives you fever.", "reading": "NEH-TSOO (ねつ): you NET (ねつ) the heat with a cold sweater." }
+}

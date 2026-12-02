@@ -1,0 +1,14 @@
+{
+  "r:缶": { "meanings": ["can"], "meaning": "A tall tin can with a lid on top and a pit-shaped body below." },
+
+  "k:珍": { "meanings": ["rare"], "asked": "on", "meaning": "A king, a roof and whiskers: a king with fine whiskers under a roof is rare.", "reading": "CHEEN (ちん): CHIN whiskers are rare." },
+  "k:刷": { "meanings": ["print"], "asked": "on", "meaning": "A sprawl, cloth and a knife: a knife trims the cloth that sprawls to print it.", "reading": "SAHT-soo (さつ): SAT-SUE prints." },
+  "k:筒": { "meanings": ["tube"], "asked": "on", "meaning": "Bamboo, a frame and a mouth: a bamboo tube with a mouth in a frame.", "reading": "TOH (とう): a TOE in the tube." },
+  "k:涙": { "meanings": ["tears"], "asked": "kun", "meaning": "A splash from a door under a big sprawl: a big sprawl of water through the door as tears.", "reading": "NAH-ME-DAH (なみだ): 'NAH, ME DAH!' say the tears." },
+  "k:匹": { "meanings": ["animal counter"], "asked": "kun", "meaning": "A box and stilts: a box with an animal on stilts, counted one by one.", "reading": "HEE-KEE (ひき): HEE-KEY, count the animals." },
+  "k:叫": { "meanings": ["shout"], "asked": "kun", "meaning": "A mouth and a cross: your mouth shouts so hard it crosses a pole.", "reading": "SAH-KEH (さけ): SAKE makes you shout." },
+  "k:缶": { "meanings": ["tin can"], "asked": "on", "meaning": "A can with a pit on a mountain: a tin can sits in a pit on the mountain.", "reading": "KAHN (かん): CAN, tin can." },
+  "k:辛": { "meanings": ["spicy"], "asked": "kun", "meaning": "A cross, a needle and a standing person: standing on a needle is spicy.", "reading": "KAH-RAH (から): 'CAR, RAH!' it's spicy." },
+  "k:粒": { "meanings": ["grain"], "asked": "kun", "meaning": "Rice and a standing figure: each standing rice grain is a tiny drop.", "reading": "TSOO-BOO (つぶ): TSUBU grains." },
+  "k:塔": { "meanings": ["tower"], "asked": "on", "meaning": "A mouth, the ground, a roof and grass: a tower on grass with a roof.", "reading": "TOH (とう): TOE of the tower." }
+}

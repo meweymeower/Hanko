@@ -18,10 +18,16 @@ export function itemChip(it: Item, ctx: Ctx) {
 export function renderBrowse(root: HTMLElement, ctx: Ctx) {
   const results = h('div', { class: 'tiles' });
   const input = h('input', { type: 'search', class: 'answer', placeholder: 'Search: 山, mountain, yama, やま', autocapitalize: 'off', autocorrect: 'off', spellcheck: 'false', 'aria-label': 'Search' });
+  // One collapsed section per level, filled in only when opened (there are 200+ levels).
   const levels = h('div');
   const levelNums = [...new Set(ctx.items.map((i) => i.level))].sort((a, b) => a - b);
   for (const lv of levelNums) {
-    levels.append(h('h2', null, `Level ${lv}`), h('div', { class: 'tiles' }, ...ctx.items.filter((i) => i.level === lv).map((i) => itemChip(i, ctx))));
+    const tiles = h('div', { class: 'tiles' });
+    const d = h('details', null, h('summary', null, `Level ${lv}`), tiles);
+    d.addEventListener('toggle', () => {
+      if (d.open && !tiles.children.length) tiles.append(...ctx.items.filter((i) => i.level === lv).map((i) => itemChip(i, ctx)));
+    });
+    levels.append(d);
   }
   const trouble = troubleItems(ctx.progress).map((p) => ctx.byId.get(p.id)).filter((x): x is Item => !!x).slice(0, 12);
 

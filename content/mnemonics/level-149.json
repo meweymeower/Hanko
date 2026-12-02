@@ -1,0 +1,92 @@
+{
+ "r:竜": {
+  "meanings": [
+   "dragon"
+  ],
+  "meaning": "A dragon with a standing head and a long coiling body twisting below."
+ },
+ "k:琴": {
+  "meanings": [
+   "koto",
+   "harp"
+  ],
+  "asked": "on",
+  "meaning": "Two kings under a roof play a long instrument: the koto, a royal harp.",
+  "reading": "KEEN (きん): a KEEN ear loves the koto."
+ },
+ "k:吉": {
+  "meanings": [
+   "good luck",
+   "joy"
+  ],
+  "asked": "on",
+  "meaning": "A samurai and a mouth: when the samurai opens his mouth to laugh, good luck has arrived.",
+  "reading": "KEE-CHEE (きち): KEY-chee lucky charm."
+ },
+ "k:竜": {
+  "meanings": [
+   "dragon"
+  ],
+  "asked": "on",
+  "meaning": "A standing figure on a field, twisting like a dragon coil: the dragon is rising off the field.",
+  "reading": "RYOO (りゅう): a RYE-oo dragon eats rye."
+ },
+ "k:翼": {
+  "meanings": [
+   "wing"
+  ],
+  "asked": "on",
+  "meaning": "Wings over a field, with a pole and legs underneath like a frame: a wing spread wide over the field.",
+  "reading": "YOH-KOO (よく): YO, COO! the bird flaps its wing."
+ },
+ "k:砲": {
+  "meanings": [
+   "cannon"
+  ],
+  "asked": "on",
+  "meaning": "A stone wrapped up beside a coiled self: a stone wrapped in a bundle is loaded into the cannon.",
+  "reading": "HOH (ほう): HO! the cannon fires."
+ },
+ "k:縁": {
+  "meanings": [
+   "connection",
+   "affinity"
+  ],
+  "asked": "on",
+  "meaning": "A thread, a comb and a pig: a thread tied to a pig and combed through shows an odd connection between them.",
+  "reading": "EN (えん): the thread of connection ENDs at your hand."
+ },
+ "k:梨": {
+  "meanings": [
+   "pear"
+  ],
+  "asked": "on",
+  "meaning": "Grain, a knife and a tree: you cut the pear off the tree with a knife.",
+  "reading": "REE (り): REE-pe for pear pie."
+ },
+ "k:丘": {
+  "meanings": [
+   "hill"
+  ],
+  "asked": "on",
+  "meaning": "A hatchet standing on a line: the hatchet is planted in the top of a small hill.",
+  "reading": "KYOO (きゅう): a CUE stick leans on the hill."
+ },
+ "k:雷": {
+  "meanings": [
+   "thunder"
+  ],
+  "asked": "on",
+  "meaning": "Rain above a field: thunder booms from the rainclouds over the field.",
+  "reading": "RAH-EE (らい): RYE field blasted by thunder."
+ },
+ "k:釣": {
+  "meanings": [
+   "fishing",
+   "angling"
+  ],
+  "asked": "on",
+  "meaning": "Gold with a dot and a wrap: a golden hook, wrapped with line, is how you go fishing.",
+  "reading": "CHOH (ちょう): CHOW down on the fish you caught."
+ }
+}

@@ -1,0 +1,13 @@
+{
+  "r:鼓": {"meanings": ["drum"], "meaning": "A round drum on a stand with a stick resting on top."},
+  "k:鼓": {"meanings": ["drum", "beat"], "asked": "on", "meaning": "A samurai stands on a drum, with a branch as his drumstick, beating on the beat.", "reading": "KOH (こ): 'koh!' goes the drum."},
+  "k:旋": {"meanings": ["revolve", "rotation"], "asked": "on", "meaning": "A compass and a roll of cloth: the cloth rolls around the compass in a rotation.", "reading": "SEN (せん): 'SEN, spin!'"},
+  "k:膜": {"meanings": ["membrane"], "asked": "on", "meaning": "Flesh and the sun with big grass: a thin layer of flesh that shines is a membrane.", "reading": "MAH-koo (まく): the 'MAH-koo' curtain."},
+  "k:腸": {"meanings": ["intestines", "guts"], "asked": "on", "meaning": "Flesh with a line, a sun and streamers: the long sun-colored streamers of flesh are your intestines.", "reading": "CHOH (ちょう): 'CHO!' guts."},
+  "k:槽": {"meanings": ["tank", "vat"], "asked": "on", "meaning": "A tree, a pole and the sun: a wooden tank sits in the sun.", "reading": "SOH (そう): 'so!' a tank."},
+  "k:伐": {"meanings": ["attack", "strike down"], "asked": "on", "meaning": "A leaning person with a halberd: he swings the halberd to strike down trees.", "reading": "BAH-tsoo (ばつ): 'bat, sue!' he attacks."},
+  "k:漬": {"meanings": ["pickle", "soak"], "asked": "kun", "meaning": "Splash and a shell with an eye on legs: you soak a shell in water until it is pickled.", "reading": "TSOO-keh (つけ): 'sue, keh!' pickle it."},
+  "k:坪": {"meanings": ["tsubo", "floor area"], "asked": "on", "meaning": "A piece of ground with a shield and twins: the area of two mats, a tsubo.", "reading": "HEH-ee (へい): 'hey!' floor space."},
+  "k:紺": {"meanings": ["navy blue", "dark blue"], "asked": "on", "meaning": "A string dyed sweetly dark: navy-blue thread.", "reading": "KOHN (こん): the navy blue CONE."},
+  "k:羅": {"meanings": ["gauze", "thin silk"], "asked": "on", "meaning": "A net, a string and a short-tailed bird: thin silk snares the bird like a net.", "reading": "RAH (ら): 'rah!' thin silk."}
+}

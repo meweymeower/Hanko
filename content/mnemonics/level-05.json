@@ -1,0 +1,21 @@
+{
+  "r:𠆢": { "meanings": ["roof"], "meaning": "A simple pitched roof, like a tent." },
+  "r:夕": { "meanings": ["evening"], "meaning": "A crescent moon just rising, with a slash: the evening sky." },
+  "r:爿": { "meanings": ["bed"], "meaning": "A bed seen from the side: tall headboard on the left, mattress on the right." },
+  "r:干": { "meanings": ["shield"], "meaning": "A tall shield with a crossbar to hold it." },
+  "r:并": { "meanings": ["twins"], "meaning": "Two matching flags standing side by side on one base." },
+  "r:母": { "meanings": ["mom"], "meaning": "A woman holding two little ones close, one in each arm." },
+  "r:毋": { "meanings": ["barrier"], "meaning": "A gate with a bar through it: do not pass." },
+  "r:又": { "meanings": ["claw"], "meaning": "A hand with a hooked claw, ready to grab." },
+  "r:父": { "meanings": ["axe"], "meaning": "Two hands holding an axe, raised to chop." },
+
+  "k:今": { "meanings": ["now"], "asked": "on", "meaning": "A roof with a line under it: shelter right now.", "reading": "KON (こん): 'con'-gratulations, it is now!" },
+  "k:外": { "meanings": ["outside"], "asked": "on", "meaning": "A signpost pointing out into the evening: outside.", "reading": "GUY (がい) standing outside." },
+  "k:北": { "meanings": ["north"], "asked": "kun", "meaning": "Two people sitting back to back, turning away from the cold north.", "reading": "KEY-TA (きた): the key is in the north." },
+  "k:午": { "meanings": ["noon"], "asked": "on", "meaning": "A slash over a shield over a cross: the sun is overhead at noon.", "reading": "GO (ご) eat lunch at noon." },
+  "k:半": { "meanings": ["half"], "asked": "on", "meaning": "Two dots, then a cross cut right down the middle: split in half.", "reading": "HAN (はん): HAM sandwich cut in half." },
+  "k:万": { "meanings": ["ten thousand"], "asked": "on", "meaning": "A pole, a line and a slash: a huge heap of ten thousand.", "reading": "MAN (まん): a MAN with ten thousand coins." },
+  "k:母": { "meanings": ["mother", "mom"], "asked": "kun", "meaning": "The mom radical: a woman holding her children.", "reading": "HA-HA (はは): Mom laughs 'ha ha'." },
+  "k:友": { "meanings": ["friend"], "asked": "on", "meaning": "A slash, a line and a claw: friends reach out and grab your hand.", "reading": "YOU (ゆう) are my friend." },
+  "k:父": { "meanings": ["father", "dad"], "asked": "kun", "meaning": "The axe radical: dad chops the firewood.", "reading": "CHEE-CHEE (ちち): Dad's axe goes chee-chee." }
+}

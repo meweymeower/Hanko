@@ -1,0 +1,13 @@
+{
+  "r:品": { "meanings": ["goods"], "meaning": "Three boxes stacked in a pyramid: a display of goods." },
+
+  "k:昼": { "meanings": ["daytime", "noon"], "asked": "kun", "meaning": "A sprawling body under a bright sun with a line: the noon rest.", "reading": "HEE-RUH (ひる): 'he rue' the daytime." },
+  "k:品": { "meanings": ["goods", "article", "dignity"], "asked": "on", "meaning": "The goods radical alone: three boxes of fine wares.", "reading": "HEEN (ひん): 'hin' of dignity." },
+  "k:真": { "meanings": ["true", "reality"], "asked": "on", "meaning": "A line, ten and an eye on legs: the truth is plain to the eye.", "reading": "SHEEN (しん): 'sheen' of truth." },
+  "k:急": { "meanings": ["hurry", "urgent"], "asked": "kun", "meaning": "A comb, a heart and a wrap: a heart wrapped up in a hurry.", "reading": "EE-SOH (いそ): 'ee, so!' hurry." },
+  "k:曜": { "meanings": ["weekday"], "asked": "on", "meaning": "A sun, a comb and a bird: the sun of each weekday.", "reading": "YOH (よう): 'yo!' it's weekday." },
+  "k:堂": { "meanings": ["hall"], "asked": "on", "meaning": "Sparkles over a cover and ground: a grand hall.", "reading": "DOH (どう): 'dough' in the hall." },
+  "k:借": { "meanings": ["borrow"], "asked": "kun", "meaning": "A leaning person and a sun: someone borrows daylight.", "reading": "KAH (か): 'car', I borrowed it." },
+  "k:質": { "meanings": ["quality", "substance"], "asked": "on", "meaning": "An axe pair over shells: quality worth money.", "reading": "SHEE-TSOO (しつ): 'she two' of quality." },
+  "k:貸": { "meanings": ["lend"], "asked": "kun", "meaning": "A stake, a person and shells: lend someone shells.", "reading": "KAH (か): 'car', I lent it." }
+}

@@ -5,16 +5,16 @@
    "build"
   ],
   "asked": "on",
-  "meaning": "A tree with a frame, a line and a cross: build a wooden frame and hold your posture.",
-  "reading": "KOH (こう): KO to a stance."
+  "meaning": "A builder sets a tree upright inside a wooden frame and drops a well shaft beside it, then stands with arms out to keep her balance. Every time she shifts, the tree creaks and the frame holds, so she keeps the exact same posture all afternoon. That is how a crew manages to build anything: the posture comes first.",
+  "reading": "The coach blows a whistle at the frame and the well until the builder keeps her posture. KOH (こう): the coach shouts that good posture is how you build."
  },
  "k:限": {
   "meanings": [
    "limit"
   ],
   "asked": "on",
-  "meaning": "A mound with a stubborn man: the stubborn man stands on a mound at his limit.",
-  "reading": "GEN (げん): GEN stops at his limit."
+  "meaning": "A stubborn man piles dirt into a mound and insists he can climb it without stopping. Each time he nears the top, the mound crumbles a little and he slides back down, still refusing to quit. Finally a sign appears at the summit: you cannot go higher, this is your limit.",
+  "reading": "A generator rumbles at the foot of the mound, and the stubborn man dares it to push him past his limit. GEN (げん): the generator sputters out exactly where his limit is."
  },
  "k:景": {
   "meanings": [
@@ -22,8 +22,8 @@
    "view"
   ],
   "asked": "on",
-  "meaning": "A sun over a lid with a mouth and tiny legs: a sun above the roof shows the scenery.",
-  "reading": "KAY (けい): KAY enjoys the scenery."
+  "meaning": "The sun balances on a lid like a lamp on a cooking pot, while a tiny mouth gapes open beneath it. The mouth is so small that it can only say one word as the light spills out over hills and rivers. What spreads out before it is a glorious scenery, and the mouth cannot stop staring at the view.",
+  "reading": "A cape flaps in the wind beside the lid, and a hero on the ridge soaks in the scenery. KAY (けい): the cape whips toward the view like a flag."
  },
  "k:渡": {
   "meanings": [
@@ -31,8 +31,8 @@
    "ferry"
   ],
   "asked": "on",
-  "meaning": "Splash and a lean-to with a claw: a claw grips a lean-to boat to cross the water.",
-  "reading": "TOH (と): your TOE dips as you cross."
+  "meaning": "A splash of water floods the valley, so a farmer drags a lean-to onto it and uses it as a raft. A giant claw grabs the far bank and pulls the shed across, dripping the whole way. The lean-to ferry slides to the other side, and that is how the farmer manages to cross.",
+  "reading": "A wooden top spins on the roof of the lean-to as the claw hauls it over the water. TO (と): the top keeps spinning until the ferry is safely across."
  },
  "k:候": {
   "meanings": [
@@ -40,16 +40,16 @@
    "season"
   ],
   "asked": "on",
-  "meaning": "A leaning person with a pole and an arrow: a person watches an arrow in the air to read the weather.",
-  "reading": "KOH (こう): KOH tells the weather."
+  "meaning": "A leaning person plants a long pole in the garden with an arrow tied to the tip, and waits. The arrow swings around in the wind, pointing at storm clouds one hour and bright sun the next. Everyone in the village glances at that arrow to know the weather and the season.",
+  "reading": "A coach stands beside the pole with a whistle and blows it whenever the arrow turns. KOH (こう): the coach announces each change in the weather and the season."
  },
  "k:満": {
   "meanings": [
    "full"
   ],
   "asked": "on",
-  "meaning": "A splash, a pole, a frame and a mountain: water rises up the mountain until it is full.",
-  "reading": "MAHN (まん): a MAN is full."
+  "meaning": "A splash of water pours over a frame set on top of a mountain, and grass sprouts around its rim. The frame fills and fills until the water laps against every edge and the mountain itself sags under the weight. Nothing more can fit, because the whole thing is completely full.",
+  "reading": "A ripe mango rolls into the frame and bobs on the surface. MAHN (まん): the mango is the last thing the full frame can hold."
  },
  "k:捕": {
   "meanings": [
@@ -57,8 +57,8 @@
    "capture"
   ],
   "asked": "on",
-  "meaning": "Hand on the left with a bucket and a dot: a hand dips the bucket to catch a fish.",
-  "reading": "HOH (ほ): HO, catch it."
+  "meaning": "A hand on left snatches at a cross-shaped scarecrow and then at a bucket of fish, trying to net a slippery thief. The thief darts between them, and the hand lunges again, faster each time. At last it clamps down on the thief's collar and the chase is over: a catch.",
+  "reading": "A hopper leaps out of the bucket and straight into the hand on left. HO (ほ): the hopper is the catch of the day."
  },
  "k:抜": {
   "meanings": [
@@ -66,8 +66,8 @@
    "slip out"
   ],
   "asked": "on",
-  "meaning": "A hand with a dragging foot, a lid and a claw: a hand pulls out a dragging foot.",
-  "reading": "BAH-tsu (ばつ): BAT-soo pulls out the nail."
+  "meaning": "A hand on left grips a reaching arm that is stuck in the mud, while a claw hooks on from the other side. They both heave, and the reaching arm slips out of the mud with a loud sucking pop. Something that was stuck for hours finally comes loose: pull out.",
+  "reading": "A bat bursts from the hole where the arm was and flaps off, as startled as the hand. BAH-TSOO (ばつ): the bat is the surprise that comes when you pull out the arm."
  },
  "k:居": {
   "meanings": [
@@ -75,8 +75,8 @@
    "live"
   ],
   "asked": "on",
-  "meaning": "A sprawl with a mouth and a cross: a sprawling person with a mouth lives in the house.",
-  "reading": "KYO (きょ): KYO resides here."
+  "meaning": "A sprawl of a man lies flat on the floor of a tiny hut, and a cross is nailed over the door like a doorstop. A mouth in the wall keeps calling out for his rent, but he only yawns and stays where he is. Years pass, and he never moves out, because this is where he lives.",
+  "reading": "A kiosk stands outside his hut selling snacks through its window, and the man reaches out to buy one without ever standing. KYO (きょ): he can live there forever thanks to the kiosk."
  },
  "k:掛": {
   "meanings": [
@@ -84,7 +84,7 @@
    "pour"
   ],
   "asked": "kun",
-  "meaning": "A hand, the ground and a signpost: a hand hangs a sign on the ground post.",
-  "reading": "KAH-keh-roo (か): a CAR hangs from the hook."
+  "meaning": "A hand on left stands on the ground beside a signpost, holding a heavy coat. It lifts the coat up and hooks it over the top of the signpost, where it dangles in the breeze. Then it pours tea over the sleeve to wash it, and the wet coat goes on to hang there all night.",
+  "reading": "A small red car drives up and a driver reaches out the window to hang a lantern from the same signpost. KAH (か): the car is why the coat can hang so neatly."
  }
 }

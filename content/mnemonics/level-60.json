@@ -3,15 +3,15 @@
   "meanings": [
    "dish"
   ],
-  "meaning": "A shallow dish on a foot, seen from the side like a small plate on a stand."
+  "meaning": "A shallow dish with a flat rim and a short stand, like a plate waiting to be filled with food."
  },
  "k:押": {
   "meanings": [
    "push"
   ],
   "asked": "on",
-  "meaning": "A hand on the left pushes a pole through the sun and field: you push the door.",
-  "reading": "OH (おう): 'OH!' you cry as you push."
+  "meaning": "A hand on left presses against a big wooden field gate that is stuck shut. It leans in with all its weight, boots sliding in the dirt, and the gate creaks but does not budge. Then it gives one more shove and the gate swings open as the hand finally manages to push.",
+  "reading": "A long black oboe sticks out of the hand's pocket and squawks with every shove. OH (おう): the oboe plays a note each time you push."
  },
  "k:更": {
   "meanings": [
@@ -19,8 +19,8 @@
    "grow late"
   ],
   "asked": "on",
-  "meaning": "A slash and a line over the sun: the sun is gone and the night has grown late.",
-  "reading": "KOH (こう): KO the lights, it's late."
+  "meaning": "A line of light stretches across the sun, and a claw drags it slowly downward into the hills. The sun sinks, and darkness falls until it is far past dinner. The clock ticks, the streets empty out, and it is the late night as the hour continues to grow late.",
+  "reading": "A sports coach with a whistle blows it at midnight to send everyone home. KOH (こう): the coach calls out that it is the late night."
  },
  "k:越": {
   "meanings": [
@@ -28,16 +28,16 @@
    "exceed"
   ],
   "asked": "on",
-  "meaning": "A runner on the ground with a halberd leaps to cross over the wall.",
-  "reading": "EH-TSOO (えつ): 'EH, TSU!' you shout, crossing over."
+  "meaning": "A runner sprints toward a halberd planted in the ground like a fence post. The runner leaps, clears the blade by a hair, and keeps going down the road. After the leap comes the shout that you have managed to cross over and exceed the limit.",
+  "reading": "A speckled egg wobbles in a cup right on top of the halberd, and the runner springs over it too. EH-TSOO (えつ): the egg does not drop while the runner makes the cross over."
  },
  "k:遊": {
   "meanings": [
    "play"
   ],
   "asked": "on",
-  "meaning": "A child runs down the road with a compass-spinning toy to play.",
-  "reading": "YOO (ゆう): 'YOO play!'"
+  "meaning": "A road winds up to a compass spinning wildly beside a laughing child. The compass tells the child to go anywhere, and the child skips down one path after another. There is no goal and no hurry, only a sunny afternoon to play.",
+  "reading": "A white unicorn with one horn trots along the road beside the child. YOO (ゆう): the unicorn lets the child play all day."
  },
  "k:盗": {
   "meanings": [
@@ -45,8 +45,8 @@
    "rob"
   ],
   "asked": "on",
-  "meaning": "A yawn over ice and a dish: the thief steals while the cook yawns.",
-  "reading": "TOH (とう): TOE-stubbing thief steals."
+  "meaning": "Ice crusts over a dish on a table, and a yawning figure drifts toward it on tiptoe. The figure tries to look casual, but the yawn gives it away and the dish rattles. Someone cries out in alarm as the figure grabs the dish and runs off with it, because it is trying to steal.",
+  "reading": "A tall carved totem pole stands guard by the table and watches the thief. TOH (とう): the totem pole stares down whoever tries to steal."
  },
  "k:貧": {
   "meanings": [
@@ -54,8 +54,8 @@
    "poverty"
   ],
   "asked": "on",
-  "meaning": "Shells divided by a sword and eyes full of legs: little money left, poor.",
-  "reading": "HEEN (ひん): the poor man HEENs for help."
+  "meaning": "Legs run in every direction while a sword and a shell lie on the ground beside an empty table. The legs sell the sword for a few coins, then sell the shell too, until nothing is left. With a bare cupboard and an empty pocket, this is what it means to be poor.",
+  "reading": "A squeaky door hinge rattles in the doorway of the bare house. HEEN (ひん): the hinge squeaks that this is a poor household."
  },
  "k:除": {
   "meanings": [
@@ -64,8 +64,8 @@
    "cancel"
   ],
   "asked": "on",
-  "meaning": "A grain pile beside a mound under a roof: remove it from the hill.",
-  "reading": "JOH (じょ): JOE removes the rubbish."
+  "meaning": "A mound of dirt blocks the road, and a spare shovel stands beside it. The shovel digs and digs, flinging soil over its shoulder until the mound shrinks. At last the road is clear because the shovel managed to remove every bit of the mound.",
+  "reading": "A jogger in running shoes hops over the cleared path to celebrate. JO (じょ): the jogger knows the mound is removed."
  },
  "k:富": {
   "meanings": [
@@ -74,8 +74,8 @@
    "enrich"
   ],
   "asked": "on",
-  "meaning": "A mouth, a field and a canopy: a home with fields to feed everyone, wealth.",
-  "reading": "FOO (ふ): the rich man says 'FOO, so much!'"
+  "meaning": "Under a canopy, a mouth sings the praises of a field of golden crops. The field grows so thick that the canopy must be raised again and again to cover it. A whole house of grain, gold and silk piles up there, and this is what we call riches.",
+  "reading": "A foosball table with spinning rods sits in the middle of the canopy's grand hall. FOO (ふ): the foosball is a sign of riches."
  },
  "k:散": {
   "meanings": [
@@ -83,8 +83,8 @@
    "disperse"
   ],
   "asked": "on",
-  "meaning": "A pole and a moon with a whip: the whip makes the flesh fly everywhere, scattering.",
-  "reading": "SAHN (さん): the SUN scatters its rays."
+  "meaning": "Grass seeds are tossed from a moon-shaped sack, and a whip cracks over them. They fly out in every direction and drift over the field in the night breeze. By morning they all scatter far and wide.",
+  "reading": "A leather sandal with straps catches one seed and flings it too. SAHN (さん): the sandal helps to scatter the seeds."
  },
  "k:似": {
   "meanings": [
@@ -92,7 +92,7 @@
    "imitate"
   ],
   "asked": "on",
-  "meaning": "A leaning person beside a person with a dot: two people who resemble each other.",
-  "reading": "JEE (じ): GEE, you look just like me."
+  "meaning": "A leaning person stands beside a dot and a second person, who copies every move. When one waves, the other waves, and when one yawns, the other yawns. A crowd gathers because they look so alike that you cannot tell which one is which: they resemble each other.",
+  "reading": "A pair of blue jeans hangs on each of them, identical. JEE (じ): the jeans make them resemble each other."
  }
 }

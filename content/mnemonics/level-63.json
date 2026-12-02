@@ -1,109 +1,60 @@
 {
- "r:彑": {
-  "meanings": [
-   "pig snout"
-  ],
-  "meaning": "A snout with a flat top and a curled lip, like the front of a pig's face."
- },
- "r:舛": {
-  "meanings": [
-   "dancing feet"
-  ],
-  "meaning": "Two feet facing opposite ways as if shuffling in a dance."
- },
- "r:無": {
-  "meanings": [
-   "nothing"
-  ],
-  "meaning": "A rack with four flames underneath burning away until there is nothing left."
- },
- "r:兆": {
-  "meanings": [
-   "cracked shell"
-  ],
-  "meaning": "Two pairs of cracks splitting down from the middle, like the lines on a heated turtle shell."
- },
+ "r:彑": {"meanings": ["pig snout"], "meaning": "A flat-topped shape with a curled lip below it looks like the pig snout of a hog sniffing the ground."},
+ "r:舛": {"meanings": ["dancing feet"], "meaning": "Two pairs of feet point in opposite directions, like dancing feet shuffling across a ballroom floor."},
+ "r:無": {"meanings": ["nothing"], "meaning": "A wooden rack stands over four little flames that burn until there is nothing left on it."},
+ "r:兆": {"meanings": ["cracked shell"], "meaning": "Two pairs of lines split away from a center crack, like a cracked shell left too long over a fire."},
  "k:遅": {
-  "meanings": [
-   "slow",
-   "late"
-  ],
+  "meanings": ["slow", "late"],
   "asked": "on",
-  "meaning": "A king on the road with twins and a sheep sprawling behind: the slow trip makes you late.",
-  "reading": "CHEE (ち): CHEESE is slow to melt."
+  "meaning": "A sheep flops down in a sprawl in the middle of the road, chewing grass as if it had all day. The sheep ignores the honking cars, and it will not move one inch faster. Because it is so slow, everyone behind it is late.",
+  "reading": "A wedge of holey cheese sits in front of the sheep like bait, and the sheep inches toward it. CHEE (ち): the cheese is the reason the road is slow, and the reason everyone arrives late."
  },
  "k:互": {
-  "meanings": [
-   "mutually",
-   "each other"
-  ],
+  "meanings": ["mutually", "each other"],
   "asked": "on",
-  "meaning": "A comb and a line with a pig snout trade places: two things pass mutually back and forth.",
-  "reading": "GOH (ご): 'GO!' we say to each other."
+  "meaning": "A pair of pig snouts poke at each other across a muddy fence, sniffing in turns. First the left one nudges, then the right one nudges back, and neither one ever stops. They are mutually fascinated by each other.",
+  "reading": "A turkey gobbler fans its tail between them and gobbles at both. GO (ご): the gobbler cannot make them stop, so the two snouts go on mutually nudging each other."
  },
  "k:恥": {
-  "meanings": [
-   "shame",
-   "disgrace"
-  ],
+  "meanings": ["shame", "disgrace"],
   "asked": "on",
-  "meaning": "An ear meets a heart: your ears burn red with shame.",
-  "reading": "CHEE (ち): CHEESY pickup lines bring shame."
+  "meaning": "A huge ear sits on the stage next to a pounding heart, and the audience hears every secret the heart whispers. The ear turns bright red, and the heart tries to crawl under the carpet. The whole room hears the embarrassing truth, and that burning feeling is shame.",
+  "reading": "A wedge of holey cheese sits on a plate in front of them, and the heart peeks through its holes to hide. CHEE (ち): the cheese cannot cover the shame, and the disgrace is still there."
  },
  "k:舞": {
-  "meanings": [
-   "classical dance",
-   "flutter",
-   "circle"
-  ],
+  "meanings": ["classical dance", "flutter", "circle"],
   "asked": "on",
-  "meaning": "Pole, slash and line over dancing feet beside a pair with evening and nothing: a dance under the sky.",
-  "reading": "BOO (ぶ): the audience says BOO at the dance."
+  "meaning": "Onto an empty stage, with nothing in sight, step two dancing feet. They twirl and flutter in slow circles under a single spotlight, with sleeves trailing like wings. The stage has nothing but a graceful classical dance on it.",
+  "reading": "One of the dancers throws a curved wooden boomerang, which sails around the stage and comes back. BOO (ぶ): the audience boos with delight when the boomerang circles through the classical dance."
  },
  "k:頼": {
-  "meanings": [
-   "rely on",
-   "depend"
-  ],
+  "meanings": ["rely on", "depend"],
   "asked": "on",
-  "meaning": "A pole of shells and eyes with a page and a tree: you trust the page to make the request.",
-  "reading": "RYE (らい): trust the RYE bread."
+  "meaning": "A pile of tied logs leans against a sword stuck in the ground, and a page is pinned on top of the logs. The whole pile would collapse if the sword slipped. The logs and the page both rely on the sword, and they depend on it.",
+  "reading": "A grey rhino with a horn trots up to the pile to give the sword a firm bump. RAH-EE (らい): you can rely on the rhino to hold up the logs, so they depend on it."
  },
  "k:抱": {
-  "meanings": [
-   "hug",
-   "embrace"
-  ],
+  "meanings": ["hug", "embrace"],
   "asked": "on",
-  "meaning": "A hand on the left wraps around the coiled self: you hug.",
-  "reading": "HOH (ほう): HO-HO, a hug from Santa."
+  "meaning": "A hand on left opens wide, then wraps around a coiled self that has curled up into a ball from shyness. The hand wraps tighter and tighter, and the ball slowly unwinds into a smile. The wrapping hand gives the coiled self a great hug, and that is how you embrace.",
+  "reading": "Leaning against the fence is a long garden hoe, which has been dropped in the rush to hug. HOH (ほう): the hoe topples over because everyone is too busy to embrace it."
  },
  "k:戻": {
-  "meanings": [
-   "go back",
-   "revert",
-   "resume"
-  ],
+  "meanings": ["go back", "revert", "resume"],
   "asked": "on",
-  "meaning": "A door with a big line and a sprawling body: you must return to the doorway.",
-  "reading": "RAY (れい): a RAY of light guides you to return."
+  "meaning": "A door swings open, and a big dog barrels out and runs across the lawn. Halfway across the yard, it skids and turns around because it smells dinner. The big dog dashes back through the door to go back to its bowl.",
+  "reading": "On the way, the dog tramples a garden rake full of leaves and drags it along behind it. RAY (れい): the rake rattles as the dog tries to go back, and it must resume its meal."
  },
  "k:逃": {
-  "meanings": [
-   "escape",
-   "flee"
-  ],
+  "meanings": ["escape", "flee"],
   "asked": "on",
-  "meaning": "On the road, stilts and ice: you slip on ice but still escape.",
-  "reading": "TOH (とう): TOE-ing it away to escape."
+  "meaning": "A cracked shell tumbles down a long road, with its shards rattling as it picks up speed. A turtle bursts out of the cracked shell and scrambles down the road as fast as it can. The turtle has found a gap in the shell, and now it can escape and flee.",
+  "reading": "The turtle ducks behind a tall carved totem pole at the side of the road to hide. TOH (とう): the totem pole stares down the road while the turtle tries to escape for good."
  },
  "k:緒": {
-  "meanings": [
-   "cord",
-   "beginning"
-  ],
+  "meanings": ["cord", "beginning"],
   "asked": "on",
-  "meaning": "A string with tiny threads, the sun and a cane: the cord that starts everything.",
-  "reading": "SHOH (しょ): SHOW is the beginning."
+  "meaning": "A string is tied to the top of a cane, and the sun rises behind the cane to glow on the string. A traveler grabs the cord and tugs it, and the whole journey starts to unwind. Pulling on the cord is the beginning of everything.",
+  "reading": "At the other end of the cord sits a tiny corner shop with an awning, which opens its doors. SHO (しょ): the shop is the first stop on the trip, and the cord marks the beginning."
  }
 }

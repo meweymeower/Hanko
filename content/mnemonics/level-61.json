@@ -1,93 +1,63 @@
 {
  "k:探": {
-  "meanings": [
-   "search",
-   "look for",
-   "grope"
-  ],
+  "meanings": ["search", "look for", "grope"],
   "asked": "on",
-  "meaning": "A hand on the left reaches under the cover beside a tree on stilts: you grope around and search.",
-  "reading": "TAHN (たん): you search for a TAN jacket."
+  "meaning": "A hand on left pokes under a giant cover that has been thrown over a tree standing on stilts. The hand gropes through the dark, feeling bark and wobbly wooden legs, hunting for a lost wallet. Nobody ever finds anything without a patient search like this."
+  ,
+  "reading": "At last the hand pulls out a peeled juicy tangerine instead of the wallet. TAN (たん): the tangerine is the only reward for this search, so the hand eats it."
  },
  "k:幾": {
-  "meanings": [
-   "how many",
-   "how much"
-  ],
+  "meanings": ["how many", "how much"],
   "asked": "on",
-  "meaning": "Slashed threads and a halberd with a dot: counting each cut strand, how many?",
-  "reading": "KEE (き): how many KEYs are there?"
+  "meaning": "A tangled thread dangles from a person's sleeve, and a halberd swings down to slice it into pieces. The person stands in a shower of cut strands and starts counting them out loud, losing track every time. Soon they are shouting at the pile: how many?",
+  "reading": "Out of the pile a big brass key drops and clangs on the floor. KEE (き): the key is stamped with a number, and it tells you how many strands there were."
  },
  "k:迎": {
-  "meanings": [
-   "welcome",
-   "greet"
-  ],
+  "meanings": ["welcome", "greet"],
   "asked": "on",
-  "meaning": "Walk the road with a seal in your hand to greet and welcome a guest.",
-  "reading": "GEH-EE (げい): 'GAY!' you cheer to welcome them."
+  "meaning": "A long road ends at a front step, where a seal stands waiting and stamps every visitor's hand as they arrive. The seal bows low and pounds out a cheerful stamp for each guest on the road. That stamped hand is how this town makes you feel welcome.",
+  "reading": "Behind the seal, a creaky garden gate swings open by itself to let the guests in. GAY (げい): the gate squeaks out its own loud greeting to welcome everyone."
  },
  "k:込": {
-  "meanings": [
-   "crowded",
-   "included"
-  ],
+  "meanings": ["crowded", "included"],
   "asked": "kun",
-  "meaning": "Something steps onto the road and into a funnel: the road is crowded as people pour in.",
-  "reading": "KOH (こ): 'KO!' the crowded train squeezes you."
+  "meaning": "A road runs straight into a huge funnel, and the whole town tries to pour down it at once. People get squashed against each other on the road, elbows jammed into ribs, and everybody shouts that they are included in the line. The funnel is so crowded that nobody can move.",
+  "reading": "Up out of the funnel flops a silver cod fish, slapping people on the cheeks. KO (こ): the cod squirms between the shoulders of the crowded road and gets included in the squeeze."
  },
  "k:雑": {
-  "meanings": [
-   "miscellaneous",
-   "mixed"
-  ],
+  "meanings": ["miscellaneous", "mixed"],
   "asked": "on",
-  "meaning": "Trees and a short-tailed bird next to a fishhook: a miscellaneous mix of junk.",
-  "reading": "ZAH-TSOO (ざつ): the junk drawer goes 'ZAT-soo!' when it opens."
+  "meaning": "Under a tree sits a short-tailed bird, hooking up odds and ends with a rusty fishhook and dropping them into its nest. It collects spoons, buttons, a sock, and bits of string until the branches sag. The bird's nest is a miscellaneous heap of mixed treasures.",
+  "reading": "On top of the heap lies a pizza in a flat box, which the short-tailed bird proudly hooked. ZAH-TSOO (ざつ): the pizza box is the most surprising item in the miscellaneous pile."
  },
  "k:賛": {
-  "meanings": [
-   "approve",
-   "praise"
-  ],
+  "meanings": ["approve", "praise"],
   "asked": "on",
-  "meaning": "Two big people with eyes on shells and a lid over them nod to approve the price.",
-  "reading": "SAHN (さん): the SUN approves and shines."
+  "meaning": "A pinned man hangs against a wall, trapped there by a row of pins in his clothes, while a giant shell sits at his feet. A judge walks up, taps the shell like a gavel, and gives a thumbs up. The pinned man weeps with joy to hear the judge approve and praise him.",
+  "reading": "To celebrate, the judge hands the pinned man a leather sandal with straps, as if it were a trophy. SAHN (さん): he wears the sandal proudly because it proves they approve of him."
  },
  "k:欲": {
-  "meanings": [
-   "greed",
-   "desire"
-  ],
+  "meanings": ["greed", "desire"],
   "asked": "on",
-  "meaning": "A valley with a yawn: a wide mouth of greed that wants more and more.",
-  "reading": "YOH-KOH (よく): 'YO, co-me here!' says greed."
+  "meaning": "At the bottom of a deep valley, a huge yawn opens up and starts swallowing everything in sight. It gulps down the rocks, the streams, and a farmer's whole cart, and still its mouth keeps stretching wide. That bottomless, yawning hunger is greed.",
+  "reading": "The yawn finally spits out a cup of fruit yogurt, which it was too greedy to finish. YOH-KOO (よく): the yogurt cup rolls across the valley floor, proof of how huge the greed was."
  },
  "k:祖": {
-  "meanings": [
-   "ancestor",
-   "founder"
-  ],
+  "meanings": ["ancestor", "founder"],
   "asked": "on",
-  "meaning": "At the altar, eyes stacked over a line watch over the ancestors.",
-  "reading": "SOH (そ): the ancestor's SOUL (そ)."
+  "meaning": "A family altar stands in the middle of the house, and on it sits a tall stacked tray piled with fruit and rice cakes. A glowing figure in old robes steps out of the smoke to taste a rice cake. Everyone in the room bows to the ancestor who started the whole line.",
+  "reading": "The old figure kicks a black-and-white soccer ball across the room, grinning with pride. SO (そ): the soccer ball bounces off the altar, and the ancestor jokes that this is how a family begins."
  },
  "k:否": {
-  "meanings": [
-   "no",
-   "negate"
-  ],
+  "meanings": ["no", "negate"],
   "asked": "on",
-  "meaning": "A slash and a line over a mouth with a pole and dot: your mouth says no.",
-  "reading": "HEE (ひ): 'HEE-hee? No.'"
+  "meaning": "A split cap sits on top of a huge mouth, as if the mouth had cracked its own hat in half. Each time anyone asks it a question, the mouth opens under the broken cap and bellows a single answer. Whatever you ask it, the mouth says no.",
+  "reading": "A shoe with a high heel stomps down on the table to back up the loud refusal. HEE (ひ): the heel punches a hole right through the question, and the mouth shouts no again."
  },
  "k:閉": {
-  "meanings": [
-   "shut",
-   "closed"
-  ],
+  "meanings": ["shut", "closed"],
   "asked": "on",
-  "meaning": "A gate with a slashed line and hook latch: the gate is shut.",
-  "reading": "HEH-EE (へい): 'HEY! Shut the gate!'"
+  "meaning": "A heavy gate swings across a path, and a tiny sprig is stuck right between its two doors. The doors crunch together anyway, snapping the sprig in two and slamming with a boom that rattles the fence. The gate is shut, and nothing can get past a gate that is closed this tightly.",
+  "reading": "Behind the shut gate sits a tall golden haystack, safe from the weather. HAY (へい): the farmer sighs with relief that the closed gate keeps the haystack hidden from every passer-by."
  }
 }

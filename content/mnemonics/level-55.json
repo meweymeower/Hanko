@@ -1,72 +1,108 @@
 {
  "r:夫": {
-  "meanings": ["pinned man"],
+  "meanings": [
+   "pinned man"
+  ],
   "meaning": "A tall man with his arms stretched out wide and a long bar pinned across his shoulders, a pinned man who cannot lower his arms."
  },
  "r:亅": {
-  "meanings": ["hook"],
+  "meanings": [
+   "hook"
+  ],
   "meaning": "A single straight stroke that curls up at the bottom into a sharp little barb, a fishing hook dangling at the end of a line."
  },
  "r:韋": {
-  "meanings": ["tanned hide"],
+  "meanings": [
+   "tanned hide"
+  ],
   "meaning": "A stretched animal skin pinned flat between two posts, with feet at the top and bottom, a tanned hide drying in the sun."
  },
  "k:収": {
-  "meanings": ["obtain", "collect"],
+  "meanings": [
+   "obtain",
+   "collect"
+  ],
   "asked": "on",
   "meaning": "A long pole leans against an orchard wall, and a claw is hooked over its tip like a gardener's glove. The claw rakes the ripe fruit off the highest branches and drags the harvest down into a basket. After a morning of that, the basket is full and the claw has managed to obtain every last apple.",
   "reading": "A muddy shoe pokes out from the pile of fruit, which the claw also drags in. SHOO (しゅう): the shoe is the one thing nobody wanted to obtain, so you shoo it away."
  },
  "k:規": {
-  "meanings": ["standard", "rule"],
+  "meanings": [
+   "standard",
+   "rule"
+  ],
   "asked": "on",
   "meaning": "A pinned man hangs with arms stretched wide on a post, while a looker with a magnifying glass checks that his arms are exactly level. The looker nods and writes the measurement on a board for all to see. That strict measure becomes the standard for every post in the village.",
   "reading": "A brass key hangs from the board, and the looker uses it to lock the measurement in. KEE (き): the key keeps the standard safe, so nobody can change the rule."
  },
  "k:備": {
-  "meanings": ["prepare", "equip"],
+  "meanings": [
+   "prepare",
+   "equip"
+  ],
   "asked": "on",
   "meaning": "A leaning person climbs down the side of a cliff with a bucket in one hand to fetch water before the storm arrives. The wind whistles, the rope creaks, and the person fills the bucket drop by drop. Back at camp everything is stocked, because you have to prepare before the sky turns dark.",
   "reading": "A bee buzzes around the bucket and tries to drink from it. BEE (び): the bee is the first guest to enjoy how well you prepare."
  },
  "k:宅": {
-  "meanings": ["residence", "home"],
+  "meanings": [
+   "residence",
+   "home"
+  ],
   "asked": "on",
   "meaning": "A canopy stretches over a crooked little cottage, and the chimney twists around itself like a corkscrew as smoke curls out. A weary traveler spots it and runs to the door, knowing the lights are on. At last, a warm residence where someone is waiting for him.",
   "reading": "Inside, a plate of hot tacos sits on the table, still steaming. TAH-KOO (たく): the taco is the welcome that makes this residence feel like home."
  },
  "k:呼": {
-  "meanings": ["call"],
+  "meanings": [
+   "call"
+  ],
   "asked": "on",
   "meaning": "A mouth shouts across a lake, and two twins on the far shore wave back from a rowboat. One of them swings a hook on a line out over the water so that the voice will catch on it and travel across. Every time the line twitches, you hear someone call.",
   "reading": "A cod leaps up and swallows the hook with a splash. KO (こ): the cod answers the call, and the whole shore laughs."
  },
  "k:師": {
-  "meanings": ["teacher", "expert"],
+  "meanings": [
+   "teacher",
+   "expert"
+  ],
   "asked": "on",
   "meaning": "A wise old woman with a very long nose wears a great cloth cape, and she sniffs out every mistake in the classroom. She taps the blackboard with a pointer and the students sit up straight. Years of practice have made her the expert, and the best teacher in the school.",
   "reading": "A wooly sheep sits at the front desk, bleating answers before the class can. SHEE (し): the sheep is the teacher's pet, and the class laughs while the expert pretends not to notice."
  },
  "k:供": {
-  "meanings": ["offer", "accompany"],
+  "meanings": [
+   "offer",
+   "accompany"
+  ],
   "asked": "on",
   "meaning": "A leaning person bows low before the temple gate, with clasped hands holding a small dish of rice. A little boy trots alongside to accompany them up the steps. At the top, the pair offer the dish together, and the bell rings softly.",
   "reading": "A large keyhole is carved into the temple door, and you must offer your name to enter. KYOH (きょう): the keyhole lets in only those who offer something and those who accompany them."
  },
  "k:違": {
-  "meanings": ["differ", "wrong"],
+  "meanings": [
+   "differ",
+   "wrong"
+  ],
   "asked": "on",
   "meaning": "On a dusty road, a tanned hide is nailed to a signpost, and two travelers argue about which way to go. One says the hide points left, the other says it points right, and they cannot both be right. Their maps differ, and they only learn which one was wrong at the next fork.",
   "reading": "A slippery eel slides across the road between them and wriggles off into the ditch. EE (い): the eel lets you see how paths can differ, and why one of them is wrong."
  },
  "k:差": {
-  "meanings": ["gap", "distinction"],
+  "meanings": [
+   "gap",
+   "distinction"
+  ],
   "asked": "on",
   "meaning": "A sheep stands on a bridge made of a single girder that has been left unfinished, with a wide gap in the middle. The sheep tries to hop across and stops at the edge with a nervous bleat. It looks at the empty air and understands the distinction between a safe bridge and a broken one.",
   "reading": "A fat salami is wedged across the gap like a plank, and the sheep sniffs it. SAH (さ): the salami fills the gap just enough for the sheep to cross, but that is not a distinction anyone would want to test."
  },
  "k:与": {
-  "meanings": ["give", "award", "impart"],
+  "meanings": [
+   "give",
+   "award",
+   "impart"
+  ],
   "asked": "on",
   "meaning": "A mayor wraps a shiny prize in paper and ties a line of ribbon around it. She walks onto the stage and holds it out to the winner with both hands. The crowd cheers as she prepares to give the award, and the ribbon flutters in the wind.",
   "reading": "A mountain yodeler steps up beside her and sings a long note to celebrate. YO (よ): the yodeler's song is the music that goes with every gift she can give."

@@ -1,56 +1,91 @@
 {
- "r:髟": {"meanings": ["long mane"], "meaning": "Long strands stream down from a crossbar over a tall body, like the long mane of a galloping horse."},
- "r:禸": {"meanings": ["animal track"], "meaning": "A little hook with a notch under it looks like an animal track pressed into wet mud."},
+ "r:髟": {
+  "meanings": [
+   "long mane"
+  ],
+  "meaning": "Long strands stream down from a crossbar over a tall body, like the long mane of a galloping horse."
+ },
+ "r:禸": {
+  "meanings": [
+   "animal track"
+  ],
+  "meaning": "A little hook with a notch under it looks like an animal track pressed into wet mud."
+ },
  "k:御": {
-  "meanings": ["honorable", "govern"],
+  "meanings": [
+   "honorable",
+   "govern"
+  ],
   "asked": "on",
   "meaning": "A step leads up to a throne room, where a pestle is planted like a scepter, and a stop sign stands in front of it. A seal is pressed onto a scroll by an honorable ruler who steps forward to speak. With one stamp, the ruler can govern the entire land, and everyone calls the ruler honorable.",
   "reading": "On the ruler's desk spins a toy gyro, wobbling as it keeps time for the proclamations. GYO (ぎょ): the gyro hums quietly while the honorable ruler stamps the next order."
  },
  "k:吹": {
-  "meanings": ["blow"],
+  "meanings": [
+   "blow"
+  ],
   "asked": "on",
   "meaning": "A wide mouth opens in front of a giant yawn, and instead of a sleepy sigh, a gust of wind comes out. The yawn puffs out its cheeks, and the mouth sends hats flying off the heads of passers-by. All that huffing and puffing is how you blow.",
   "reading": "A street sweeper with a broom stands in the middle of the street while leaves swirl around him. SOO-EE (すい): the sweeper frowns because the mouth is going to blow all his work away again."
  },
  "k:到": {
-  "meanings": ["arrival", "reach"],
+  "meanings": [
+   "arrival",
+   "reach"
+  ],
   "asked": "on",
   "meaning": "A traveler arrives at the end of a long trail, panting, where a sharp knife is stuck upright in a stump to mark the spot. The traveler trips right up to the knife, which glints in the sun. The knife shows the goal has been reached, and the arrival is complete.",
   "reading": "Beside the stump, a tall carved totem pole greets the traveler with a wooden grin. TOH (とう): the totem pole is the first thing that welcomes the arrival and shows the place you reach."
  },
  "k:髪": {
-  "meanings": ["hair"],
+  "meanings": [
+   "hair"
+  ],
   "asked": "on",
   "meaning": "A long mane spills down from a person's head to the floor, and a reaching arm tries to comb through it. A claw grabs a handful of the tangle and tugs, and out pops a pencil that was lost in there. The long mane is a wild mess of hair.",
   "reading": "Over the long mane sits a floppy sun hat that has slipped to one side. HAH-TSOO (はつ): the hat is perched on top of all that hair and cannot hold it down."
  },
  "k:疲": {
-  "meanings": ["exhausted", "tired"],
+  "meanings": [
+   "exhausted",
+   "tired"
+  ],
   "asked": "on",
   "meaning": "A sickbed is covered with a heavy pelt, and a weary person collapses face-first onto it, not even taking off their coat. The pelt is warm, and the bed creaks, and the person lets out one long groan. After a day like that, anyone would be exhausted and tired.",
   "reading": "At the foot of the bed lies a shoe with a high heel, kicked off in the rush. HEE (ひ): the heel is the last thing they take off, because they are far too exhausted to move."
  },
  "k:歳": {
-  "meanings": ["years old", "year-end"],
+  "meanings": [
+   "years old",
+   "year-end"
+  ],
   "asked": "on",
   "meaning": "A stop sign stands next to a halberd, where a tiny child is carving notches into the pole with a pocket knife. Each notch marks another birthday, and the pole is nearly full. By the year-end, the tiny child has counted how many years old everyone is.",
   "reading": "A wooden signpost with arrows points toward the party, and each arrow bears a birthday candle. SAH-EE (さい): the signpost directs everyone to find out how many years old the child is."
  },
  "k:偶": {
-  "meanings": ["by chance", "even number"],
+  "meanings": [
+   "by chance",
+   "even number"
+  ],
   "asked": "on",
   "meaning": "A leaning person walks across a field and finds an animal track pressed into the mud, then another one right next to it. The two tracks match perfectly, making an even number, and each lines up with its pair. The person has found them by chance while crossing the field.",
   "reading": "A honking white goose waddles out of the field and stands on the tracks, flapping its wings. GOO-OO (ぐう): the goose is the one that made them, and it is a pure coincidence by chance."
  },
  "k:頂": {
-  "meanings": ["top", "receive"],
+  "meanings": [
+   "top",
+   "receive"
+  ],
   "asked": "on",
   "meaning": "A giant nail stands at the peak of a hill, and a single page is pinned to its head, flapping in the wind. A climber scrambles up the slope, puffing for air, to take the page. At the top, the climber stretches out both hands to receive it.",
   "reading": "Waiting under the nail is a thick bar of chocolate, left for the climber as a reward. CHOH (ちょう): the chocolate is the prize waiting at the top for those who receive the page."
  },
  "k:偉": {
-  "meanings": ["admirable", "great"],
+  "meanings": [
+   "admirable",
+   "great"
+  ],
   "asked": "on",
   "meaning": "A leaning person drapes a heavy tanned hide over their shoulders and marches proudly through the village. The hide is stitched with golden thread, and children trail behind, staring in awe. Everyone agrees this is an admirable person, and a truly great one.",
   "reading": "At the village fountain, a slippery electric eel jumps out to applaud, buzzing with sparks. EE (い): the eel gives a shock of respect to the great and admirable person."

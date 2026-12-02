@@ -1,72 +1,103 @@
 {
  "r:彡": {
-  "meanings": ["whiskers"],
+  "meanings": [
+   "whiskers"
+  ],
   "meaning": "Three slanted strokes fan out from a cat's cheek like long whiskers twitching in the breeze."
  },
  "r:乙": {
-  "meanings": ["twist"],
+  "meanings": [
+   "twist"
+  ],
   "meaning": "A single stroke that curls over and then hooks sharply back, like a wet rope caught in a twist."
  },
  "r:廾": {
-  "meanings": ["clasped hands"],
+  "meanings": [
+   "clasped hands"
+  ],
   "meaning": "Two hands reach up from the bottom, fingers locked together in a pair of clasped hands over a table."
  },
  "k:他": {
-  "meanings": ["other"],
+  "meanings": [
+   "other"
+  ],
   "asked": "on",
   "meaning": "A leaning person is chatting on a riverbank when a snake slithers up and coils between his boots. The leaning person politely steps aside and points to the other bank, where a crowd of friendlier people is waiting. He would rather go and sit with the other group.",
   "reading": "Halfway across, the snake grabs a flapping blue tarp and wraps it around the other group's picnic. TAH (た): the tarp keeps them dry, and the other side is where everyone ends up."
  },
  "k:号": {
-  "meanings": ["number", "title"],
+  "meanings": [
+   "number",
+   "title"
+  ],
   "asked": "on",
   "meaning": "A mouth shouts into the wind, and a rope is wrapped round and round its tongue to keep it from flying off. It bellows out a number and a title at the top of its lungs, while the crowd scribbles each one down. The mouth is calling the roll, and every runner gets a number and a title.",
   "reading": "The shouting is so loud that a loud goat bleats back at the mouth from the bleachers. GOH (ごう): the goat butts the number board, and the title of the winner falls into the dust."
  },
  "k:礼": {
-  "meanings": ["bow", "salute", "thanks"],
+  "meanings": [
+   "bow",
+   "salute",
+   "thanks"
+  ],
   "asked": "on",
   "meaning": "At the altar, a visitor makes a deep bow, but the twist of his belt snags on a candle holder and spins him around. He recovers by snapping a salute to the priest and gasping out his thanks. Between the bow, the salute, and the thanks, the altar looks very pleased.",
   "reading": "To make amends, he grabs a garden rake and tidies the altar steps so they are spotless. RAY (れい): he leans on the rake and bows, and the salute turns into thanks."
  },
  "k:耳": {
-  "meanings": ["ear"],
+  "meanings": [
+   "ear"
+  ],
   "asked": "kun",
   "meaning": "A giant ear sits in a field, a fold of skin with a hole in the middle. Rabbits crowd around it, whispering secrets into the opening. It twitches and turns toward every sound, and each whisper makes the ear wiggle.",
-  "reading": "A grumpy rabbit hops up and shouts MEE-MEE (みみ) into it again and again, like a baby bird calling 'me, me'. The ear sits there flapping, and says nothing back."
+  "reading": "A mime trapped in an invisible box presses its palms against the walls beside the giant ear and mouths a secret into its folds. MEE-MEE (みみ): the mime puffs the sound out silently, and only an ear could ever hear it."
  },
  "k:回": {
-  "meanings": ["round", "times"],
+  "meanings": [
+   "round",
+   "times"
+  ],
   "asked": "on",
   "meaning": "A mouth is stuck inside a cage and runs around the bars in a circle, as the square cage rolls like a wheel. The mouth goes round and round, yelling the count each time it passes the door. It tells everyone how many times it has made it round, again and again.",
   "reading": "A child lets a red paper kite out through the bars and the cage goes round beneath it. KAH-EE (かい): the kite flies round a few times, and the mouth counts them all."
  },
  "k:米": {
-  "meanings": ["rice"],
+  "meanings": [
+   "rice"
+  ],
   "asked": "kun",
   "meaning": "Eight grains of rice burst out of a split bag and fly in every direction around a cross-shaped scarecrow. The grains patter like hail across the farm floor, and a duck dashes in to peck at each one. A bag of rice that spills like this feeds the whole barnyard.",
-  "reading": "A pale, plump cow comes to the farm shouting KOH-MEH (こめ), like 'co-may', and wolfs down the loose rice. It leaves the bag empty, and the farmer chases the cow around the yard."
+  "reading": "A blazing comet plunges over the farm and drops its tail of sparks across the spilled bag, and every grain of rice glows as it lands. KOH-MEH (こめ): the comet fizzes the sound and the barnyard scrambles to gather the hot rice before the duck eats it."
  },
  "k:当": {
-  "meanings": ["appropriate", "hit"],
+  "meanings": [
+   "appropriate",
+   "hit"
+  ],
   "asked": "on",
   "meaning": "A sparkle zips across the sky and a comb flies up to meet it in the air, hitting it dead center. The sparkle bursts into a shower of confetti, and the crowd roars at the perfect shot. That kind of timing is appropriate for a champion, and it is a clean hit.",
   "reading": "The prize is a carved totem pole, which the sparkle lights up in the stadium. TOH (とう): the totem pole stands over the crowd, an appropriate reward for a good hit."
  },
  "k:交": {
-  "meanings": ["mingle"],
+  "meanings": [
+   "mingle"
+  ],
   "asked": "on",
   "meaning": "A lid pops off a cooking pot, and an axe comes tumbling out and lands in the middle of a party. Guests dodge the blade and laugh nervously, while the blade chats with the guests and passes drinks. By the end of the night everyone has started to mingle, even the axe.",
   "reading": "A football coach in a tracksuit blows his whistle and orders everyone to mingle. KOH (こう): the coach does not care who is an axe, just mingle."
  },
  "k:声": {
-  "meanings": ["voice"],
+  "meanings": [
+   "voice"
+  ],
   "asked": "kun",
   "meaning": "A samurai stands on a mountaintop and a sprawl of mist lies beneath him. He clears his throat and lets out a booming shout, and the whole valley rolls it back. A voice that deep can shake the mist and wake the village.",
-  "reading": "Down below, a sleepy koala waves and asks KOH-EH (こえ), like 'co-eh', what is making that noise. The samurai says it is just his voice."
+  "reading": "A fat orange-and-white koi leaps out of the misty pond beneath the samurai and booms back his shout in a deep bubbly bellow. KOH-EH (こえ): the koi bounces the sound off the valley wall, and the village wakes to the strongest voice in the land."
  },
  "k:形": {
-  "meanings": ["shape"],
+  "meanings": [
+   "shape"
+  ],
   "asked": "on",
   "meaning": "Two clasped hands press on a lump of clay, and a pair of whiskers sprouts out of the top. The clay twitches, then settles into a perfect round shape, with the whiskers wiggling above it. That is how a lump of clay gets its shape: someone squeezes it into one.",
   "reading": "The clay gets a little flowing cape draped over its shoulders, so everyone can see its new shape. KAY (けい): the cape flutters and shows off every curve."

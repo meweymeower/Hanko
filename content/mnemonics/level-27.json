@@ -1,54 +1,78 @@
 {
  "k:昼": {
-  "meanings": ["daytime", "noon"],
+  "meanings": [
+   "daytime",
+   "noon"
+  ],
   "asked": "kun",
   "meaning": "A ruler is staked upright in a sandy yard, and the sun climbs until it sits exactly on top of it, with a single line of shadow lying flat beneath. The line shrinks and shrinks until it vanishes completely, and the whole yard goes bright and quiet. That vanishing shadow marks the middle of the daytime, the exact moment of noon.",
-  "reading": "At that moment a hairy hippo wades out of a pond, sees the shadow gone, and shouts HEE-ROO (ひる), which sounds like 'he rules'. The hippo thinks he rules the whole daytime, so he naps right through noon."
+  "reading": "A masked hero strikes a pose beside the ruler in the yard, standing so still that his cape casts no shadow at all. HEE-ROO (ひる): the hero shouts the sound at the sun, which hovers overhead, and the whole town claims the bright middle of daytime for him."
  },
  "k:品": {
-  "meanings": ["goods", "article", "dignity"],
+  "meanings": [
+   "goods",
+   "article",
+   "dignity"
+  ],
   "asked": "on",
   "meaning": "Three mouths hang in a triangle over a shop counter, and each one calls out the price of the goods stacked below. A fussy shopkeeper dusts every article until it shines, and the mouths clear their throats and speak politely. A stall that is this neat, and this polite, shows real dignity in every article it sells.",
   "reading": "The shop door swings on a squeaky brass hinge, and every time it opens, the three mouths sing the same note. HEEN (ひん): the hinge squeals like a violin and gives the fine goods some extra dignity."
  },
  "k:真": {
-  "meanings": ["true", "reality"],
+  "meanings": [
+   "true",
+   "reality"
+  ],
   "asked": "on",
   "meaning": "A cross stands on a hill, and a huge eye is fixed on top of it, staring down at everything with no blinking. Two skinny legs poke out from under the eye and march it around the hill to check each corner. The eye never lies, because everything it sees is the reality, and it only reports what is true.",
   "reading": "On its march the eye trips and bangs its leg, so it straps on a foam shin guard before it continues. SHIN (しん): the shin guard keeps the eye steady, so it can keep reporting what is true about reality."
  },
  "k:急": {
-  "meanings": ["hurry", "urgent"],
+  "meanings": [
+   "hurry",
+   "urgent"
+  ],
   "asked": "kun",
   "meaning": "A runner tries to wrap a giant scarf around a squealing comb that is sliding off the table, and her heart is pounding in her ears. The comb flips and skates toward the edge of the stage, and the audience is already clapping. She has to hurry, because the show is urgent and the curtain is about to rise.",
-  "reading": "Backstage, a pair of rubber boots tied to roller skates zoom past her and shout EE-SOH (いそ), which sounds like 'easy, so'. They are saying it is easy, so hurry, even if the whole thing feels urgent."
+  "reading": "A playground seesaw tilts under the runner as she wraps the scarf around the comb, and every thump of the seesaw matches her pounding heart. EE-SOH (いそ): the seesaw creaks the sound as the curtain rises, and nobody on it has time to do anything but hurry."
  },
  "k:曜": {
-  "meanings": ["weekday"],
+  "meanings": [
+   "weekday"
+  ],
   "asked": "on",
   "meaning": "The sun rises in a calendar page, and two enormous wings flap beneath it, carrying a short-tailed bird that holds a day-name card in its beak. Each morning it drops a new card, Monday, Tuesday, Wednesday, onto the calendar like a postman. The bird works every single weekday without a break.",
   "reading": "On the last card the short-tailed bird spins a bright red yo-yo from its claw and bounces it off the calendar. YOH (よう): the yo-yo swings once for each weekday, and the bird counts every bounce."
  },
  "k:堂": {
-  "meanings": ["hall"],
+  "meanings": [
+   "hall"
+  ],
   "asked": "on",
   "meaning": "On a plot of ground, a sparkle bursts out of the dirt and a mouth opens wide in awe at the light. The sparkle swells and builds itself into pillars and arches, and soon a huge echoing hall stands there. The mouth cheers in surprise, because it was a bare patch of ground a minute ago, and now it is a hall.",
   "reading": "In the middle of the new hall, a baker drops a giant lump of dough on a stone table and starts kneading. DOH (どう): the dough rises to the ceiling and fills the whole hall."
  },
  "k:借": {
-  "meanings": ["borrow"],
+  "meanings": [
+   "borrow"
+  ],
   "asked": "kun",
   "meaning": "A leaning person bends over a patch of grass under the sun, begging a neighbor to let them have a spade for the afternoon. They lean so far they look about to tip over, and the neighbor sighs and hands it across the fence. This is exactly how you borrow something: you lean in and promise to give it back.",
   "reading": "The leaning person promises to return the spade, and as a deposit they hand over the keys to a shiny little car. KAH (か): they borrow a spade and leave a car behind, so there is no way they will forget to return it."
  },
  "k:質": {
-  "meanings": ["quality", "substance"],
+  "meanings": [
+   "quality",
+   "substance"
+  ],
   "asked": "on",
   "meaning": "A merchant swings a heavy hatchet to split open a shell, hoping to find something precious inside. The shell cracks, and he squints at the pearl to judge how well it was made. Only a solid, gleaming core of real substance will pass his test, because that is what he calls quality.",
   "reading": "A fluffy shih tzu sits at his elbow, sniffing every shell he cracks and refusing the bad ones. SHEE-TSOO (しつ): the shih tzu tells him which pearls have true quality and which are just hollow."
  },
  "k:貸": {
-  "meanings": ["lend"],
+  "meanings": [
+   "lend"
+  ],
   "asked": "kun",
   "meaning": "A leaning person digs a stake into the beach, and balances a shell on top of it with great care. A friend comes running, and the person lets them take the shell for the day. That is what it means to lend: you let go of something shiny for a while, because someone needs it.",
   "reading": "The friend is so delighted that he lets the person ride in his toy car along the shore in return. KAH (か): the car rolls along as if to say, thanks for the chance to lend."

@@ -1,74 +1,109 @@
 {
  "r:廴": {
-  "meanings": ["long stride"],
+  "meanings": [
+   "long stride"
+  ],
   "meaning": "A tall figure with one leg flung far out behind it, taking a huge long stride across the ground."
  },
  "r:巾": {
-  "meanings": ["cloth"],
+  "meanings": [
+   "cloth"
+  ],
   "meaning": "A square of cloth hangs from a pole and droops down both sides like a flag with no wind."
  },
  "r:官": {
-  "meanings": ["office"],
+  "meanings": [
+   "office"
+  ],
   "meaning": "A roofed building with a tidy stack of desks inside, the kind of gray government office where forms go to sleep."
  },
  "r:尺": {
-  "meanings": ["ruler"],
+  "meanings": [
+   "ruler"
+  ],
   "meaning": "A flat slab with one long diagonal stroke sweeping down like a wooden ruler leaning on a wall."
  },
  "r:反": {
-  "meanings": ["turnover"],
+  "meanings": [
+   "turnover"
+  ],
   "meaning": "A cliff edge where a claw grips the rock and flips a boulder over like a pancake, a perfect turnover."
  },
  "k:館": {
-  "meanings": ["building", "hall"],
+  "meanings": [
+   "building",
+   "hall"
+  ],
   "asked": "on",
   "meaning": "A giant meal is laid out on a table in the middle of a government office, and the clerks line up in their gray suits to eat it. The steam fogs the windows until the whole place smells like a restaurant. Nobody can work there anymore, so it has become a dining building, a big hall where lunch is the only paperwork.",
   "reading": "A dented tin can rolls down the aisle of the hall and clanks against every table leg. KAHN (かん): the tin can is rattling the whole building, and everyone claps for it."
  },
  "k:駅": {
-  "meanings": ["station"],
+  "meanings": [
+   "station"
+  ],
   "asked": "on",
   "meaning": "A tired horse trots up to a stone platform, and a ruler lies across the rails so the horse can tell exactly where to stop. Travelers swing off its back while a clerk measures how far each of them has come. Every rider ends their trip at this stop, and that is why it is the station.",
   "reading": "Over the platform a glowing green exit sign flickers on, and the horse gallops straight toward it. EH-KEE (えき): the exit sign is how everyone knows they have reached the station."
  },
  "k:計": {
-  "meanings": ["measure", "plan"],
+  "meanings": [
+   "measure",
+   "plan"
+  ],
   "asked": "on",
   "meaning": "A builder shouts speech at a giant cross-shaped stake planted in a field, reading numbers aloud as he walks around it with a tape. Each shout becomes a line on his sketch of the barn he wants. He keeps going until the whole thing is measured out, and that sketch is his plan.",
   "reading": "The builder ties a flowing superhero cape to the top of the cross so he can see the wind on his plan. KAY (けい): the cape snaps in the breeze and flaps right across the numbers he had to measure."
  },
  "k:建": {
-  "meanings": ["build", "erect"],
+  "meanings": [
+   "build",
+   "erect"
+  ],
   "asked": "kun",
   "meaning": "A giant dips a brush in black paint and draws a wall in the air, then takes a long stride backward to look at it. The painted lines stiffen into real planks, one stride at a time, until a tower stands where there was only a field. That is how you build something and erect it from nothing.",
   "reading": "When the tower is done, the giant throws a blue plastic tarp over the top to keep the rain off. TAH (た): the tarp slaps down on the roof, and the thing you want to build is finally finished."
  },
  "k:英": {
-  "meanings": ["England", "English"],
+  "meanings": [
+   "England",
+   "English"
+  ],
   "asked": "on",
   "meaning": "A bold teapot with a yoke across its shoulders trudges through tall grass, carrying two buckets of tea to a village. The grass bows as it passes, and the villagers cheer in a crisp accent. It is a parade straight from England, and every cheer comes out in English.",
   "reading": "At the end of the parade a baker waves a flour-dusted kitchen apron like a flag over the English crowd. AY (えい): she says one long ay, and everyone in England understands the toast."
  },
  "k:帰": {
-  "meanings": ["return", "go home"],
+  "meanings": [
+   "return",
+   "go home"
+  ],
   "asked": "kun",
   "meaning": "A weary traveler stops at his doorway with a knife in one hand and a comb tucked behind his ear, a strip of cloth tied around his neck like a scarf. He peels an apple with the knife, combs out the road dust, and wipes his face on the cloth. Now he is clean enough to walk in, because he has finally decided to return and go home.",
-  "reading": "At the door a huge frog in a tuxedo leaps up and croaks: KAH-EH-REH (かえ), which sounds like 'kite, eh?', and offers him a kite to fly. He grabs the string, the kite tugs him inward, and that is how he can return and go home."
+  "reading": "A tiny cafe with a striped awning stands on the corner by the weary traveler's door, and the smell of fresh bread drifts out. KAH-EH (かえ): the cafe's bell jingles the sound as he sniffs, brushes off the dust, and turns for home to return before the bread cools."
  },
  "k:春": {
-  "meanings": ["spring"],
+  "meanings": [
+   "spring"
+  ],
   "asked": "kun",
   "meaning": "A pair of travelers stand in a meadow, and each one holds up a person-shaped scarecrow toward the sun. The sun warms the frozen ground until the grass sprouts up between their boots. Snow melts in the pair's footprints, and everyone cheers because spring has finally come.",
-  "reading": "A sleepy bear rolls out of its cave and tries to hop like a hare over the first flowers. HAH-ROO (はる): it says 'hare, who?' every time it lands, and the flowers answer that it is spring."
+  "reading": "A spiky farm harrow drags itself across the meadow behind the two travelers, raking the last thawing crust into soft black soil. HAH-ROO (はる): the harrow rasps the sound over the ground, the sun warms the furrows, and a green mist of sprouts says that spring is here."
  },
  "k:秋": {
-  "meanings": ["autumn", "fall"],
+  "meanings": [
+   "autumn",
+   "fall"
+  ],
   "asked": "kun",
   "meaning": "A field of golden grain stands in a ring around a crackling flame, and the stalks lean in to warm themselves. Their heads turn orange and red as the heat licks up them, and leaves drift down onto the fire like paper. The whole field is glowing, and that is the way autumn arrives, with every leaf ready to fall.",
-  "reading": "A jolly farmer pulls a bright-red wooden ark loaded with pumpkins across the glowing field and parks it by the fire. AH-KEE (あき): 'ark, key' he says, and turns the key for the harvest ark during autumn."
+  "reading": "A taped-up ice hockey stick leans against the glowing field, and a farmer swats a pumpkin down the rows with it, scattering orange leaves. AH-KEE (あき): the stick whacks the pumpkin with a crack, and the whole orange field shouts that autumn has arrived."
  },
  "k:飯": {
-  "meanings": ["meal", "cooked rice"],
+  "meanings": [
+   "meal",
+   "cooked rice"
+  ],
   "asked": "on",
   "meaning": "A hungry cook plates up a meal and then flips the whole bowl over, a perfect turnover, so the cooked rice lands in a neat white dome on the table. The steam rises, the chopsticks come out, and the family cheers around the dome. A bowl of cooked rice flipped over like that is the heart of every meal.",
   "reading": "Right on top of the white dome the cook lays a big slab of ham and carves it with a flourish. HAHN (はん): the ham is why this meal is such a feast, and the cooked rice underneath soaks up all the juice."

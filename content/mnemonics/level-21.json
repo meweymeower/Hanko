@@ -1,0 +1,14 @@
+{
+  "r:馬": { "meanings": ["horse"], "meaning": "A horse with its mane on top, four legs and a tail." },
+  "r:尸": { "meanings": ["sprawl"], "meaning": "A body sprawled out lying flat." },
+
+  "k:界": { "meanings": ["world", "boundary"], "asked": "on", "meaning": "A field with a roof and stilts: the borders of the world.", "reading": "KAI (かい): 'hi' to the world." },
+  "k:重": { "meanings": ["heavy", "important"], "asked": "kun", "meaning": "A pole, a sun and a village: carrying a heavy load home.", "reading": "OH-MOH (おも): 'oh, moh!' that's heavy." },
+  "k:売": { "meanings": ["sell"], "asked": "kun", "meaning": "A samurai with a cover on stilts: selling to the lord.", "reading": "OO (う): 'oo!' what a sell." },
+  "k:物": { "meanings": ["thing", "object"], "asked": "kun", "meaning": "A cow under streamers and a wrap: wrapped things on the cow.", "reading": "MOH-NOH (もの): 'more, no' things." },
+  "k:使": { "meanings": ["use", "send"], "asked": "kun", "meaning": "A person, a slash and a mouth: use someone's words as a messenger.", "reading": "TSOO-KAH (つか): 'two cars' to use." },
+  "k:送": { "meanings": ["send"], "asked": "kun", "meaning": "A road, twin flags and a big thing: send a big package down the road.", "reading": "OH-KOO (おく): 'okay', I'll send it." },
+  "k:試": { "meanings": ["test", "try"], "asked": "on", "meaning": "Speech, a girder and a stake: test your words against the stake.", "reading": "SHE (し): 'she' tries the test." },
+  "k:験": { "meanings": ["verification", "test"], "asked": "on", "meaning": "A horse, a mouth, a person and a roof: a horse tested by a rider.", "reading": "KEN (けん): KEN tests the horse." },
+  "k:屋": { "meanings": ["shop", "roof", "house"], "asked": "kun", "meaning": "A sprawled body under a roof, arriving at the ground: a shop where you settle.", "reading": "YAH (や): 'yeah!' this is the shop." }
+}

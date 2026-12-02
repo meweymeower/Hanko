@@ -6,7 +6,7 @@ Usage: python3 tools/extract-source.py JAMDICT_DB KRADFILE_U_GZ KANJI_DATA_JSON 
   KANJI_DATA_JSON kanji.json from github.com/davidluzgouveia/kanji-data (only `jlpt_new` is read)
 Keeps JLPT N5+N4 kanji and common JMdict words written only with those kanji.
 """
-import gzip, json, re, sqlite3, sys
+import gzip, json, re, sqlite3, sys, unicodedata
 
 db_path, krad_path, kd_path, out = sys.argv[1:5]
 kd = json.load(open(kd_path))
@@ -19,7 +19,8 @@ for line in gzip.open(krad_path, "rt", encoding="utf-8"):
     if line.startswith("#") or " : " not in line:
         continue
     k, comps = line.strip().split(" : ")
-    krad[k] = comps.split(" ")
+    # NFC: KRADFILE-u has the road radical as a compatibility codepoint (U+FA66) that NFC maps to 辶
+    krad[k] = [unicodedata.normalize("NFC", c) for c in comps.split(" ")]
 
 kanji = []
 for lit, jlpt in sorted(levels.items()):

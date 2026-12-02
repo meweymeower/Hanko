@@ -3,31 +3,31 @@
   "meanings": [
    "door"
   ],
-  "meaning": "A single swinging door hanging from a bar, with a latch."
+  "meaning": "A single swinging door with a flat top bar, a hinge on one side and a short handle, just a door ajar in the wall."
  },
  "r:殳": {
   "meanings": [
    "club"
   ],
-  "meaning": "A table-like shape with a claw holding a club, ready to strike."
+  "meaning": "A heavy club held in a hand, with a thick knobbed head swung back over the shoulder, ready to strike."
  },
  "r:釆": {
   "meanings": [
    "paw print"
   ],
-  "meaning": "A rice-like shape with a flat top, like the pad of an animal's paw print."
+  "meaning": "A little paw print pressed into wet mud, with a round pad on top and four spreading toes underneath it."
  },
  "r:厂": {
   "meanings": [
    "cliff"
   ],
-  "meaning": "A cliff overhang with a flat top and a drop."
+  "meaning": "A sheer cliff face with an overhanging ledge, a flat top and one steep wall dropping straight down to the rocks."
  },
  "r:尹": {
   "meanings": [
    "scepter"
   ],
-  "meaning": "A comb shape with a slash, like a ruler's staff."
+  "meaning": "A long scepter gripped in a hand, with a heavy bar across its top, a carved shaft and a ruler's firm grip."
  },
  "k:反": {
   "meanings": [
@@ -35,8 +35,8 @@
    "anti-"
   ],
   "asked": "on",
-  "meaning": "A cliff and a claw: the claw pulls against the cliff, going against gravity.",
-  "reading": "HAHN (はん): a ham sandwich stands against the wall, hahn."
+  "meaning": "A claw clings to the edge of a cliff and pushes hard against the rock, trying to shove the whole cliff over. The cliff pushes back with all its weight, and neither side gives an inch. It is a claw against a cliff, the purest case of against.",
+  "reading": "A big slab of ham is wedged between claw and cliff as a cushion. HAHN (はん): the ham keeps from being crushed, standing there against both sides."
  },
  "k:所": {
   "meanings": [
@@ -45,16 +45,16 @@
    "extent"
   ],
   "asked": "kun",
-  "meaning": "A door beside a hatchet: the place where the door gets chopped open.",
-  "reading": "TOH-KOH-ROH (ところ): 'toe, cold row!' the place is a cold row of toes."
+  "meaning": "A door swings open on a hillside, and a hatchet is stuck in the frame, marking the spot where the door was built. Every traveler recognizes the location by that hatchet. Ask where the house is, and the answer is always the door with the hatchet in it, that spot.",
+  "reading": "The reading is TOH-KOH-ROH (ところ), like \"toe, cold, row\": a row of cold toes sticks out from under the door. The toes give away the location, a cold spot at the doorway."
  },
  "k:投": {
   "meanings": [
    "throw"
   ],
   "asked": "on",
-  "meaning": "A hand on the left and a club: you grab the club and throw it with your hand.",
-  "reading": "TOH (とう): throw a toe!"
+  "meaning": "A hand on left grips a huge club and swings it around its head three times. With a grunt the hand lets go and the club sails over the rooftops, spinning like a boomerang. Nobody has ever managed to throw one so far.",
+  "reading": "A tall carved totem pole stands where the club lands, with the club stuck in its beak. TOH (とう): the totem pole is the target, and everyone lines up to throw at it."
  },
  "k:局": {
   "meanings": [
@@ -62,8 +62,8 @@
    "office"
   ],
   "asked": "on",
-  "meaning": "A sprawled body with a mouth below: a sprawled clerk talks all day at the bureau.",
-  "reading": "KYOH-KOO (きょく): a key-yo-koo office, KYOKU."
+  "meaning": "A sprawl of papers covers a wide desk, and a clerk wraps each pile in string while a mouth at the window shouts numbers. Every bundle gets stamped and shoved through the slot, and the stamping never stops. The whole room is a busy bureau, the kind of office where nobody ever goes home.",
+  "reading": "A mug of hot cocoa sits on the clerk's stamp pad and steams. KYOH-KOO (きょく): the cocoa is the only thing that keeps the bureau running."
  },
  "k:役": {
   "meanings": [
@@ -71,8 +71,8 @@
    "role"
   ],
   "asked": "on",
-  "meaning": "A step, a club and a desk: you step up to your desk and club your duties down.",
-  "reading": "YAH-KOO (やく): a yak does its duty."
+  "meaning": "A traveler takes a step onto a stage, and an actor playing a guard brings a club down on his hat. The traveler staggers, but the play must go on, because getting hit is written into his duty. He takes the blow and falls over every night, since that is his role.",
+  "reading": "A shaggy mountain yak wanders onstage and takes the club on its shoulder instead. YAH-KOO (やく): the yak does the duty for him, and the role suits the yak just fine."
  },
  "k:番": {
   "meanings": [
@@ -81,8 +81,8 @@
    "watch"
   ],
   "asked": "on",
-  "meaning": "A paw print over a field: the animal takes its turn walking across the field, leaving a numbered paw print.",
-  "reading": "BAHN (ばん): a ban says whose turn it is."
+  "meaning": "A paw print is pressed into the mud of a field, and another follows, each inside its own numbered square. A shepherd walks the row and checks every print in order, keeping watch through the night. The line of numbered prints is a perfect sequence number, and he keeps the watch until the last one.",
+  "reading": "A banjo with a round body hangs on the fence, and he plucks one note per print. BAHN (ばん): the banjo sounds off each sequence number, and he keeps the watch until dawn."
  },
  "k:助": {
   "meanings": [
@@ -90,16 +90,16 @@
    "assistance"
   ],
   "asked": "on",
-  "meaning": "An eye and power: you see someone struggling and use your power to help.",
-  "reading": "JOH (じょ): 'Joe, help!'"
+  "meaning": "A stacked tray of plates wobbles on a runner's head, and he is nearly out of power. Two strong arms reach out of the crowd and push up from underneath with all their power. Every plate stays on, and the runner could not ask for better help.",
+  "reading": "A jogger in running shoes appears at the finish line, ready to give help. JO (じょ): the jogger shares the help by running beside him the whole way."
  },
  "k:馬": {
   "meanings": [
    "horse"
   ],
   "asked": "kun",
-  "meaning": "A horse with a mane, four legs and a tail.",
-  "reading": "OO-MAH (うま): 'Ooh, ma!' says the girl, pointing at the horse."
+  "meaning": "A horse gallops across a plain with its mane streaming and its four legs flying. Its tail whips behind it as it neighs into the wind, wild and impatient to run. Nothing else has that proud shape, built purely for speed: a horse.",
+  "reading": "\"Ooh, mama!\" cries a rider watching it tear past. UH-MAH (うま): ooh, mama, the horse is fast, and she shouts it so loud that every horse hears."
  },
  "k:絵": {
   "meanings": [
@@ -108,8 +108,8 @@
    "sketch"
   ],
   "asked": "on",
-  "meaning": "Thread, an elbow and a roof: painting a picture takes thread, an elbow and a roof.",
-  "reading": "EH (え): 'Eh?' says the viewer, looking at the picture."
+  "meaning": "A string is looped around a peaked roof and hooked over an elbow, and someone sketches on the string with a pencil. The lines run along the page and dribble to the floor, and the artist steps back to squint. A mess of lines slowly turns into a drawing of the roof.",
+  "reading": "A diamond kite on a string flies over the studio and sheds color on the page. KAH-EE (かい): the kite is the star of the drawing, tall and bright at the top."
  },
  "k:君": {
   "meanings": [
@@ -117,7 +117,7 @@
    "ruler"
   ],
   "asked": "on",
-  "meaning": "A line, a mouth and a slash: the ruler's mouth orders, and the mister obeys.",
-  "reading": "KOON (くん): a boy named Kun, 'Kun-kun.'"
+  "meaning": "A scepter is raised over a crowd, and below it a mouth issues a command that everyone obeys. The speaker lowers the scepter to greet a boy in the front row and calls him a polite mister. A ruler like that can order a whole kingdom, yet he still says mister to a boy.",
+  "reading": "A silky cocoon hangs from the tip of the scepter and splits open to let out a moth. KOON (くん): the cocoon is the ruler's pet, and even the mister must wait for it to hatch."
  }
 }

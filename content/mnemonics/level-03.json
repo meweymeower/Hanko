@@ -3,55 +3,55 @@
   "meanings": [
    "moon"
   ],
-  "meaning": "A crescent moon with two bars of light across it."
+  "meaning": "A thin crescent moon hangs in the night sky with two short bars across its middle, like a window on a lantern."
  },
  "r:五": {
   "meanings": [
    "stool"
   ],
-  "meaning": "A little stool: flat seat on top, a brace in the middle, and a leg on the side."
+  "meaning": "A stool with a flat seat on top, a short crossbar in the middle, and a wide base to stand on."
  },
  "r:儿": {
   "meanings": [
    "stilts"
   ],
-  "meaning": "Two long legs on stilts, one straight and one bending out."
+  "meaning": "Two long stilts spread apart, like a walker with no body at all, only legs, striding along tall."
  },
  "r:囗": {
   "meanings": [
    "cage"
   ],
-  "meaning": "A square cage that locks whatever is inside."
+  "meaning": "A square cage with no door, shut tight on all four sides like a box for a very small bird."
  },
  "r:冂": {
   "meanings": [
    "frame"
   ],
-  "meaning": "A doorframe with no floor: open at the bottom."
+  "meaning": "An empty frame open at the bottom, like a picture frame still waiting for its painting."
  },
  "r:亠": {
   "meanings": [
    "lid"
   ],
-  "meaning": "A lid with a tiny knob on top of a pot."
+  "meaning": "A lid with a small knob on top, sitting flat and ready to cover a steaming pot."
  },
  "r:子": {
   "meanings": [
    "child"
   ],
-  "meaning": "A child with a big head, arms out wide, legs together."
+  "meaning": "A child with a big round head, stubby arms stretched out wide, and both legs together underneath."
  },
  "r:小": {
   "meanings": [
    "tiny"
   ],
-  "meaning": "A tiny sprout with a drip of water on each side."
+  "meaning": "Something tiny: a thin stalk with a speck on each side, so small you could miss it."
  },
  "r:千": {
   "meanings": [
    "hatted cross"
   ],
-  "meaning": "A cross (十) with a short slanting stroke on top-left."
+  "meaning": "A cross wearing a slanted little hat on top, a hatted cross that looks like a scarecrow."
  },
  "k:出": {
   "meanings": [
@@ -60,8 +60,8 @@
    "go out"
   ],
   "asked": "on",
-  "meaning": "A pole pushes up through the peak of a mountain and sticks out the top.",
-  "reading": "A SHOOT (しゅつ) comes out of the ground."
+  "meaning": "A hiker is stuck inside a mountain that has a second small mountain growing out of its top, like a hatch on a roof. The hiker shoves the little peak open, climbs through, and steps out into the sunshine. That hatch in the peak is the exit.",
+  "reading": "A steep playground chute is bolted to the side of the mountain, and the hiker whooshes down it with a yell. SHOO-TSOO (しゅつ): the chute is the exit, and the hiker shoots out of it."
  },
  "k:月": {
   "meanings": [
@@ -69,24 +69,24 @@
    "moon"
   ],
   "asked": "on",
-  "meaning": "The moon radical alone: one trip around the sky is a month.",
-  "reading": "GET (げつ) to the moon once a month."
+  "meaning": "A pale moon rises over a sleepy village, thin as a slice of lemon, and gets a little fatter every night. A baker marks each night on the wall, and by the time the moon has grown round and shrunk away again, the wall is full. That whole cycle of the moon is one month.",
+  "reading": "A small jet plane crosses the face of the moon on the last night of the cycle, and the baker waves at it. GEH-TSOO (げつ): the jet plane shows up once a month, right on time."
  },
  "k:五": {
   "meanings": [
    "five"
   ],
   "asked": "on",
-  "meaning": "The stool stands for five: five fingers to count on.",
-  "reading": "GO (ご): count to five, then go."
+  "meaning": "A short stool stands in a farmyard with five chickens balanced on it, one on each corner and one in the middle of the seat. The stool wobbles badly but holds. The farmer counts the feathery load twice and gets five.",
+  "reading": "A turkey gobbler fans its tail and shoves in to sit on the stool too, and the chickens scatter. GO (ご): the gobbler tells them to go, and the stool that held five is suddenly empty."
  },
  "k:四": {
   "meanings": [
    "four"
   ],
   "asked": "on",
-  "meaning": "Stilts inside a cage: four prisoners walking around on stilts.",
-  "reading": "SHE (し) keeps four pets in a cage."
+  "meaning": "A cage stands in a circus tent, and inside it a clown on stilts is trying to walk without falling. Four balls bounce around his feet, one in each corner of the cage, and he cannot step without squashing one. Cage, stilts, balls in every corner: four.",
+  "reading": "A fluffy woolly sheep wanders in and watches the clown wobble about between the bars. SHEE (し): the sheep bleats once for each ball, and it stops at four."
  },
  "k:円": {
   "meanings": [
@@ -95,24 +95,24 @@
    "round"
   ],
   "asked": "on",
-  "meaning": "A frame with a lid and a pole through it: a round coin with a hole in the middle.",
-  "reading": "A yen coin ENDS (えん) up in the fountain."
+  "meaning": "In a museum, a heavy frame holds a single round coin, with a thin line of tape through its middle to keep it from rolling off. The guard whispers that this little circle is the most precious thing in the room. It is worth exactly one yen.",
+  "reading": "A sealed paper envelope is taped beside the frame, bulging with the same coins. EN (えん): take the envelope and you will find only a few yen inside."
  },
  "k:子": {
   "meanings": [
    "child"
   ],
   "asked": "kun",
-  "meaning": "A child with arms out wide.",
-  "reading": "CO-CO (こ) the child waves hello."
+  "meaning": "A child with a big round head and arms stretched wide runs down the beach, chasing the tide. A wave knocks the child flat, and the child laughs, jumps up, and runs straight back in. You cannot keep a child down.",
+  "reading": "The child scoops up a silver cod in a bucket and carries it home proudly. KO (こ): the cod flops around, and the child will never put it back."
  },
  "k:六": {
   "meanings": [
    "six"
   ],
   "asked": "on",
-  "meaning": "Legs under a lid: a six-legged bug hiding under a lid.",
-  "reading": "Six ROCKS (ろく) in a row."
+  "meaning": "A lid on two legs scurries along a kitchen shelf, looking for a pot to cover. It tries pot after pot, too big, too small, too hot, until the sixth pot finally clicks. It took six tries, and the lid does a little dance on the shelf: six.",
+  "reading": "A big grey rock rolls off the shelf and lands in the pot with a clunk. ROH-KOO (ろく): the rock is the only thing that ever sat in pot number six."
  },
  "k:小": {
   "meanings": [
@@ -120,15 +120,15 @@
    "little"
   ],
   "asked": "on",
-  "meaning": "A tiny sprout with a drip on each side: small.",
-  "reading": "A SHOW (しょう) starring one tiny puppy."
+  "meaning": "A tiny seed sits in the middle of a plate with a tiny crumb on each side, and a mouse leans over them holding a magnifying glass. The seed is so tiny that the mouse holds its breath so it will not blow it away. Everything about this meal is small.",
+  "reading": "A shogun in ornate armor storms in and demands the whole meal, but the mouse points at the plate. SHOH (しょう): even a shogun has to squint at something so small."
  },
  "k:千": {
   "meanings": [
    "thousand"
   ],
   "asked": "on",
-  "meaning": "A slash across a cross: slash a thousand times.",
-  "reading": "A thousand SENtries (せん) guard the gate."
+  "meaning": "A hatted cross stands in a wheat field like a scarecrow with a floppy hat, and one crow lands on its arm. Then more crows arrive, and more, until they blot out the sky in a screeching black cloud. Count them and you will lose track somewhere near a thousand.",
+  "reading": "A centipede scrambles up the cross to chase the birds away, its legs rippling like a wave. SEN (せん): the centipede has so many legs that it feels like a thousand."
  }
 }

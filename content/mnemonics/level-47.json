@@ -3,13 +3,13 @@
   "meanings": [
    "wrong"
   ],
-  "meaning": "Two wings pulled apart in opposite directions, like a mistake."
+  "meaning": "Two feathered wings sprout from a post and flap in opposite directions, so the whole shape looks like a wrong turn that cannot decide where to go, and its name is wrong."
  },
  "r:祭": {
   "meanings": [
    "offering"
   ],
-  "meaning": "A meat scrap and a hand over an altar table, like a food offering laid out."
+  "meaning": "A scrap of meat on a hand, held over an altar table at a festival, makes a neat little offering for the crowd."
  },
  "k:説": {
   "meanings": [
@@ -17,8 +17,8 @@
    "explanation"
   ],
   "asked": "on",
-  "meaning": "Speech, a mouth and stilts: speaking aloud to give an explanation.",
-  "reading": "SEH-TSOO (せつ): SET-sue (せつ) gives the theory."
+  "meaning": "A speech is being given in a tiny square, and a mouth on stilts towers over the crowd, wobbling back and forth as it talks. Every word drops down like a pebble, and the crowd tilts their heads up to follow along. By the end, the mouth on stilts has finished a long theory, and everybody understands the explanation.",
+  "reading": "A red Irish setter trots up the aisle and barks SEH-TSOO (せつ) at the tall mouth, as if asking for the theory again. The setter wags its tail, waiting for the explanation."
  },
  "k:警": {
   "meanings": [
@@ -26,8 +26,8 @@
    "admonish"
   ],
   "asked": "on",
-  "meaning": "Speech with a whip and grass: warn them with a whip.",
-  "reading": "KAY (けい): 'KAY' (けい), I warn you."
+  "meaning": "A patch of grass is guarded by a speech that wraps itself around the lawn like a rope, while a whip cracks over the blades. The blades of grass shiver and lean away from the noise. Any trespasser who hears that crack gets the message loud and clear: this is a warning, so turn around and warn your friends.",
+  "reading": "A flowing superhero cape lands on the lawn, and a masked hero cries KAY (けい) as the whip snaps. The hero points at the sign to warn everyone."
  },
  "k:席": {
   "meanings": [
@@ -35,8 +35,8 @@
    "mat"
   ],
   "asked": "on",
-  "meaning": "A cloth under a lean-to: a seat of cloth.",
-  "reading": "SEH-KEE (せき): the SEH-key (せき) opens the seat."
+  "meaning": "A lean-to shelter is built in a corner of the park, and a long strip of cloth is spread inside it. People wander by, step onto the cloth, and flop down to watch the clouds. The cloth under the lean-to is the best seat in the park, and everyone fights for that mat.",
+  "reading": "A sketchbook with a pencil is left on the cloth, and an artist yells SEH-KEE (せき) while sketching everyone who sits in the seat. The sketchbook fills with seat after seat."
  },
  "k:非": {
   "meanings": [
@@ -45,8 +45,8 @@
    "injustice"
   ],
   "asked": "on",
-  "meaning": "Two wings pulled apart: a mistake.",
-  "reading": "HEE (ひ): 'Hee!' you cry at the mistake (ひ)."
+  "meaning": "Two feathers on a post flap apart, and everything they touch goes wrong. A kind teacher gets scolded, and a fair player loses the prize. The wrong feather turns every thing into an un-fair mess, a plain case of injustice.",
+  "reading": "A shoe with a high heel stomps down, and a voice cries HEE (ひ) as the heel snaps. A broken heel is such a non-event, but it feels like injustice."
  },
  "k:察": {
   "meanings": [
@@ -54,8 +54,8 @@
    "judge"
   ],
   "asked": "on",
-  "meaning": "An altar sign under a canopy: you guess what it shows.",
-  "reading": "SAH-TSOO (さつ): SAT-sue (さつ) guesses."
+  "meaning": "A canopy shades a table where an offering of fruit and meat has been left for a festival. A detective crouches beside it, sniffing, and tries to guess who the offering was meant for. After looking at crumbs, she is able to judge the whole story and make a good guess.",
+  "reading": "A little satsuma orange rolls from the offering, and the detective yells SAH-TSOO (さつ), spinning her magnifying glass. The satsuma helps her guess and judge."
  },
  "k:識": {
   "meanings": [
@@ -63,8 +63,8 @@
    "write"
   ],
   "asked": "on",
-  "meaning": "A chime, speech and a sun with a halberd: you know the sound.",
-  "reading": "SHEE-KEE (しき): SHEEKy (しき) knows."
+  "meaning": "A speech rings out from a platform, and a chime sounds after each sentence like a tiny bell. A soldier with a halberd stands on guard and carefully copies each line onto a scroll. Every chime, every sentence, every word written down becomes knowledge that stays forever.",
+  "reading": "A pair of long skis leans against the platform, and a skier shouts SHEE-KEE (しき) while carrying them away. The skier gets the knowledge from the scroll and will write it."
  },
  "k:敗": {
   "meanings": [
@@ -73,16 +73,16 @@
    "reversal"
   ],
   "asked": "on",
-  "meaning": "A shell and a whip: a whip on the shell is defeat.",
-  "reading": "HIGH (はい): you say 'HIGH' (はい) after defeat."
+  "meaning": "A shell, the last prize in a contest, sits on a pedestal, and a whip cracks down and shatters it into pieces. The contestants gasp as the shell falls to the ground in a puff of dust. Nothing is worse than losing your prize like that, and the whole crowd groans at the failure.",
+  "reading": "A buzzing beehive tumbles off a branch, and it bursts with a cry of HAH-EE (はい) that sends everyone running. The bees are a failure, and the reversal of the day."
  },
  "k:因": {
   "meanings": [
    "cause"
   ],
   "asked": "on",
-  "meaning": "A big person in a cage: the cause is the cage.",
-  "reading": "EEN (いん): the INN (いん) is the cause."
+  "meaning": "A big man sits inside a small cage, and he is much too big for it, so the cage bulges at every bar. He puffs and pushes while the bars creak, trying to find out what brought him in here. Finally he finds the cause of the whole mess: he sat in the cage on purpose.",
+  "reading": "A glass inkwell with a quill sits outside the cage, and he cries EEN (いん) as he scribbles the cause with ink. The inkwell is spilled on the paper, and he writes the cause."
  },
  "k:愛": {
   "meanings": [
@@ -90,8 +90,8 @@
    "affection"
   ],
   "asked": "on",
-  "meaning": "A claw and a cover over a heart with a foot: the claw covers the heart in love.",
-  "reading": "EYE (あい): you love with your EYE (あい)."
+  "meaning": "Two talons lower a cover over a heart that is beating loudly, and a dragging foot trails behind it, leaving tracks in the sand. The talons are gentle, and the cover tucks the heart in like a blanket, as the foot drags slowly after it. Nothing is tenderer than a heart that follows you home, and that is love.",
+  "reading": "A wide-open eyeball looks at the heart and gasps EYE (あい) in surprise. The eyeball blinks at how much love and affection is hidden in there."
  },
  "k:薬": {
   "meanings": [
@@ -99,7 +99,7 @@
    "chemical"
   ],
   "asked": "on",
-  "meaning": "Grass above a white tree with ice: herbs for medicine.",
-  "reading": "YAH-KOO (やく): the YAK (やく) takes medicine."
+  "meaning": "On a patch of grass a pearl rests on the branch of a tree, and a thread dangles from it, tied around a bundle of leaves. A healer grinds the pearl with the grass and the thread in a bowl, and out comes a sticky green paste. The healer pours the paste into a small bottle, and that is the medicine.",
+  "reading": "A shaggy yak wanders up and snorts YAH-KOO (やく), because the yak wants a taste of the medicine. A sip of the medicine from the bottle makes its coat glow."
  }
 }

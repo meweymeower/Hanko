@@ -3,33 +3,33 @@
   "meanings": [
    "sheep"
   ],
-  "meaning": "A sheep's head with two curled horns and a thick neck."
+  "meaning": "A sheep with two curled horns on top, a stout body and four short legs trots by."
  },
  "r:主": {
   "meanings": [
    "candle"
   ],
-  "meaning": "A dot flame sitting on a short stand, like a candle."
+  "meaning": "A single flame sits on a dot atop a tall stand, a steady candle burning above a crossbar."
  },
  "r:重": {
   "meanings": [
    "sack"
   ],
-  "meaning": "A heavy bundle: a flat lid, a field-like body, and a base line."
+  "meaning": "A fat sack tied at the top bulges over a wide base, heavy enough to bend the shelf it sits on."
  },
  "r:予": {
   "meanings": [
    "shuttle"
   ],
-  "meaning": "A kink on top of a vertical line with a hook, like a weaver's shuttle."
+  "meaning": "A shuttle with a hooked end swings across a loom, its hooked tail pulling a thread behind it."
  },
  "k:特": {
   "meanings": [
    "special"
   ],
   "asked": "on",
-  "meaning": "A cow in front of a temple: a sacred cow, very special.",
-  "reading": "TOH-KOO (とく): 'toe, coo!' special."
+  "meaning": "A cow stands at the gate of a temple while monks gather round and drape her in silk ribbons. Today she has been chosen above every other cow in the valley, and the bells ring just for her. Nobody else gets this treatment, and it makes her very special.",
+  "reading": "A toucan with a huge beak lands on the cow's back and sings TOH-KOO (とく): the toucan crowns her, and the special cow gets a perch of honor."
  },
  "k:味": {
   "meanings": [
@@ -37,8 +37,8 @@
    "flavor"
   ],
   "asked": "kun",
-  "meaning": "A mouth by a tree not yet grown: the taste of unripe fruit.",
-  "reading": "AH-JEE (あじ): 'ah, gee!' what taste."
+  "meaning": "A mouth hangs open under a tree, and a pair of ripe fruits dangles right above it. One fruit drops in and the mouth chews, squints, then grins. The sweet flavor sparks across the tongue, and that is the taste of the whole orchard.",
+  "reading": "The chewer gasps AH-JEE (あじ), an ah, gee! of delight: ah, gee, what a taste, what a flavor."
  },
  "k:注": {
   "meanings": [
@@ -46,8 +46,8 @@
    "pay attention"
   ],
   "asked": "on",
-  "meaning": "Splashing water with a king and a dot: pour carefully for the king.",
-  "reading": "CHOO (ちゅう): 'chew', then pour."
+  "meaning": "A splash of water rushes toward a tall candle, and a hand tips a jug above the flame. The water pours in a slow thin stream until the wax pool fills to the brim. Everyone leans in to watch the careful pour and pay attention to every drop.",
+  "reading": "A puffing choo-choo steam train rolls past: CHOO (ちゅう), the choo-choo, whistles loudly so everyone will pay attention while the water pours."
  },
  "k:洋": {
   "meanings": [
@@ -55,8 +55,8 @@
    "western"
   ],
   "asked": "on",
-  "meaning": "Water and a sheep: a sheep's wool floating on the ocean.",
-  "reading": "YOH (よう): 'yo!' the ocean."
+  "meaning": "A splash of waves leaps over a flock of sheep standing on a pier, and the sheep are carried out on the swell. The sheep float along on the open water, their woolly backs lined up like whitecaps. The whole sea is an ocean of sheep, drifting away from the west.",
+  "reading": "A spinning yo-yo on a string bobs on the waves: YOH (よう), the yo-yo, rises and falls on the ocean as the sheep paddle west."
  },
  "k:員": {
   "meanings": [
@@ -64,16 +64,16 @@
    "employee"
   ],
   "asked": "on",
-  "meaning": "A mouth over a shell: members count their money.",
-  "reading": "EEN (いん): in the group."
+  "meaning": "A big mouth opens above a shell, and the shell holds out a name tag that says member. Everyone in the club wears a shell on their chest and takes turns speaking into it at the meeting. The employee with the loudest shell is the best member of all.",
+  "reading": "The secretary dips a quill into a glass inkwell to sign each shell: EEN (いん), the inkwell, writes the name of every member and employee."
  },
  "k:動": {
   "meanings": [
    "move"
   ],
   "asked": "kun",
-  "meaning": "A heavy thing with power: it moves because of force.",
-  "reading": "OO-GOH (うご): 'ooh, go!' it's moving."
+  "meaning": "A sack of grain sits in the middle of the barn floor, and a power with bulging arms shoves it. The sack scrapes across the boards, then starts to slide and roll. Once the power gets going, nothing can stop the sack, and it will not stop until it has had to move across the whole barn.",
+  "reading": "A cheerleader calls OO-GOH (うご), ooh, go!: ooh, go, sack, go, and watch it move."
  },
  "k:野": {
   "meanings": [
@@ -82,8 +82,8 @@
    "wild"
   ],
   "asked": "kun",
-  "meaning": "A village with a spear and a hook: the wild fields outside the village.",
-  "reading": "NOH (の): 'no!' it's wild out there."
+  "meaning": "A village sits at the edge of a wide plain, and a shuttle zips back and forth across the grass trailing thread. The thread stitches the village to the horizon, and the grass ripples like cloth on a loom. Beyond the last house, the land is nothing but open field, wild and flat.",
+  "reading": "A tight knot in a rope marks the boundary of the field: NO (の), the knot, ties the wild plain down to the village."
  },
  "k:着": {
   "meanings": [
@@ -91,15 +91,15 @@
    "arrive"
   ],
   "asked": "kun",
-  "meaning": "A sheep with a king and an eye: put on the wool and arrive.",
-  "reading": "KEY (き): put the KEY on, arrive."
+  "meaning": "A sheep stands in front of a mirror, its eye glued to its reflection, trying on a coat. The coat is too big and the sleeves flop, but the sheep tugs it on until it fits. Only then does the sheep step out the door and arrive at the party, ready to wear it.",
+  "reading": "A big brass key hangs on the party coat's collar: KEE (き), the key, is what the sheep wears to arrive at the door."
  },
  "k:待": {
   "meanings": [
    "wait"
   ],
   "asked": "kun",
-  "meaning": "A step before a temple: wait on the road.",
-  "reading": "MAH (ま): 'ma', wait!"
+  "meaning": "A step leads up to a temple, and someone sits on it with folded hands. The monks tell them to wait, and the hours go by while shadows creep across the stone. They sit on that step for hours, because the only way into the temple is to wait.",
+  "reading": "A glass marble with swirls rolls down the step toward the waiting visitor: MAH (ま), the marble, keeps them company while they wait."
  }
 }

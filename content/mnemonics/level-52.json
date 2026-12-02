@@ -1,109 +1,74 @@
 {
  "r:斉": {
-  "meanings": [
-   "lined up"
-  ],
-  "meaning": "A neat row of identical pegs standing evenly side by side on a flat line, all lined up."
+  "meanings": ["lined up"],
+  "meaning": "A neat row of identical wheat stalks stands shoulder to shoulder over two short legs, every one of them lined up like soldiers on parade."
  },
  "r:角": {
-  "meanings": [
-   "horn"
-  ],
-  "meaning": "A pointed animal horn with ridges across it, curving up to a sharp corner."
+  "meanings": ["horn"],
+  "meaning": "A curved, ridged shape tapering to a point, exactly like the horn on a bull's head, with a cross-hatch of grooves along its side."
  },
  "r:矛": {
-  "meanings": [
-   "spear"
-  ],
-  "meaning": "A spear with a long shaft and a hooked blade."
+  "meanings": ["spear"],
+  "meaning": "A long pole with a sharp pointed head and a hooked guard below it, a spear raised ready to throw at the sky."
  },
  "k:犯": {
-  "meanings": [
-   "crime",
-   "offense"
-  ],
+  "meanings": ["crime", "offense"],
   "asked": "on",
-  "meaning": "A twist, a beast-dog and a seal: a twisted beast stamped with the seal of a criminal commits a crime.",
-  "reading": "HAHN (はん): the criminal's HAHN-d is in handcuffs."
+  "meaning": "A dog on left of the bakery door sits very still while a seal presses a wax stamp onto a stolen pie. The dog on left stares, the seal blinks, and the baker comes running with a rolling pin. Everyone sees the sticky paw prints and knows this was a crime.",
+  "reading": "A ham falls out of the thief's coat and lands on the doorstep with a thud. HAHN (はん): the ham is the evidence that proves the crime."
  },
  "k:夢": {
-  "meanings": [
-   "dream"
-  ],
+  "meanings": ["dream"],
   "asked": "on",
-  "meaning": "A net, grass, a cover and an evening: you pull a net of grass over yourself in the evening and dream.",
-  "reading": "MOO (む): a cow goes MOO in your dream."
+  "meaning": "At evening, a sleeper pulls a net over his head like a cover and drifts off while grass sprouts from his pillow. In the cover of the night, the grass grows into a meadow of glowing lanterns that float away. When he wakes, only the lanterns' light remains, a bright dream.",
+  "reading": "A moose wades through the lantern meadow, nodding politely at the sleeper. MOO (む): the moose goes MOO like a cow, and that silly sound is the strangest part of the dream."
  },
  "k:制": {
-  "meanings": [
-   "system",
-   "rule"
-  ],
+  "meanings": ["system", "rule"],
   "asked": "on",
-  "meaning": "A cow and a cloth cut by a knife, plus a pair: the system cuts everything to a rule.",
-  "reading": "SAY (せい): the rule says 'SAY the password'."
+  "meaning": "A cow wearing a stiff cloth apron stands at a factory gate, holding a knife to cut every parcel into equal portions. Each box rolls past on a belt, gets cut once, and moves on, in a perfect order. The whole farm runs on that one system.",
+  "reading": "A little sailboat floats on a conveyor belt of water beside the cow, carrying the packages to the sea. SAY (せい): the sailboat follows the system and says exactly which parcel goes where."
  },
  "k:務": {
-  "meanings": [
-   "task",
-   "assignment"
-  ],
+  "meanings": ["task", "assignment"],
   "asked": "on",
-  "meaning": "A spear, power and a dragging foot: dragging yourself along with a spear and power is the daily duty.",
-  "reading": "MOO (む): the cow's duty is to MOO."
+  "meaning": "A knight is handed a spear and a whip and told to find the power in a locked fortress. He cracks the whip to move the stubborn doors, jabs the spear at the lock, and puts all his power into every push. This is the duty he was assigned, and he will finish the task.",
+  "reading": "A moose waits outside the fortress, patiently chewing, and gives a huge MOO when the doors open. MOO (む): the moose cheers because the knight finished his task."
  },
  "k:権": {
-  "meanings": [
-   "authority",
-   "rights"
-  ],
+  "meanings": ["authority", "rights"],
   "asked": "on",
-  "meaning": "An arrow, a tree and a short-tailed bird: authority rests on the tree where the bird sits above the arrow.",
-  "reading": "KEN (けん): KEN claims he has authority."
+  "meaning": "A short-tailed bird perches on a tree, and a clump of grass sprouts on its head like a crown. The bird opens its mouth and issues orders to the whole forest, and every squirrel and beetle obeys. Nobody asks why the bird has the right to boss them around, because it clearly holds the authority.",
+  "reading": "At the tree's base is a small kennel where the bird's guard dog barks along with each order. KEN (けん): the kennel is the office of authority, and its door says the bird has the rights to rule."
  },
  "k:済": {
-  "meanings": [
-   "settle",
-   "finish"
-  ],
+  "meanings": ["settle", "finish"],
   "asked": "on",
-  "meaning": "A splash, a pole and a lined-up row: once the water lines up evenly, the account is settled.",
-  "reading": "SIGH (さい): a relieved SIGH when you finish paying."
+  "meaning": "A splash of water hits a row of paper boats that are all lined up along a pond. The ripples calm down, one by one, as the boats settle on the surface. When the last boat stops wobbling, the job is done and the pond can finish its work.",
+  "reading": "A wooden signpost with arrows stands on the bank, pointing at the quiet water. SAH-EE (さい): the signpost declares the matter settled and finished."
  },
  "k:解": {
-  "meanings": [
-   "unravel",
-   "explanation"
-  ],
+  "meanings": ["unravel", "explanation"],
   "asked": "on",
-  "meaning": "A horn, a cow and a sword: use a sword to cut a cow's horn off and unravel the knot.",
-  "reading": "KAI (かい): a KITE unravels in the wind."
+  "meaning": "A knot of rope is tangled around a cow's neck, and a clever farmer uses the point of a horn to loosen it. Then he slides a sword blade under the last loop and the whole tangle comes apart. The cow sighs and the farmer gives a tidy explanation of how to unravel it.",
+  "reading": "A kite lifts the last loose rope into the air and carries it off like a flag. KAH-EE (かい): the kite helps unravel the mess and ends the explanation."
  },
  "k:資": {
-  "meanings": [
-   "resources",
-   "capital"
-  ],
+  "meanings": ["resources", "capital"],
   "asked": "on",
-  "meaning": "A shell and a yawn on ice: resources are shell money you want to yawn over, frozen in a bank.",
-  "reading": "SHE (し): SHE has the resources."
+  "meaning": "A chest of shells sits on a block of ice, and a big yawn comes out of the miser who guards it. He is bored because the cold shells never move, and the frozen pile is his entire stock of resources. Only when he stops yawning does he notice the ice melting and his fortune sliding away.",
+  "reading": "A sheep munches on the coins by his feet and bleats for more. SHEE (し): the sheep is the only one who appreciates these resources, because nobody else can tell the wool from the capital."
  },
  "k:際": {
-  "meanings": [
-   "occasion",
-   "edge"
-  ],
+  "meanings": ["occasion", "edge"],
   "asked": "on",
-  "meaning": "A mound, a footsteps pair and an altar: on the edge of the mound, footsteps mark an occasion.",
-  "reading": "SIGH (さい): you SIGH on the edge."
+  "meaning": "On a high mound, a priest sets down an offering of fruit and rice, right at the edge of a steep cliff. Today is a special occasion, so the villagers climb up to see it. The priest tiptoes along the edge so nobody falls, and the offering is placed at the exact moment of the occasion.",
+  "reading": "A wooden signpost marks the mound and points to the cliff, with arrows for all the lost visitors. SAH-EE (さい): the signpost says, on this occasion, step back from the edge."
  },
  "k:判": {
-  "meanings": [
-   "judgement",
-   "signature"
-  ],
+  "meanings": ["judgement", "signature"],
   "asked": "on",
-  "meaning": "A half with a knife and a cross: a judge cuts a verdict in half and stamps it.",
-  "reading": "HAHN (はん): the judge hands down a HAHN stamp."
+  "meaning": "A judge with a pair of legs crossing the courtroom floor carries a cross-shaped stamp and a knife for slicing the verdict scroll in two. He slams the stamp down with a loud thump, and his judgement is clear for everyone to see. Then he signs the page, making the signature official.",
+  "reading": "A fat ham sits on the judge's bench like a gavel stand. HAHN (はん): the ham wobbles each time the stamp hits, sealing the judgement and the signature."
  }
 }

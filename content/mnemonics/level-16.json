@@ -3,39 +3,39 @@
   "meanings": [
    "pit"
   ],
-  "meaning": "An open pit dug in the ground."
+  "meaning": "A square pit with open top and steep walls, deep enough to swallow a wandering goat."
  },
  "r:氵": {
   "meanings": [
    "splash"
   ],
-  "meaning": "Three drops of water splashing down the left side."
+  "meaning": "Three drops flung down the left side of a word, each one a splash from a passing puddle."
  },
  "r:矢": {
   "meanings": [
    "arrow"
   ],
-  "meaning": "An arrow with a feathered tail and a pointed tip."
+  "meaning": "A slender arrow with a feathered tail and a sharp tip, humming as it flies."
  },
  "r:歹": {
   "meanings": [
    "bones"
   ],
-  "meaning": "A pile of old bones with a stick through them."
+  "meaning": "A pile of old bones left in the dust with a crooked stick propped through them."
  },
  "r:禾": {
   "meanings": [
    "grain"
   ],
-  "meaning": "A stalk of grain bowing under the weight of its ears."
+  "meaning": "A heavy stalk of grain bowing over, its ears so full that the whole plant leans."
  },
  "k:京": {
   "meanings": [
    "capital"
   ],
   "asked": "on",
-  "meaning": "A lid over a mouth and a tiny person: a small figure at the capital's gate.",
-  "reading": "KYO (きょう): KYOto was the capital."
+  "meaning": "A giant lid sits on top of a city gate, and a mouth in the middle of it shouts for visitors to come in. A tiny guard climbs out of the mouth to check everyone's papers before waving them through. Only the grandest city has a gate like that, and it is the capital.",
+  "reading": "The tiny guard unlocks the gate through an old brass keyhole that is bigger than he is. KYOH (きょう): you peer through the keyhole and glimpse the capital."
  },
  "k:思": {
   "meanings": [
@@ -44,8 +44,8 @@
    "think of"
   ],
   "asked": "kun",
-  "meaning": "A field above a heart: the thoughts in your heart's field.",
-  "reading": "OH-MOH (おも): 'oh, mo!' I think more."
+  "meaning": "A farmer plants a field right on top of a beating heart, and the heart pumps water up through the soil to the crops. Each time it thumps, the farmer stops and rests a hand on the dirt to suppose what the heart might be trying to say. Standing there, he begins to believe it is calling out his name, and he cannot stop thinking of it.",
+  "reading": "His friend Moe wanders over, and the farmer gasps, 'Oh, Moe!' OH-MOH (おも): 'Oh, Moe, I suppose the heart is thinking of you.'"
  },
  "k:安": {
   "meanings": [
@@ -54,8 +54,8 @@
    "safe"
   ],
   "asked": "kun",
-  "meaning": "A woman under a roof: safe, relaxed, and cheap to live in.",
-  "reading": "YAH-SOO (やす): 'ya, sue!' it's cheap."
+  "meaning": "A woman lies under a canopy with her feet up and a cold drink in her hand, without a worry in sight. The canopy keeps off both the sun and the rain, so she is perfectly relaxed and perfectly safe. The spot cost almost nothing, which is why it is so cheap.",
+  "reading": "Her canopy is rigged on the deck of a white yacht rocking gently on the water. YAH-SOO (やす): the yacht was surprisingly cheap, so she can relax all day."
  },
  "k:画": {
   "meanings": [
@@ -63,8 +63,8 @@
    "stroke"
   ],
   "asked": "on",
-  "meaning": "A field inside a pit, with a line on top: a picture framed.",
-  "reading": "GAH (が): 'gah!' what a picture."
+  "meaning": "A painter draws one long line across a muddy field, then digs a pit at the end of it and stands the line in the hole like a frame. Each stroke of the brush fills in more of the field, until the whole thing becomes a picture. The picture shows the very pit the painter just dug.",
+  "reading": "The painter's model is a pink-fleshed guava balanced at the lip of the pit, glistening in the sun. GAH (が): 'Gah!' the painter shouts, because the picture of the guava is perfect."
  },
  "k:海": {
   "meanings": [
@@ -72,16 +72,16 @@
    "ocean"
   ],
   "asked": "kun",
-  "meaning": "Water splashing by a mother: the sea is the mother of all waters.",
-  "reading": "OO-MEE (うみ): 'ooh, me!' I swim in the sea."
+  "meaning": "A hatted mom wades into the water and starts to splash so hard that the waves grow taller than the beach. She keeps splashing, and the puddle grows wider, deeper and saltier until it fills the whole horizon. That endless water is the sea.",
+  "reading": "A seagull circles the hatted mom, squawking 'Ooh, me! Ooh, me!' because it wants her sandwich. OO-MEE (うみ): the gull begs over the whole sea."
  },
  "k:知": {
   "meanings": [
    "know"
   ],
   "asked": "on",
-  "meaning": "An arrow and a mouth: words hit the target when you know.",
-  "reading": "CHEE (ち): CHEESE is what I know."
+  "meaning": "An arrow shoots straight into a mouth that is wide open, and the mouth barely flinches. It simply swallows the arrow and starts reciting facts nobody ever taught it. Anyone who can catch an arrow that way must know everything.",
+  "reading": "The mouth then spits the arrow back out, skewered through a wedge of holey cheese. CHEE (ち): the cheese proves the mouth can know anything."
  },
  "k:死": {
   "meanings": [
@@ -89,8 +89,8 @@
    "die"
   ],
   "asked": "on",
-  "meaning": "A single line over an evening of bones: death.",
-  "reading": "SHE (し): SHE has died."
+  "meaning": "A neat pile of bones lies in the grass with a spoon planted upright in the middle like a flag. The bones are clean and the meadow is quiet, because whatever they belonged to died long ago. The spoon marks the spot, and the spot marks death.",
+  "reading": "A fluffy woolly sheep walks up, sniffs the bones and solemnly lays a flower beside the spoon. SHEE (し): the sheep mourns the death."
  },
  "k:私": {
   "meanings": [
@@ -99,8 +99,8 @@
    "private"
   ],
   "asked": "kun",
-  "meaning": "Grain and an elbow: my own private grain, mine.",
-  "reading": "WAH-TAH-SHEE (わたし): 'what a she', I say, about myself."
+  "meaning": "A farmer hoards a bundle of grain and tucks it tight under her elbow, turning her back so nobody can see. When the neighbours ask what she is hiding, she jerks the elbow closer and says it is private. The only word she will give them is a very firm one: I.",
+  "reading": "The neighbours mutter, 'What a cuckoo she is!' as she clutches the grain. WAH-TAH-KOO-SHEE (わたくし): she is a cuckoo who whispers 'I' and 'me' to her private pile."
  },
  "k:有": {
   "meanings": [
@@ -108,7 +108,7 @@
    "exist"
   ],
   "asked": "on",
-  "meaning": "A slash, a line and the moon: you have the moon in your hands.",
-  "reading": "YOU (ゆう): YOU have it."
+  "meaning": "A reaching arm stretches up into the night sky and grabs the moon, hauling it down like a lantern. For one moment the moon truly exists in someone's hand, glowing between the fingers. Hold on to something that bright and you can say it out loud: I have it.",
+  "reading": "A white unicorn trots up and rests its single horn against the moon to light it. YOO (ゆう): the unicorn is thrilled that you have the moon and that it exists."
  }
 }

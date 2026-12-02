@@ -3,13 +3,13 @@
   "meanings": [
    "spindle"
   ],
-  "meaning": "A field with a long pole piercing top and bottom."
+  "meaning": "A long spindle with a loop at the top and a thread running right through its middle, like a spindle spinning in a lamp-lit window."
  },
  "r:令": {
   "meanings": [
    "decree"
   ],
-  "meaning": "A roof over a line and a kneeling seal."
+  "meaning": "A scroll unrolled by a roof-capped messenger and stamped at the bottom, a decree handed down from the king."
  },
  "k:位": {
   "meanings": [
@@ -17,8 +17,8 @@
    "position"
   ],
   "asked": "on",
-  "meaning": "A leaning person standing in line: where he stands in the line is his rank.",
-  "reading": "EE (い): 'Ee!' squeals the person who just got promoted in rank."
+  "meaning": "A leaning person climbs onto a tall standing platform and puffs out his chest. Behind him, a line of others shuffle up the steps, each one a rung lower. He glances down at the crowd and knows exactly where his rank and position are.",
+  "reading": "An electric eel wriggles under the platform and zaps each step in turn. EE (い): the eel shocks everyone off the top rung, so no one keeps their rank."
  },
  "k:放": {
   "meanings": [
@@ -26,8 +26,8 @@
    "set free"
   ],
   "asked": "on",
-  "meaning": "Spin the compass and crack the whip: the herd bolts and is set free.",
-  "reading": "HOH (ほう): 'Ho ho!' you laugh as you set the birds free."
+  "meaning": "A compass needle spins wildly, and a whip cracks right beside it. The crack frees the cage latch, and the door swings open for the first time in years. Out dashes everything locked inside, and you hear the keeper shout that he will release them all.",
+  "reading": "He drops a long garden hoe and cheers as the animals run free. HOH (ほう): the hoe broke the lock, so the keeper could release them."
  },
  "k:神": {
   "meanings": [
@@ -35,8 +35,8 @@
    "gods"
   ],
   "asked": "on",
-  "meaning": "At the altar, a pole stabs through a field: this is where the gods are worshipped.",
-  "reading": "SHEEN (しん): the god's golden armor has a blinding sheen (しん)."
+  "meaning": "An altar stands in a quiet courtyard, and a spindle spins by itself on top of it, glowing like a tiny sun. The thread it spins hangs down into the sky and wraps the world in a soft light. People bow at the altar, because only a god could make a spindle behave that way.",
+  "reading": "A padded shin guard hangs from a pillar next to it, as an offering to the god. SHIN (しん): even the gods wear shin guards when they kick up thunder."
  },
  "k:育": {
   "meanings": [
@@ -44,8 +44,8 @@
    "grow up"
   ],
   "asked": "on",
-  "meaning": "A lid, an elbow and the moon: tucked under a lid by moonlight, a child is raised.",
-  "reading": "EE-KOO (いく): 'Ee, koo!' the baby coos as it grows up (いく)."
+  "meaning": "A lid is lifted off the top of a nest, and an elbow nudges a little egg-shaped moon inside to keep it warm. Each night the moon gets a little rounder and bigger. By morning something has hatched, and the elbow feeds it until the baby will raise itself up and grow up.",
+  "reading": "An eagle with spread wings swoops in and tends to the chick. EE-KOO (いく): the eagle helps to raise it, so the chick can grow up strong."
  },
  "k:労": {
   "meanings": [
@@ -53,8 +53,8 @@
    "labor"
   ],
   "asked": "on",
-  "meaning": "Sparkle on a cover with power underneath: sweat sparkles on the roof of someone toiling hard.",
-  "reading": "ROH (ろう): you ROW, row, row the boat all day in hard toil (ろう)."
+  "meaning": "Sparkles dance on a cover, and a mighty power pushes against it from underneath. The cover is a heavy stone lid, and the power strains and sweats to lift it. After hours of toil he is wiped out, but the lid finally shifts and his labor pays off.",
+  "reading": "A thick coil of rope is tied around the stone, and he hauls on it all day. ROH (ろう): the rope makes the toil possible, and labor finally wins."
  },
  "k:追": {
   "meanings": [
@@ -62,8 +62,8 @@
    "pursue"
   ],
   "asked": "on",
-  "meaning": "A pole, a mouth and a road: you run down the road shouting, with a pole in hand, to chase a thief.",
-  "reading": "TSOO-EE (つい): 'Sue, ee!' you shriek, chasing Sue down the road (つい)."
+  "meaning": "A road stretches straight ahead, and a nose runs down it as fast as it can. It sniffs the air and picks up a scent, then drags a whole body along behind it. The nose will chase and pursue that smell until the road ends.",
+  "reading": "A pair of steel tweezers lies at the end of the road, holding the scent. TSOO-EE (つい): the tweezers are what the nose wants to chase and pursue."
  },
  "k:伝": {
   "meanings": [
@@ -71,16 +71,16 @@
    "transmit"
   ],
   "asked": "on",
-  "meaning": "A leaning person, a pair and an elbow: two people nudge elbows to pass the message on.",
-  "reading": "DEN (でん): the message is passed on in the secret DEN (でん)."
+  "meaning": "A leaning person whispers to a pair of friends, and the pair whispers to an elbow that bends to listen. The news hops from ear to ear down the line, and each one has to pass on what they heard. The whole street hears it that way, since the whisper can transmit itself.",
+  "reading": "At the end sits a dentist with a mirror, who finally hears the message. DEN (でん): the dentist is the last link, and he will pass on the news to everyone."
  },
  "k:働": {
   "meanings": [
    "work"
   ],
   "asked": "on",
-  "meaning": "A leaning person with power and a sun overhead: he works with all his might under the sun.",
-  "reading": "DOH (どう): 'D'oh!' groans Homer, back at work again (どう)."
+  "meaning": "A leaning person lugs a heavy sack on his shoulders, and a surge of power fills his arms. He hauls the sack up the hill, wipes his forehead, and goes right back for another load. Nobody has to tell him, because he has chosen to work.",
+  "reading": "At the top he kneads a lump of sticky dough, and the sack is full of flour. DOH (どう): the dough is what his work makes, so all that work is worth it."
  },
  "k:好": {
   "meanings": [
@@ -88,8 +88,8 @@
    "fond of"
   ],
   "asked": "on",
-  "meaning": "A woman with a child: anyone is fond of a mother and her child.",
-  "reading": "KOH (こう): 'Koh!' she says shyly, I like you (こう)."
+  "meaning": "A woman bends down and hugs a child, and the child laughs and holds on tight. She finds that she cannot stop smiling, and she says she is fond of him more every day. It is plain to everyone that she does like him.",
+  "reading": "A sports coach with a whistle blows it, and the two jump into a game together. KOH (こう): the coach sees how much the woman and child like each other, and cheers."
  },
  "k:命": {
   "meanings": [
@@ -98,7 +98,7 @@
    "command"
   ],
   "asked": "on",
-  "meaning": "A roof over a mouth with a seal: the king's mouth issues a sealed command that decides your fate.",
-  "reading": "MEH (めい): 'Meh,' shrugs your fate, and your life goes on (めい)."
+  "meaning": "A decree is read out loud, and a mouth speaks every word of it. The words are so strong that the whole room feels they must obey. It is a command that holds your fate in its grip, and your life depends on it.",
+  "reading": "A red roadside mailbox hands over the order in a sealed envelope. MAY (めい): the mailbox delivers the command that decides your fate."
  }
 }

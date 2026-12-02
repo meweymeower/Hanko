@@ -3,37 +3,37 @@
   "meanings": [
    "coiled self"
   ],
-  "meaning": "A small curled figure hugging itself."
+  "meaning": "A snake-like figure lies as a coiled self, curled tight into a loop with its tail tucked under its own chin."
  },
  "r:疒": {
   "meanings": [
    "sickbed"
   ],
-  "meaning": "A person lying sick in bed under a shelter."
+  "meaning": "A bed with a slanted roof leans over a pale patient, the sickbed propped on two short legs with a blanket drawn up."
  },
  "r:欠": {
   "meanings": [
    "yawn"
   ],
-  "meaning": "A person with an open mouth, yawning wide."
+  "meaning": "A person stretches out a wide yawn, a gaping mouth open above sagging shoulders and a bent body."
  },
  "r:羽": {
   "meanings": [
    "wings"
   ],
-  "meaning": "A pair of wings, each with feathers."
+  "meaning": "Two pairs of feathered wings flap side by side, each with slanted dots, like a pair of wings on a bird."
  },
  "r:見": {
   "meanings": [
    "looker"
   ],
-  "meaning": "An eye perched on a pair of walking legs: someone out looking."
+  "meaning": "A big eye sits on top of two walking legs, a looker that strides about staring at everything."
  },
  "r:音": {
   "meanings": [
    "chime"
   ],
-  "meaning": "A standing bell with a sun-shaped clapper: it rings a chime."
+  "meaning": "A standing figure rings a bell with a mouth below it, and the sound of the chime floats out over the sun."
  },
  "k:起": {
   "meanings": [
@@ -42,8 +42,8 @@
    "rouse"
   ],
   "asked": "kun",
-  "meaning": "A runner on the ground, coiled up: the sleeper uncoils and gets up.",
-  "reading": "OH (お): 'oh!' time to wake up."
+  "meaning": "A runner sprints out of bed at dawn, trips on a coiled self that is curled up on the floor, and tumbles into the wall. The coiled self unwinds and groans, annoyed to be stepped on. Together they stagger to their feet, wide awake, and it is time to wake up.",
+  "reading": "An otter floating on its back in the bathtub waves one paw: O (お), the otter, floats there to wake up the runner, so the runner can get up."
  },
  "k:病": {
   "meanings": [
@@ -51,8 +51,8 @@
    "ill"
   ],
   "asked": "on",
-  "meaning": "A sickbed with a person under a frame: illness.",
-  "reading": "BYOH (びょう): 'be-yo!' I'm sick."
+  "meaning": "A pale person lies on a sickbed with a frame propped over it like a tent, a thermometer sticking out of the mouth. The blanket sags, the person shivers, and a cough rattles the frame back and forth. Everyone who passes the bed whispers that the person inside is very sick.",
+  "reading": "A red floating buoy bobs beside the bed in a bucket of water: BYOH (びょう), the buoy, bobs up and down with every cough of the sick person."
  },
  "k:親": {
   "meanings": [
@@ -60,8 +60,8 @@
    "relative"
   ],
   "asked": "kun",
-  "meaning": "Standing, a needle and a tree, with the looker: a parent watching from the tree.",
-  "reading": "OH-YAH (おや): 'oh, yeah' parents say."
+  "meaning": "A person stands on a tree stump in the yard, watching a looker with huge eyes who stares from behind a branch. The person is a parent, standing tall and refusing to look away from the tree until the little one climbs down. Every parent is the one who stands there watching and never blinks.",
+  "reading": "The parent shouts OH-YAH (おや), oh yeah, at the child on the branch: the parent says oh yeah, I see you, and a parent's job is to keep watching."
  },
  "k:歌": {
   "meanings": [
@@ -69,24 +69,24 @@
    "sing"
   ],
   "asked": "kun",
-  "meaning": "A yawning mouth and a hook: singing with your mouth wide open.",
-  "reading": "OO-TAH (うた): 'ooh, tah!' what a song."
+  "meaning": "A permit is nailed to the stage door, and a tall performer stretches in a huge yawn before stepping out. The yawn turns into a big note that rattles the rafters and sends the pigeons flying. By the end of the night, the crowd is cheering the loudest song of their lives, which is what makes the performer sing.",
+  "reading": "The performer starts with an operatic OO-TAH (うた), an ooh followed by a ta-da: ooh, ta-da, and that is the song, the first thing the singer sings."
  },
  "k:習": {
   "meanings": [
    "learn"
   ],
   "asked": "kun",
-  "meaning": "Wings over a white spot: learning to fly, step by step.",
-  "reading": "NAH-RAH (なら): 'narrow', learn the narrow path."
+  "meaning": "A pair of wings strap onto a pearl, and the pearl flaps clumsily around the room. It crashes into the curtains, tumbles off the shelf and tries again. After a hundred wobbles the pearl finally flies straight, because to learn is to practice until you can.",
+  "reading": "The cheerleader in the corner shouts NAH-RAH (なら), nah, rah!: nah, the pearl still flaps badly, but rah, it will learn."
  },
  "k:飲": {
   "meanings": [
    "drink"
   ],
   "asked": "kun",
-  "meaning": "A meal and a yawn: drinking with an open mouth.",
-  "reading": "NOH (の): 'no, more' drink."
+  "meaning": "A hungry person sits down at a meal and lets out a huge yawn, mouth stretched wide. A stream of soup flies off the spoon and pours straight down the open throat. Gulp after gulp disappears, and the whole table watches the meal being swallowed as they drink.",
+  "reading": "A rope hangs from the ceiling, tied in a tight knot: NO (の), the knot, tightens each time the person says no to a refill but is made to drink."
  },
  "k:漢": {
   "meanings": [
@@ -94,8 +94,8 @@
    "Han"
   ],
   "asked": "on",
-  "meaning": "Splashes of water, grass and a mouth: the Han river and its people.",
-  "reading": "KAHN (かん): 'can' you read the Chinese?"
+  "meaning": "A splash of water drenches a patch of grass, and a mouth in the grass shouts as a big person stomps through. The big person drags a long scroll of ink strokes across the wet ground, leaving a trail of characters in the mud. Those strokes are the kanji, the writing of the Han, the Chinese script.",
+  "reading": "A dented tin can rolls along the trail and rattles KAHN (かん): the can is full of ink, the Chinese ink that drew every Han stroke."
  },
  "k:意": {
   "meanings": [
@@ -104,8 +104,8 @@
    "mind"
   ],
   "asked": "on",
-  "meaning": "A sound over a heart: the sound in your heart is an idea.",
-  "reading": "EE (い): 'ee!' an idea."
+  "meaning": "A chime rings softly inside a heart, and a bright thought lights up. The chime plays the same note over and over, and slowly an idea takes shape in the mind. The heart rings with a feeling that means something, and the chime is the idea itself.",
+  "reading": "A slippery electric eel wiggles out of the heart and says EE (い): the eel zaps the mind, and zap, the idea clicks and the meaning is clear."
  },
  "k:別": {
   "meanings": [
@@ -113,7 +113,7 @@
    "different"
   ],
   "asked": "on",
-  "meaning": "A mouth, power and a knife: cut it apart.",
-  "reading": "BEH-TSOO (べつ): 'bet sue', it's different."
+  "meaning": "A mouth, a power and a knife stand at a table where a cake sits, and the knife slices straight down the middle. The power muscles the two halves apart, and the mouth announces that each half is different. Two slices lie on separate plates, because a cut like that makes them separate.",
+  "reading": "A leather belt with a buckle cinches around the cake box: BEH-TSOO (べつ), the belt holds each different half so the two stay separate."
  }
 }

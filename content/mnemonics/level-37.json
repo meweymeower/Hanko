@@ -3,27 +3,27 @@
   "meanings": [
    "halberd"
   ],
-  "meaning": "A long spear with a curved blade and a slash through it, like a halberd."
+  "meaning": "A long pole with a curved axe blade on the end and a hook below it, the kind of halberd a castle guard carries."
  },
  "r:衤": {
   "meanings": [
    "robe"
   ],
-  "meaning": "A small robe on the left with a collar and a sleeve."
+  "meaning": "A coat with a flap on the left and a long sleeve hanging down, a plain robe with a dot at the collar."
  },
  "r:単": {
   "meanings": [
    "pitchfork field"
   ],
-  "meaning": "Sparkle prongs above a field with a cross through it."
+  "meaning": "A field planted with row after row of upright pitchfork field prongs, like a giant fork stabbed into the dirt with a lid on top."
  },
  "k:顔": {
   "meanings": [
    "face"
   ],
   "asked": "kun",
-  "meaning": "A standing page with a cliff and whiskers: the face is a page with a cliff of a brow and whiskers.",
-  "reading": "KAH-OH (かお): 'Cow!' on your face."
+  "meaning": "A standing man peeks over the edge of a cliff while a page flaps against his cheeks. Wind blows the page across, and a few whiskers poke out from behind it like grass on a hill. When the page finally drops away, there is his whole face, red from the climb.",
+  "reading": "A cow wearing sunglasses wanders up and says KAH-OH (かお), mooing at the face. It is the cow who first notices that the face has whiskers."
  },
  "k:酒": {
   "meanings": [
@@ -31,8 +31,8 @@
    "alcohol"
   ],
   "asked": "kun",
-  "meaning": "A splash and a wine jar: sake splashes out of the wine jar.",
-  "reading": "SAH-KEH (さけ): 'Sack, eh?' of sake."
+  "meaning": "A splash hits a big wine jar and the lid pops off, sending the smell of strong sake everywhere. Two splashes later the jar is humming and the whole room is wobbling. A single sip of this alcohol, and the floorboards start to sway.",
+  "reading": "A red sockeye salmon leaps out of the jar and splashes back in with a happy flip. SAH-KEH (さけ): the sockeye swims through the sake like it was a river."
  },
  "k:鳴": {
   "meanings": [
@@ -40,8 +40,8 @@
    "cry"
   ],
   "asked": "on",
-  "meaning": "A mouth and a bird: the bird opens its mouth and chirps.",
-  "reading": "MAY (めい): 'May' the bird chirp."
+  "meaning": "A mouth opens wide on a branch, and a bird sits right inside it, singing at the top of its voice. The bird's song bounces around the mouth until the whole thing shakes with a bright chirp. A tiny cry slips out, and then another, and the forest wakes up.",
+  "reading": "A red roadside mailbox picks up the sound and echoes it back. MAY (めい): the mailbox is the only thing that sends the cry back out, so the chirp never stops."
  },
  "k:戦": {
   "meanings": [
@@ -49,16 +49,16 @@
    "battle"
   ],
   "asked": "on",
-  "meaning": "A field, sparkles, a cross and a halberd: soldiers fight over a field with halberds in a battle.",
-  "reading": "SEN (せん): 'Sen' goes to war."
+  "meaning": "Across a field of pitchfork field prongs, a guard with a halberd charges at another guard. Their weapons clang so loudly that the crops rattle in their rows. The stand-off turns into a full battle, and the farmers hide under their hats until the war is over.",
+  "reading": "A centipede with a hundred boots marches in from the side and joins the front line. SEN (せん): the centipede fights in every battle, because its many legs never get tired in a war."
  },
  "k:成": {
   "meanings": [
    "become"
   ],
   "asked": "on",
-  "meaning": "A slash and a halberd: the weapon becomes something new with one slash.",
-  "reading": "SAY (せい): 'Say!' what you become."
+  "meaning": "A swift slash cuts across the sky, and a halberd swings down along the same line. The halberd catches the slash like a fishing hook and pulls it tight into a solid shape. By the time the dust settles, the shape has changed completely: the slash will become something new.",
+  "reading": "A sailboat with a white sail rushes in and the halberd rests on its mast. SAY (せい): the slash will become a sailboat at sunrise."
  },
  "k:初": {
   "meanings": [
@@ -66,24 +66,24 @@
    "beginning"
   ],
   "asked": "on",
-  "meaning": "A robe and a sword: the first time you make a robe, you cut with a sword.",
-  "reading": "SHOH (しょ): the show is the first."
+  "meaning": "A robe hangs on a hook, and a sword leans against it on the first morning of the year. Someone slips the robe on for the first time and holds the sword up to cut the ribbon on a brand new door. It is the beginning of everything, the very first time anyone has tried it.",
+  "reading": "Behind the ribbon is a tiny corner shop with an awning, still dark inside. SHO (しょ): the shop opens for the first time today, and that is its beginning."
  },
  "k:指": {
   "meanings": [
    "finger"
   ],
   "asked": "kun",
-  "meaning": "A hand on the left, a spoon and a sun: the finger holds a spoon in the sun.",
-  "reading": "YOO-BEE (ゆび): 'You, B!' says the finger."
+  "meaning": "A hand on left reaches for a spoon held by the sun, and the sun melts onto the handle like butter. The spoon heats up until the hand yelps and jerks back. One long finger pokes out, red from the burn, and points straight at the sun.",
+  "reading": "The finger wears a bandage shaped like a little yoyo and bobs on its string. YOO-bee (ゆび): the bandaged finger bounces around the sun, sore but proud."
  },
  "k:共": {
   "meanings": [
    "together"
   ],
   "asked": "on",
-  "meaning": "Legs and a twin pair: both together.",
-  "reading": "KYOH (きょう): 'Key, oh!' together."
+  "meaning": "Two pairs of clasped hands reach through a doorway from opposite sides and grip each other tightly. Neither pair will let go, and they drag the whole room closer until it fits into one. Now the two sides stand together, and nothing can pull them apart.",
+  "reading": "The hands meet right at an old brass keyhole in a door, and they turn the key together. KYOH (きょう): the keyhole opens only if everyone pulls together."
  },
  "k:利": {
   "meanings": [
@@ -91,8 +91,8 @@
    "advantage"
   ],
   "asked": "on",
-  "meaning": "Grain and a knife: cutting grain gives a profit.",
-  "reading": "REE (り): 'Ree!' for profit."
+  "meaning": "A bundle of grain is stacked on a table, and a knife swings down and slices the straw into neat portions. Every cut makes the pile of grain grow bigger, and the farmer smiles at the profit. The sharp knife gives him a real advantage over the ones who cut by hand.",
+  "reading": "He loads the grain onto a fishing reel and winds it in like a catch. REE (り): the reel hauls in his profit and gives him the advantage."
  },
  "k:争": {
   "meanings": [
@@ -100,7 +100,7 @@
    "argue"
   ],
   "asked": "on",
-  "meaning": "A comb, a line and a hook with a wrap: two people contend over a comb on a hook.",
-  "reading": "SOH (そう): 'So!' they argue."
+  "meaning": "A wrap of cloth is waved in the air, and a comb is held above it by a rival. They pull on the two ends until the wrap rips and the teeth of the comb scatter across the floor. Neither will give up, and they stand there shouting and still contend over who owns it.",
+  "reading": "A squashy sofa sits between them, and each tries to drag it to their side. SOH (そう): the sofa is what they argue about."
  }
 }

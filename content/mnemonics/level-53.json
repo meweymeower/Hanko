@@ -1,99 +1,66 @@
 {
  "r:直": {
-  "meanings": [
-   "plumb line"
-  ],
-  "meaning": "A cross and an eye sitting on a base line, like checking a wall with a hanging weight."
+  "meanings": ["plumb line"],
+  "meaning": "A cross and an eye stand on a straight base line, like a builder dropping a plumb line down a wall to see whether it hangs true."
  },
  "k:認": {
-  "meanings": [
-   "recognize",
-   "acknowledge"
-  ],
+  "meanings": ["recognize", "acknowledge"],
   "asked": "on",
-  "meaning": "Speech from the heart with a sword and a dot: a sharp word that you finally say aloud is the moment you acknowledge it.",
-  "reading": "NIN (にん): a ninja recognizes you."
+  "meaning": "A stranger in a mask walks past a crowd and says a few words of speech, and a sword flashes at his belt. Something in the voice stirs the heart of an old woman, and she squints and gasps. She finally manages to recognize her long-lost nephew.",
+  "reading": "Beside her, a wooden ninepin teeters and falls over from the shock. NEEN (にん): the ninepin topples because everyone can now recognize the stranger."
  },
  "k:件": {
-  "meanings": [
-   "case",
-   "affair",
-   "item"
-  ],
+  "meanings": ["case", "affair", "item"],
   "asked": "on",
-  "meaning": "A leaning person next to a cow: a person stuck with a cow has a strange matter to settle.",
-  "reading": "KEN (けん): KEN opens the case."
+  "meaning": "A leaning person leans on a fence to question a cow, who stands in a field with a very guilty look on its face. Someone has stolen all the cabbages, and the cow knows more than it says. The detective writes it in his notebook as an open case.",
+  "reading": "A kennel stands in the corner of the field, with a muddy dog watching the cow through the window. KEN (けん): the kennel is where the detective files the case."
  },
  "k:任": {
-  "meanings": [
-   "responsibility",
-   "entrust"
-  ],
+  "meanings": ["responsibility", "entrust"],
   "asked": "on",
-  "meaning": "A leaning person and a king-samurai combination: a person entrusts you with a king's duty.",
-  "reading": "NIN (にん): the ninja leaves it to you, his responsibility."
+  "meaning": "A leaning person hands a heavy bundle to a samurai and slashes the air to show how important it is. The samurai bows, takes the bundle and promises to guard it on the long road home. It is a great responsibility, and he knows he has been entrusted with something precious.",
+  "reading": "On the road, the samurai sets a ninepin in front of the bundle as a marker, and everyone steps around it. NEEN (にん): the ninepin stands for the responsibility he has been given."
  },
  "k:増": {
-  "meanings": [
-   "increase"
-  ],
+  "meanings": ["increase"],
   "asked": "on",
-  "meaning": "Ground with a field, a sun and twins: a field of sun and ground keeps increasing its twins.",
-  "reading": "ZOH (ぞう): the ZOO increases in size."
+  "meaning": "A patch of ground grows a net of vines overnight, and then two legs sprout from the dirt and walk toward the morning sun. Each step the legs take adds another vine, and the patch swells wider and wider. By noon the garden has begun to increase out of control.",
+  "reading": "A giant zodiac wheel rolls into the garden and each sign sprouts a new vine. ZOH (ぞう): the zodiac spins faster, and the increase goes on and on."
  },
  "k:断": {
-  "meanings": [
-   "refuse",
-   "decline",
-   "cut off"
-  ],
+  "meanings": ["refuse", "decline", "cut off"],
   "asked": "on",
-  "meaning": "A hatchet cuts the rice thread and the pole: chop the string, refuse the deal.",
-  "reading": "DAHN (だん): you refuse and DAHN, the door slams."
+  "meaning": "A farmer carrying a sack of rice is offered a deal by a smooth-talking trader, who swings a hatchet to show off. The farmer shakes his head and stops the hatchet in midair. He chops the rope tying the sack to the trader's cart, because he will refuse any bargain like that.",
+  "reading": "A fluffy dandelion drifts across the field, and the farmer blows its seeds away. DAHN (だん): the dandelion floats off as if to decline the deal, and the farmer will refuse again."
  },
  "k:責": {
-  "meanings": [
-   "blame"
-  ],
+  "meanings": ["blame"],
   "asked": "on",
-  "meaning": "A shell and an eye on ground under a lid: the shell-eyed man standing on the ground is the one to blame.",
-  "reading": "SEH-kee (せき): the SECKY bag gets the blame."
+  "meaning": "A lid slams shut on a box buried in the ground, and a loud rattle comes from inside where a shell cracks. The villagers gather around, arguing about whose fault it was. Everybody points at the neighbor, and nobody wants to take the blame.",
+  "reading": "A sketchbook lies beside the hole, with a drawing of each person in turn. SEH-KEE (せき): the sketchbook shows who is to blame, and the blame lands on the one who drew it."
  },
  "k:示": {
-  "meanings": [
-   "show",
-   "indicate"
-  ],
+  "meanings": ["show", "indicate"],
   "asked": "on",
-  "meaning": "An altar with a pair of horns and tiny legs: a little shrine shows you the way.",
-  "reading": "JEE (じ): JEE, look what the shrine shows."
+  "meaning": "An altar table stands in the town square, and a slanted sign on top rotates slowly like a weathervane. A guide leans over it to show visitors where to go. The sign will always indicate the right path, so the visitors follow it.",
+  "reading": "A pair of blue jeans hangs from the altar like a flag, flapping in the wind. JEE (じ): the jeans show the way, and every visitor can see where they indicate."
  },
  "k:置": {
-  "meanings": [
-   "put",
-   "place"
-  ],
+  "meanings": ["put", "place"],
   "asked": "on",
-  "meaning": "A net, a cross, an eye and a line: put the net across the eye and set it down.",
-  "reading": "CHEE (ち): CHEE-se is put on the table."
+  "meaning": "A clerk throws a net over a crooked shelf and then lowers a plumb line to see exactly where the shelf should go. Slowly, carefully, he decides to put the shelf in the corner. Only when the line hangs perfectly straight does he let go and place it there.",
+  "reading": "He puts a wheel of cheese on the shelf to test it, and the cheese stays. CHEE (ち): the cheese proves the shelf is level, so he will put the next one there too."
  },
  "k:過": {
-  "meanings": [
-   "exceed",
-   "go past"
-  ],
+  "meanings": ["exceed", "go past"],
   "asked": "on",
-  "meaning": "A road with a frame and a mouth: you walk the road, speak too much, and go past the line.",
-  "reading": "KAH (か): KAH, you exceeded the speed limit."
+  "meaning": "On a long road, a frame carried by a laughing mouth rattles past a row of startled villagers. The mouth was supposed to stop at the corner, but it keeps going. It will exceed every speed limit and go past the town gate before anyone can wave.",
+  "reading": "A shiny car chases the frame, honking, but cannot catch it. KAH (か): the car tries to go past too, yet the runaway frame will exceed it."
  },
  "k:状": {
-  "meanings": [
-   "situation",
-   "form",
-   "appearance"
-  ],
+  "meanings": ["situation", "form", "appearance"],
   "asked": "on",
-  "meaning": "A bed and a dog: the dog on the bed describes the situation at home.",
-  "reading": "JOH (じょう): JOE reports the situation."
+  "meaning": "A bed sits in the middle of a messy room, and a dog is curled on it, snoring with its paws in the air. The owner walks in, sighs, and takes a long look at the whole situation. The sheets are torn and the pillow is flat, and the appearance of the room says everything.",
+  "reading": "A baby joey hops out from under the covers and blinks up at the owner. JOH (じょう): the joey is the surprise that changes the situation completely."
  }
 }

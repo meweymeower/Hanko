@@ -3,25 +3,25 @@
   "meanings": [
    "seal"
   ],
-  "meaning": "A kneeling figure stamping a seal."
+  "meaning": "A kneeling figure presses a small seal into hot red wax, its curled back and bent knee stamped flat."
  },
  "r:⻖": {
   "meanings": [
    "mound"
   ],
-  "meaning": "A hill: a steep slope with a ridge on top."
+  "meaning": "A steep mound of earth rises on the left side like a ramp with a zigzag of steps climbing its slope."
  },
  "r:隹": {
   "meanings": [
    "short-tailed bird"
   ],
-  "meaning": "A small bird with a stubby tail, perched on a branch."
+  "meaning": "A plump short-tailed bird perches sideways with a stubby tail, a row of feather lines on its chest, and a sharp little beak."
  },
  "r:元": {
   "meanings": [
    "start"
   ],
-  "meaning": "Two lines on stilts: where every race starts."
+  "meaning": "Two strokes on top and a pair of legs below look like a runner crouched at the starting line, ready to start the race."
  },
  "k:服": {
   "meanings": [
@@ -29,8 +29,8 @@
    "clothing"
   ],
   "asked": "on",
-  "meaning": "A moon, a claw and a seal: clothes you pull on in the moonlight.",
-  "reading": "FOO-KOO (ふく): FUCKsia colored clothes."
+  "meaning": "Under the moon, a seal stamps its pattern onto a stretch of cloth while a claw reaches in to snatch the hem. The claw pulls the cloth up over the seal's flippers until it hangs in a perfect sleeve and collar. By midnight the seal is wearing the neatest set of clothes anyone has ever seen.",
+  "reading": "A whale's tail fluke slaps the water and soaks the finished cloth: FOO-KOO (ふく), the fluke, flaps the wet clothes dry on the line."
  },
  "k:業": {
   "meanings": [
@@ -39,16 +39,16 @@
    "work"
   ],
   "asked": "on",
-  "meaning": "Sheep, a plow and a tree: farm business.",
-  "reading": "GYOH (ぎょう): 'gee, oh!' business is booming."
+  "meaning": "A pair of legs sprints through a forest and slides to a stop at the base of a tree, where a sign nailed to the trunk reads open for business. The legs set up a stall in the branches, stacking crates and haggling over prices with squirrels. All day the tree buzzes with the hard work of an industry that never closes, which is the business of the forest.",
+  "reading": "A pan-fried gyoza dumpling is the best seller on the stall: GYOH (ぎょう), the gyoza, sizzles on the pan and is the whole business."
  },
  "k:開": {
   "meanings": [
    "open"
   ],
   "asked": "kun",
-  "meaning": "A gate and clasped hands: two hands open the gate.",
-  "reading": "AH (あ): 'ah!' the door opens."
+  "meaning": "A great gate stands shut in front of a castle, and an even frame is bolted to its center like a handle. Two guards haul on the frame until the hinges scream, and the gate swings wide. Light pours through the gap and the castle is finally open.",
+  "reading": "The guards cheer a loud HEE-RAH (ひら), a hip-hip-hooray that rattles the walls: the cheer rings out as the gate comes open."
  },
  "k:院": {
   "meanings": [
@@ -56,16 +56,16 @@
    "hospital"
   ],
   "asked": "on",
-  "meaning": "A mound and a canopy over a beginning: a hospital on a hill.",
-  "reading": "EEN (いん): in the hospital."
+  "meaning": "A tall mound of earth has a canopy stretched across the top, and under it sits a person at the start of a long line of patients. The canopy shades the beds and the mound muffles every cough. This is the quiet institution people climb up to when they need a hospital.",
+  "reading": "The nurse dips a quill into a glass inkwell to write each name: EEN (いん), the inkwell, is the one fancy tool on the desk of the hospital, the institution's pride."
  },
  "k:集": {
   "meanings": [
    "gather"
   ],
   "asked": "kun",
-  "meaning": "A short-tailed bird on a tree: birds gather on the branch.",
-  "reading": "AH-TSOO (あつ): 'a-two' gathered."
+  "meaning": "A short-tailed bird lands on a tree and chirps, and soon more short-tailed birds swoop in until the branches droop. Each bird carries a berry or a button and drops it into the same hollow of the tree. By evening the whole flock has gathered there, an entire crowd of birds and their little treasures to gather.",
+  "reading": "The birds haul all their prizes to a dusty attic full of boxes: AH-TSOO (あつ), the attic, is where the flock goes to gather everything."
  },
  "k:始": {
   "meanings": [
@@ -73,8 +73,8 @@
    "start"
   ],
   "asked": "kun",
-  "meaning": "A woman, an elbow and a mouth: the start of a conversation.",
-  "reading": "HAH-JEE-MEH (はじ): 'ha, gee, may' we start."
+  "meaning": "A woman props her elbow on a podium and opens her mouth wide to speak. The elbow knocks over a glass, the crowd gasps, and then she shouts the first word anyway. That one loud word is how the party will begin.",
+  "reading": "A hot jeep screeches up with the late guests: HAH-JEE (はじ), the hot jeep, honks to tell everyone the party can begin."
  },
  "k:運": {
   "meanings": [
@@ -82,8 +82,8 @@
    "luck"
   ],
   "asked": "on",
-  "meaning": "A road and a cart under a cover: luck carried by the cart.",
-  "reading": "OON (うん): 'oon!' what luck."
+  "meaning": "A road runs between cliffs, and a cart rolls down it with a cover pulled tight over the load. The cart bounces over every rut, and the cover flaps but never lets the cargo spill out. Somebody always has to carry the goods this way, and a cart on a road is a good way to carry them.",
+  "reading": "Rain begins, so the driver props up a big open umbrella: OON (うん), the umbrella, keeps the load dry as the cart continues to carry on."
  },
  "k:終": {
   "meanings": [
@@ -91,8 +91,8 @@
    "finish"
   ],
   "asked": "on",
-  "meaning": "String, a thread and a dragging foot: the string ends.",
-  "reading": "SHOE (しゅう): put on your SHOE, it's finished."
+  "meaning": "A long piece of string unspools across the floor, and a dragging foot trudges after it with a dot of mud stuck on the toe. The foot drags the string all the way to a wall and stops where the string runs out. The dot marks the last spot, and the string comes to an end.",
+  "reading": "The foot slips into a muddy boot-like shoe and sighs SHOO (しゅう): the shoe is done, the string is finished, and the game has come to an end."
  },
  "k:転": {
   "meanings": [
@@ -100,7 +100,7 @@
    "revolve"
   ],
   "asked": "on",
-  "meaning": "A cart with a pair and an elbow: the wheels turn.",
-  "reading": "TEN (てん): TEN turns."
+  "meaning": "A cart sits at the top of a hill with a swirl of wind curled around its wheels. The swirl spins the wheels faster until the whole cart begins to turn in circles and slide down the slope. It does not stop until it has completed one full revolve and a turn.",
+  "reading": "A striped camping tent flaps in the wind beside the road: TEN (てん), the tent, catches the cart as it spins to turn and stop."
  }
 }

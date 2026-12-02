@@ -1,99 +1,70 @@
 {
  "r:灬": {
-  "meanings": [
-   "embers"
-  ],
-  "meaning": "Four little embers glowing along the bottom."
+  "meanings": ["embers"],
+  "meaning": "Four glowing dots sit in a row under a grill, each one a red-hot piece of embers popping softly."
  },
  "r:冫": {
-  "meanings": [
-   "ice"
-  ],
-  "meaning": "Two drops of ice, frozen on the left."
+  "meanings": ["ice"],
+  "meaning": "Two small cracks of frost stack up on a window, a thin chip of ice with a splinter beneath it."
  },
  "k:光": {
-  "meanings": [
-   "light",
-   "ray"
-  ],
+  "meanings": ["light", "ray"],
   "asked": "on",
-  "meaning": "A line over sparkles standing on stilts: light rays sparkle down on a tall pair of stilts.",
-  "reading": "KOH (こう): Koh lights a lantern to see."
+  "meaning": "A sparkle lands on the tip of a pair of stilts, and the stilts march across a dark theater stage. Wherever the stilts step, the sparkle spills out, until the whole stage is washed in a bright ray of white light. The audience gasps as one beam of light cuts across the dark.",
+  "reading": "At the edge of the stage, a coach in a whistle-and-clipboard outfit steps into the ray and calls the cast together. KOH (こう): the coach points to the light and says to follow the ray."
  },
  "k:草": {
-  "meanings": [
-   "grass",
-   "weeds"
-  ],
+  "meanings": ["grass", "weeds"],
   "asked": "on",
-  "meaning": "Grass over a sun and a cross: the grass grows under the sun until it stands as tall as a cross.",
-  "reading": "SO (そう): 'So, the grass is tall,' says the farmer."
+  "meaning": "Tall grass sprouts over a patch of ground, and the sun beats down on it until the stalks grow high and wild. A cross-shaped signpost reading KEEP OUT leans in the middle, and the weeds creep up and smother it. Soon the whole yard is just grass and weeds, and nobody can find the path.",
+  "reading": "Someone drags a lumpy old sofa into the overgrown yard and sinks down into the weeds. SOH (そう): the sofa disappears in the grass, so the weeds are sitting on it too."
  },
  "k:全": {
-  "meanings": [
-   "whole",
-   "all"
-  ],
+  "meanings": ["whole", "all"],
   "asked": "on",
-  "meaning": "A king under a roof with legs: the whole kingdom, king and all, stands under one roof.",
-  "reading": "ZEN (ぜん): the whole room is calm and Zen."
+  "meaning": "Under a great roof, a king holds court and orders the whole kingdom to gather in one place. Every last subject squeezes in, down to the smallest mouse, until the roof is bulging at the seams. All of them are packed together, and the king counts the whole crowd with satisfaction.",
+  "reading": "To keep the peace, the king builds a calm Zen garden in the middle of the hall and rakes the sand by hand. ZEN (ぜん): the garden soothes all of them, and the whole room goes silent."
  },
  "k:化": {
-  "meanings": [
-   "change",
-   "transform"
-  ],
+  "meanings": ["change", "transform"],
   "asked": "on",
-  "meaning": "A leaning person beside a spoon: the person changes shape after being scooped by a giant spoon.",
-  "reading": "KAH (か): 'Kah!' the person caws as he changes into a crow."
+  "meaning": "A leaning person stirs a bubbling pot with a long spoon, and with every stir the colors change. First his hat goes green, then his coat is covered in scales, and finally he transforms into a startled frog. The spoon is the secret, and it is how he can change into something entirely new.",
+  "reading": "Seeing the transformation, a little car beeps and honks all around the pot, hoping it will turn into a limousine. KAH (か): the car will change next, one honk at a time."
  },
  "k:首": {
-  "meanings": [
-   "neck"
-  ],
+  "meanings": ["neck"],
   "asked": "kun",
-  "meaning": "Sparkles over a nose and an eye on a stalk: the neck holds the nose and eyes up high.",
-  "reading": "KOO-BEE (くび): a coo-ing bee lands on your neck."
+  "meaning": "A giraffe stretches its long neck over a tall fence, past the wire and the sign and the roof, to see the parade. Its head pops up above the crowd with two eyes wide open, and it takes a wobbly bow. A neck that long is more than enough for a good view.",
+  "reading": "A crowd of tiny beetles climbs up the neck, shouting KOO-BEE (くび), like 'cool bee'. The giraffe shivers, because each beetle tickles the neck on the way up."
  },
  "k:点": {
-  "meanings": [
-   "spot",
-   "point"
-  ],
+  "meanings": ["spot", "point"],
   "asked": "on",
-  "meaning": "A signpost over a mouth and embers: a spot on the map marked with a sign and glowing embers.",
-  "reading": "TEN (てん): ten spots glow on the map."
+  "meaning": "A signpost stands in an open field, and a mouth is painted on it, calling out directions. Underneath, a row of glowing embers marks the exact spot that the signpost wants everyone to see. The mouth spits sparks as it shouts, and the signpost points straight at the spot.",
+  "reading": "On that spot someone pitches a striped camping tent, so the point of the signpost is finally a home. TEN (てん): the tent rises right where the signpost was pointing."
  },
  "k:活": {
-  "meanings": [
-   "lively"
-  ],
+  "meanings": ["lively"],
   "asked": "on",
-  "meaning": "A splash beside a tongue: a lively tongue splashing in the water.",
-  "reading": "KAH-TSU (かつ): a lively cat, 'Kat-sue,' jumps around."
+  "meaning": "A splash of water hits a tongue that was hanging out of a dry, tired mouth, and the tongue wakes up. It leaps and wriggles, flicks the drops all around, and goes dancing through the puddles. A tongue that has had a splash like that is lively and full of energy.",
+  "reading": "Even the cat that was napping nearby perks up and chases the lively tongue around the room. KAH-TSOO (かつ): a cat is the only one lively enough to keep up with it."
  },
  "k:向": {
-  "meanings": [
-   "facing"
-  ],
+  "meanings": ["facing"],
   "asked": "kun",
-  "meaning": "A mouth inside a frame: a mouth peeks out of a window, facing the street.",
-  "reading": "MOO-KAH (むか): the cow says 'Moo' as it faces Kah."
+  "meaning": "A frame hangs on a wall, and a large mouth is painted in the middle of it, facing the door. Every time somebody walks in, the mouth turns to greet them, wide open and smiling. It will not look away, and it keeps facing each person as they pass.",
+  "reading": "A big, clumsy moose wanders through, bumps its antlers on the frame, and says MOO (む), which is the closest it can manage. It stays there facing the frame, and the mouth stays facing it."
  },
  "k:次": {
-  "meanings": [
-   "next"
-  ],
+  "meanings": ["next"],
   "asked": "on",
-  "meaning": "Ice and a yawn: the next skater yawns, waiting for his turn on the ice.",
-  "reading": "JEE (じ): 'Gee, who's next?' the skater asks."
+  "meaning": "A block of ice sits in line at the doctor's office, and the person in front of it gives a huge yawn. The ice melts and drips onto the floor while the yawn drags on and on. At last the nurse calls out, and the ice is up next.",
+  "reading": "The person behind the ice is wearing a pair of stiff blue jeans, and he nudges the ice and says it is his turn next. JEE (じ): the jeans squeak as he shuffles up to be next."
  },
  "k:直": {
-  "meanings": [
-   "straight"
-  ],
+  "meanings": ["straight"],
   "asked": "on",
-  "meaning": "A cross, an eye, a pole and a line: sight along the pole with one eye to see if the line is straight.",
-  "reading": "CHOH-KOO (ちょく): chalk goes straight along the line with a CHOKE-oo."
+  "meaning": "A cross is planted in a bare field, and a single big eye peers along its beam to check that the line is straight. It squints and winks and shifts the cross a little to the left until it is exactly right. When it is done, the line is perfectly straight, and the eye is proud of it.",
+  "reading": "The eye is so serious that it ties a velvet choker around the cross's neck to mark the line. CHOH-KOO (ちょく): the choker holds the cross, and it stays straight."
  }
 }

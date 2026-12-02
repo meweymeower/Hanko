@@ -3,13 +3,13 @@
   "meanings": [
    "well"
   ],
-  "meaning": "A hash-shaped wooden frame built around the top of a well."
+  "meaning": "A square stone well with a crossed frame on top, the kind of well where a bucket drops down on a rope."
  },
  "r:歯": {
   "meanings": [
    "tooth"
   ],
-  "meaning": "A row of teeth standing on a stop sign, with a pit below."
+  "meaning": "A row of square white teeth lined up inside a gaping mouth, each tooth with its own little root below."
  },
  "k:消": {
   "meanings": [
@@ -17,8 +17,8 @@
    "turn off"
   ],
   "asked": "on",
-  "meaning": "A splash of water and a little sparkle under the moon: you splash out the last sparkle to extinguish the fire.",
-  "reading": "SHOH (しょう): the SHOW (しょう) ends when you turn off the lights."
+  "meaning": "A splash of water hits a tiny sparkle and a pale moon in the night sky. With a hiss the sparkle goes out, and the moon dims until nothing is left but dark. Someone had to extinguish it, and the water did the job.",
+  "reading": "A shogun in ornate armor stamps out the last glow and says he will not allow any light tonight. SHOH (しょう): the shogun's order is to extinguish every flame, and now he turns off the moon."
  },
  "k:商": {
   "meanings": [
@@ -27,16 +27,16 @@
    "commerce"
   ],
   "asked": "on",
-  "meaning": "A lid and stilts above a frame and a mouth: the merchant's loud mouth calls out from his stall to trade.",
-  "reading": "SHOH (しょう): the merchant puts on a SHOW (しょう) to sell his wares."
+  "meaning": "Under a lid, two little legs hurry up to a frame with a mouth shouting inside it. The mouth calls out prices, and strangers rush in to buy and sell. It is a market stall where goods change hands all day, and the one behind it is a merchant who loves to trade.",
+  "reading": "A shogun in ornate armor bargains for a bolt of silk. SHOH (しょう): even the shogun has to haggle with the merchant, because commerce is the law of the market."
  },
  "k:深": {
   "meanings": [
    "deep"
   ],
   "asked": "on",
-  "meaning": "A splash beside a tree under a cover: water so deep it covers the tree.",
-  "reading": "SHEEN (しん): the water is SHIN (しん) deep."
+  "meaning": "A splash falls into a hole under a cover, and it keeps falling past a tree that grows on stilts above it. The splash tumbles down and down, and nothing reaches the bottom. It must be the deepest pit in the world, and a tree on stilts is the only way to cross it.",
+  "reading": "A padded shin guard drifts down on a rope, and it is swallowed by the dark. SHIN (しん): it takes an hour for the shin guard to reach the bottom of that deep hole."
  },
  "k:港": {
   "meanings": [
@@ -44,8 +44,8 @@
    "port"
   ],
   "asked": "on",
-  "meaning": "A splash, legs and a well: a harbor is where water meets the legs of the docks.",
-  "reading": "KOH (こう): ships carry COAL (こう) into the harbor."
+  "meaning": "A splash of waves rolls against a pair of clasped hands that haul a coiled self ashore. The coiled self is a thick mooring rope, and it winds around the dock like a sleeping snake. The ships tie up and rest in the sheltered water of the harbor, and the whole thing is a port.",
+  "reading": "A sports coach with a whistle stands on the pier and blows it to guide each ship in. KOH (こう): the coach waves each boat into the harbor, one port at a time."
  },
  "k:登": {
   "meanings": [
@@ -53,8 +53,8 @@
    "ascend"
   ],
   "asked": "on",
-  "meaning": "Footsteps above a bean and a mouth: footsteps go up, and you climb.",
-  "reading": "TOH (とう): your TOES (とう) grip each step as you climb."
+  "meaning": "A pair of footsteps stamp up a mountain, and a bag of beans bounces on the climber's back. At every step a few beans fall out and roll back down the slope. The climber doesn't care, and keeps going until he can ascend to the summit and climb no higher.",
+  "reading": "At the top stands a tall carved totem pole, and he grabs it with both hands. TOH (とう): the totem pole marks the end of the climb."
  },
  "k:庭": {
   "meanings": [
@@ -62,16 +62,16 @@
    "courtyard"
   ],
   "asked": "on",
-  "meaning": "A king under a lean-to with a long stride: the king strides through his garden.",
-  "reading": "TAY (てい): the garden is full of TAY (てい) drinkers sipping tea."
+  "meaning": "A lean-to shelter leans against a wall, and a king struts out beyond it, taking one long stride after another. He walks a circle around his flower beds and trims every hedge. This is his own garden, a quiet courtyard behind the house.",
+  "reading": "A roll of sticky tape holds the broken fence of the garden together. TAY (てい): the king wraps the tape around the courtyard fence and admires his garden."
  },
  "k:息": {
   "meanings": [
    "breath"
   ],
   "asked": "on",
-  "meaning": "A nose over a heart: the breath goes in through the nose to the heart.",
-  "reading": "SOH-KOO (そく): 'So cool!' you sigh, and your breath hangs in the air (そく)."
+  "meaning": "A nose is pressed against a glowing heart, and a faint fog fills the air between them. In and out, the nose breathes against the heart until the fog clears. That slow rhythm of the nose and heart is every living thing's breath.",
+  "reading": "A kid on a kick scooter zooms past and loses it. SOH-KOO (そく): the scooter ride leaves the kid out of breath."
  },
  "k:陽": {
   "meanings": [
@@ -79,23 +79,23 @@
    "yang"
   ],
   "asked": "on",
-  "meaning": "A mound and the sun with streamers: sunshine pours down on the hill.",
-  "reading": "YOH (よう): 'Yo!' you greet the sunshine (よう)."
+  "meaning": "A mound rises in the east, and the sun climbs out from behind it with streamers of light flying in every direction. The streamers warm the grass and turn the mound gold. This is sunshine, the bright half of the world, the yang.",
+  "reading": "A spinning yo-yo drops on a string from the top of the mound and catches the first light. YOH (よう): the yo-yo flashes in the sunshine and brings the yang to the day."
  },
  "k:歯": {
   "meanings": [
    "tooth"
   ],
   "asked": "on",
-  "meaning": "A stop sign above teeth in a pit with rice stuck in them: that is a tooth.",
-  "reading": "SHEE (し): 'Shee!' she grins, flashing her tooth (し)."
+  "meaning": "A row of teeth marches across the dentist's chair, each one with a little rooted foot. They are tiny and white, and every tooth is busy chewing something. One by one they clack together in the dark of the mouth, and the loudest tooth has the shiniest edge.",
+  "reading": "A fluffy woolly sheep sits in the chair and opens wide. SHEE (し): the sheep shows its teeth, and the dentist counts every tooth."
  },
  "k:寒": {
   "meanings": [
    "cold"
   ],
   "asked": "on",
-  "meaning": "A well under a canopy and a roof, filled with legs and dots: it is so cold that dots of ice fall down the well.",
-  "reading": "KAHN (かん): a CAN (かん) of soup keeps you from the cold."
+  "meaning": "A canopy covers a well, and a block of ice floats inside it, sending a frosty breath up into the air. The people under the canopy huddle together and shiver. Their breath turns white, because it is so cold in there.",
+  "reading": "A dented tin can sits on the well's edge, filled with ice. KAHN (かん): the tin can makes the cold even worse."
  }
 }

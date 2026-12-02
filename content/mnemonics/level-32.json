@@ -3,13 +3,13 @@
   "meanings": [
    "boat"
   ],
-  "meaning": "A little rowboat seen from the side, with a hull and a bench."
+  "meaning": "A narrow wooden boat seen from the side, with a pointed bow, a ribbed hull and a stroke for the oar, just a boat drifting on a pond."
  },
  "r:夬": {
   "meanings": [
    "notched man"
   ],
-  "meaning": "A big person with a notch cut into its upper left."
+  "meaning": "A cracked ring broken open on one side, with a man standing in the notch like a notched man who has stepped through a gate."
  },
  "k:失": {
   "meanings": [
@@ -17,8 +17,8 @@
    "error"
   ],
   "asked": "on",
-  "meaning": "A slash, a person and a pair under a big person: the person slips from a pair of big hands and loses what he held.",
-  "reading": "SHEE-TSOO (しつ): 'She, sue!' she says, having lost her keys."
+  "meaning": "A slash cuts across a pair of lines, and a person standing between them stumbles as the ground splits. Their hat, their wallet and their balance fly off and tumble away down the slope. Nothing is left in their hands, so they lose everything in one stumble.",
+  "reading": "A fluffy shih tzu catches the wallet and trots away with it. SHEE-TSOO (しつ): the shih tzu is why you lose things, and it never gives them back."
  },
  "k:末": {
   "meanings": [
@@ -27,16 +27,16 @@
    "close"
   ],
   "asked": "on",
-  "meaning": "A tree with a long line across the top: the long branch reaches out to the very end, the tip of the tree.",
-  "reading": "MAH-TSOO (まつ): the pine tree 'matsu' stands at the end of the road."
+  "meaning": "A tree grows in a field with one long line laid across its very top branch. A tiny bird perches on that line and looks down, because this is the tip of the tallest branch and there is nothing further up. At the tail end of the tree, the whole year seems to close.",
+  "reading": "A rolled-up yoga mat is tied to the tip, and a monk sits on it to stretch. MAH-TSOO (まつ): the mat is the soft seat at the tip, where the tail end of the tree finally closes."
  },
  "k:未": {
   "meanings": [
    "not yet"
   ],
   "asked": "on",
-  "meaning": "A tree with a short top branch: the tree's top is not yet as long as the one below. It has not grown yet.",
-  "reading": "ME (み): 'Me?' says the sprout. 'Not yet.'"
+  "meaning": "A tree stands with a pair of lines across it, one short and one shorter, like a fence that was never finished. The builder keeps hammering, yet the top rail is still missing. When someone asks if it is done, the answer is always not yet.",
+  "reading": "A meerkat stands on watch beside the unfinished fence and squeaks out the same answer. MEE (み): the meerkat keeps saying it is not yet ready, and the tree is still waiting."
  },
  "k:船": {
   "meanings": [
@@ -44,8 +44,8 @@
    "boat"
   ],
   "asked": "kun",
-  "meaning": "A boat with a mouth and legs: a big ship has a mouth for cargo and legs holding it up.",
-  "reading": "FOO-NEH (ふね): the 'foo' of the ship's horn, 'neh!'"
+  "meaning": "A boat floats into a harbor, and tiny legs dangle from every hatch while a big mouth at the bow bellows orders. The legs belong to a crew that keeps climbing in and out, and the boat keeps stretching to hold them all. It has grown so huge that it is no longer a boat but a ship.",
+  "reading": "A sailor shrugs at the mist and says \"foo, neh\" as the vessel slides out. FOO-NEH (ふね): the ship glides away while the whole crew mutters it."
  },
  "k:欠": {
   "meanings": [
@@ -53,16 +53,16 @@
    "gap"
   ],
   "asked": "on",
-  "meaning": "A person wrapped in a yawn: the yawning person lacks sleep.",
-  "reading": "KEH-TSOO (けつ): 'Ketchup!' he says, still lacking something to eat."
+  "meaning": "A giant yawn opens at the top of a face, so wide that a chunk of the face seems to have gone missing. The yawn is a hole, and the sleepy head tilts into it as if to fill the gap. Whenever someone yawns this way, there is a lack of sleep in the world.",
+  "reading": "A squeezy ketchup bottle sprays red into the open yawn. KEH-TSOO (けつ): the ketchup fills the gap, but the lack of sleep is still there."
  },
  "k:雪": {
   "meanings": [
    "snow"
   ],
   "asked": "kun",
-  "meaning": "Rain with a comb under it: snow falls like rain, combing across the ground.",
-  "reading": "YOO-KEE (ゆき): 'You key!' you say, handing me the snow-shovel key."
+  "meaning": "Rain falls from a gray cloud, but halfway down it freezes into flakes that drift past a giant comb floating in the air. The comb catches the flakes in its teeth until they pile up like a white mane. Soon the whole hillside is combed over in deep snow.",
+  "reading": "A stranger shouts \"you, key!\" and tosses a key into the drift. YOO-KEE (ゆき): the key sinks out of sight, and nobody can find it under the snow."
  },
  "k:対": {
   "meanings": [
@@ -70,16 +70,16 @@
    "versus"
   ],
   "asked": "on",
-  "meaning": "A tattoo and an inch: two opposite sides stand an inch apart, each marked with a tattoo.",
-  "reading": "TIE (たい): the opposite team wears a tie."
+  "meaning": "A figure with a tattoo on the chest stands facing another figure who holds a ruler marked one inch. They bow, step back and sit in a staring match with a gap of exactly one inch between them. The two are facing each other in the exact opposite stance.",
+  "reading": "A striped tiger sits between them, switching its stripes to face each. TAH-EE (たい): the tiger is the referee, and it makes them play as opposite sides, versus each other."
  },
  "k:決": {
   "meanings": [
    "decide"
   ],
   "asked": "on",
-  "meaning": "A splash, a person and a big pair: you decide to jump into the water with a big splash.",
-  "reading": "KEH-TSOO (けつ): he decides with a coin toss, keh-tsoo!"
+  "meaning": "A splash lands on a notched man standing at the edge of a river, where the path forks in two. He stares at the splash, then at the notch, and has to pick one way to jump. At last he closes his eyes and decides.",
+  "reading": "A squeezy ketchup bottle jets a red line along the left fork, and the man follows it. KEH-TSOO (けつ): the ketchup is how the man decides which way to go."
  },
  "k:数": {
   "meanings": [
@@ -87,8 +87,8 @@
    "quantity"
   ],
   "asked": "on",
-  "meaning": "Rice grains and a woman with a whip: the woman counts each grain, and the whip keeps her counting numbers.",
-  "reading": "SOO (すう): 'Sue, count them!' is the number."
+  "meaning": "A grain of rice drops into a basket, a woman checks it, and a whip cracks to keep the line moving. Grain after grain falls in while she calls out each one by number. When the whip finally drops, she has the exact quantity, and she can count it without looking.",
+  "reading": "A steaming bowl of soup is served to her as she finishes. SOO (すう): the soup is her reward, and she counts every spoonful to the last one."
  },
  "k:支": {
   "meanings": [
@@ -96,7 +96,7 @@
    "branch"
   ],
   "asked": "on",
-  "meaning": "A cross with a claw on it: the claw supports a branch from below.",
-  "reading": "SHE (し): she supports the branch."
+  "meaning": "A cross made of two planks leans against a wall, and a claw reaches out of the shadows to hold it in place. The cross is heavy and would topple, so the claw props it up and gives it support. A small branch even sprouts from the cross, fed by that steady grip.",
+  "reading": "A fluffy woolly sheep nibbles the branch from below, trusting the claw. SHEE (し): the sheep chews in peace because the support will hold."
  }
 }

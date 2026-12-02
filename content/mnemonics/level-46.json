@@ -5,8 +5,8 @@
    "fasten"
   ],
   "asked": "on",
-  "meaning": "A sword, an elbow and a field: a sword at the field gate detains you.",
-  "reading": "RYOO (りゅう): a RYOO (りゅう) dragon detains you."
+  "meaning": "A guard stands in the middle of a muddy field and points his sword at a farmer who is trying to sneak off. The farmer's elbow is stuck in the mud, so he cannot even turn around. The guard keeps the sword raised until the farmer admits that he has been caught and must stay, which is how a sword can detain a person.",
+  "reading": "A rooster flaps up onto the guard's helmet and crows RYOO (りゅう) right in the farmer's ear. The noise is so awful that the farmer stops struggling and lets the guard detain him."
  },
  "k:幸": {
   "meanings": [
@@ -14,8 +14,8 @@
    "luck"
   ],
   "asked": "on",
-  "meaning": "A cross, a needle and a lid: a little needle brings happiness.",
-  "reading": "KOH (こう): 'Koh!' you shout with happiness (こう)."
+  "meaning": "A tiny child stands on the ground with a big shield held over their head, and a storm of acorns clatters off it. Not one acorn touches the child, who grins and does a little dance in the mud. Being safe under a shield on bare ground is a piece of happiness that feels like pure luck.",
+  "reading": "A sports coach blows a whistle and runs onto the field, shouting KOH (こう) to celebrate how the shield saved the child. The coach lifts the child up and cheers about their luck and happiness."
  },
  "k:遠": {
   "meanings": [
@@ -23,24 +23,24 @@
    "distant"
   ],
   "asked": "on",
-  "meaning": "A road with a robe and a mouth: far away down the road.",
-  "reading": "EHN (えん): the EN (えん) is far away."
+  "meaning": "A long gown flutters along a road all by itself, blown by a strong wind. It sails over hills and rooftops while a man on the road waves goodbye. The gown shrinks to a dot in the sky, and soon it is so far away that it seems distant forever.",
+  "reading": "Just as the gown vanishes, a sealed envelope drops out of its pocket and lands at the man's feet. EN (えん) is stamped on it, and the address inside is far away, in a distant land."
  },
  "k:笑": {
   "meanings": [
    "laugh"
   ],
   "asked": "on",
-  "meaning": "Bamboo over a big person: the big person laughs under the bamboo.",
-  "reading": "SHOH (しょう): the SHOW (しょう) makes you laugh."
+  "meaning": "A huge, round-bellied giant sits under a shelter made of bamboo, and a stalk of bamboo tickles his big nose. His belly shakes, the bamboo rattles, and tears roll down his cheeks. Nothing is funnier than a big man who cannot stop trying to laugh.",
+  "reading": "A shogun in ornate armor walks in and bellows SHOH (しょう) to demand silence, but the bamboo tickles him too. The shogun clatters to the floor, and he can only laugh."
  },
  "k:箱": {
   "meanings": [
    "box"
   ],
   "asked": "on",
-  "meaning": "Bamboo, a tree and an eye: a box of bamboo with an eye hole.",
-  "reading": "SOH (そう): 'So!' the box is open (そう)."
+  "meaning": "A tall stalk of bamboo is chopped and woven around a young tree trunk, forming a square basket. A single eye peeps out from a gap in the weaving, watching to see who comes near. Whatever is hiding inside is kept safe in the strangest box in the forest.",
+  "reading": "A squashy sofa sits beside it, and a tired traveler flops onto the sofa, saying SOH (そう) as the cushions sigh. The sofa is the soft lid that covers the box."
  },
  "k:原": {
   "meanings": [
@@ -48,16 +48,16 @@
    "original"
   ],
   "asked": "on",
-  "meaning": "A cliff with a pearl and tiny: a meadow beneath the cliff.",
-  "reading": "GEHN (げん): GEN (げん) is on the meadow."
+  "meaning": "High on a cliff, a single pearl rolls loose and bounces down the rock face, leaving tiny sparks where it hits. At the bottom it lands in a wide grassy meadow and rolls to a stop. All the cows stare at it, because nobody has ever seen a pearl in an original, untouched meadow.",
+  "reading": "A rumbling portable generator is parked in the middle of the meadow to light the pearl, and it drones GEN (げん) all night. The generator hums as the pearl glows in the original meadow."
  },
  "k:側": {
   "meanings": [
    "side"
   ],
   "asked": "on",
-  "meaning": "A leaning person, a shell and an eye beside a knife: stand at the side.",
-  "reading": "SOH-KOO (そく): a SOCK-oo (そく) on the side."
+  "meaning": "A leaning person tilts toward a market stall, balancing a shell on a knife as a trick. The shell wobbles, and the person leans further and further to the left. Finally they slide over to the side of the stall and use the stall wall to stay upright.",
+  "reading": "A kick scooter rolls up, and the rider shouts SOH-KOO (そく) while swerving around the leaning person. The scooter zips past on the side, brushing the shell."
  },
  "k:官": {
   "meanings": [
@@ -65,8 +65,8 @@
    "government"
   ],
   "asked": "on",
-  "meaning": "A canopy with a mouth: the bureaucrat under the canopy.",
-  "reading": "KAHN (かん): a CAN (かん) of paper for the bureaucrat."
+  "meaning": "A canopy is set up like a tent over a government desk, and under it a stiff man sits with his nose in the air. He sniffs every form that crosses the desk and stamps each one without a smile. This sniffing official under a canopy is a bureaucrat, and the whole office is government.",
+  "reading": "A dented tin can rolls across the floor, and he stamps it too, announcing KAHN (かん) as he does. The can is stuck in the office of the bureaucrat, forever filed as a government document."
  },
  "k:果": {
   "meanings": [
@@ -74,8 +74,8 @@
    "reward"
   ],
   "asked": "on",
-  "meaning": "A field on a tree: the tree bears fruit.",
-  "reading": "KAH (か): 'Ka!' you bite the fruit (か)."
+  "meaning": "A tree grows right in the middle of a field, and its branches are loaded with bright round fruit that glows like lamps. A farmer climbs up and picks one, and it rewards him with a cool, sweet taste. After a year of work, the fruit is his reward.",
+  "reading": "A small red car pulls up next to the tree, and the farmer fills its trunk with fruit and shouts KAH (か) as he honks the horn. The car drives off to sell the fruit and bring the farmer his reward."
  },
  "k:常": {
   "meanings": [
@@ -83,7 +83,7 @@
    "ordinary"
   ],
   "asked": "on",
-  "meaning": "Cloth with a mouth and sparkle under a cover: the usual cloth.",
-  "reading": "JOH (じょう): JOE (じょう) is usual."
+  "meaning": "A sparkle of light falls through a cover of cloth over a doorway while a mouth hangs on a flapping curtain, chatting the same words every day. Every morning the cloth swings, the sparkle appears, and the mouth says hello. Nothing unusual ever happens here, and that is what makes it so ordinary and usual.",
+  "reading": "A baby kangaroo in its pouch hops by and says JOH (じょう), the same sound every day. The joey bounces past on its usual route, ordinary as ever."
  }
 }

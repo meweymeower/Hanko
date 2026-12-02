@@ -4,53 +4,53 @@
    "line",
    "stroke"
   ],
-  "meaning": "Draw one flat line with a ruler. That's all it is: a line."
+  "meaning": "A single flat line stretches across the page like the horizon over a calm sea, with nothing above or below it."
  },
  "r:人": {
   "meanings": [
    "person"
   ],
-  "meaning": "Two legs mid-stride: a person walking away from you."
+  "meaning": "A person strides forward with two long legs and a leaning body, like a hiker pushing up a steep trail."
  },
  "r:大": {
   "meanings": [
    "big"
   ],
-  "meaning": "A person stretching both arms out wide to show how BIG the fish was."
+  "meaning": "A big figure throws both arms wide and plants both legs apart, taking up as much room as possible."
  },
  "r:十": {
   "meanings": [
    "cross"
   ],
-  "meaning": "A plain plus sign, like a cross marking the spot on a map."
+  "meaning": "A cross where one upright stroke slices through one flat stroke in the middle, like a plus sign on a map."
  },
  "r:二": {
   "meanings": [
    "pair"
   ],
-  "meaning": "Two lines stacked like a pair of rails."
+  "meaning": "A pair of lines stacked one above the other, like two matching rails on a toy train track."
  },
  "r:卜": {
   "meanings": [
    "signpost"
   ],
-  "meaning": "A pole with one arm sticking out: a signpost pointing to the side."
+  "meaning": "A signpost: one tall pole with a small arm poking out of its side to point the way."
  },
  "r:九": {
   "meanings": [
    "fishhook"
   ],
-  "meaning": "It curls like a fishhook, ready to catch something."
+  "meaning": "A fishhook with a long curved shank and a sharp barb swinging out at the bottom, dangling on its line."
  },
  "r:入": {
   "meanings": [
    "funnel"
   ],
-  "meaning": "A funnel: wide at the bottom, narrowing as things pour in."
+  "meaning": "A funnel with a narrow spout at the top that widens into two sloping sides, ready for things to pour in."
  },
  "k:一": {
-  "meaning": "A single line. One stroke, one thing.",
-  "reading": "An itch on just ONE spot: 'ee-chee' (いち).",
+  "meaning": "A single line stretches across a quiet field, and only one ant is walking on it. The ant waves at nobody, sits down, and looks around, because there is no second thing in sight. Just that lonely ant on that lonely line: one.",
+  "reading": "A green inchworm inches along the line, stretching and bunching until it has covered the whole thing. EE-CHEE (いち): the inchworm is the only one out there.",
   "meanings": [
    "one"
   ],
@@ -62,8 +62,8 @@
    "people"
   ],
   "asked": "on",
-  "meaning": "A person walking: two legs, one body.",
-  "reading": "Your friend JIN is a person (じん)."
+  "meaning": "On a windy road, a tall figure leans into the gale with two legs braced wide and a coat flapping like wings. The wind pushes so hard that the figure's shadow slides off sideways without them. Nobody else is around, so the only thing left to call this lonely traveler is a person.",
+  "reading": "A silver jingle bell is tied to the person's belt, and it rings on every step. JIN (じん): the jingle bell tells the whole village that a person is coming."
  },
  "k:大": {
   "meanings": [
@@ -71,32 +71,32 @@
    "large"
   ],
   "asked": "on",
-  "meaning": "A person with arms spread wide: BIG!",
-  "reading": "Big things DIE hard: 'dye' (だい)."
+  "meaning": "A big figure stands on a hilltop with both arms thrown wide and legs planted apart, trying to hug the whole valley. The valley is too wide to fit, so the figure keeps growing until it blocks out the sun. A shadow that covers a town like that belongs to something big.",
+  "reading": "The big figure scoops up a pair of white dice and tosses them over the mountains. DAH-EE (だい): the dice land with a crash that shakes the valley, because dice that size can only come from something big."
  },
  "k:十": {
   "meanings": [
    "ten"
   ],
   "asked": "on",
-  "meaning": "A cross made of two strokes: ten fingers crossed.",
-  "reading": "Ten glasses of JUICE (じゅう)."
+  "meaning": "A cross is painted on the floor of an old treasure vault, one stroke running up and down and one running across. Ten gold coins sit exactly on the spot where the strokes meet, no more and no fewer. A cross with a heap of coins on it: that is how you remember ten.",
+  "reading": "A sparkling green jewel sits in the middle of the cross and glows so brightly that you can count all ten coins around it. JOO (じゅう): the jewel is the reason the vault shows ten."
  },
  "k:二": {
   "meanings": [
    "two"
   ],
   "asked": "on",
-  "meaning": "Two lines, two things.",
-  "reading": "Two bent KNEES: 'nee' (に)."
+  "meaning": "A pair of tightrope lines hangs over a circus ring, one above the other. A juggler balances on the top line while a nervous cat tiptoes along the bottom one. Two lines, two performers: that is two.",
+  "reading": "The cat slips, and the juggler jumps down to help, so both land on a bandaged knee. NEE (に): the ring doctor wraps one knee each, two knees for two performers."
  },
  "k:三": {
   "meanings": [
    "three"
   ],
   "asked": "on",
-  "meaning": "Three lines for three things.",
-  "reading": "SAM has three dogs (さん)."
+  "meaning": "A shoe stall has a pair of wooden shelves, and a single line of string is stretched above them like one more shelf. A sandal hangs on every level, and a shopper counts the rows and finds that there are three.",
+  "reading": "The shopper pulls the leather sandal with straps off the top line and slips it on. SAHN (さん): a sandal waiting on each of the three levels, and now one of them is gone."
  },
  "k:上": {
   "meanings": [
@@ -105,23 +105,23 @@
    "top"
   ],
   "asked": "on",
-  "meaning": "A signpost standing on a line, pointing up above it.",
-  "reading": "JOE (じょう) sits at the top of the stairs."
+  "meaning": "A signpost stands on a long flat line, and its little arm points at the sky. A tourist climbs onto the line, then up the post, and sits on the very top to enjoy the view. The arrow only has one job: it sends you up.",
+  "reading": "A baby kangaroo, a joey, pops out of the tourist's backpack and bounces up the signpost to join them. JOH (じょう): the joey sits at the top, grinning, because it was always going to go up."
  },
  "k:九": {
   "meanings": [
    "nine"
   ],
   "asked": "on",
-  "meaning": "The fishhook radical alone: nine fish on the line.",
-  "reading": "Nine people in a CUE (きゅう) to see the fish."
+  "meaning": "A fishhook dangles in an icy pond and hauls out one fish after another. When the hook finally bends under the weight of the last catch, the angler counts the flopping pile on the ice and gets all the way to nine.",
+  "reading": "The angler freezes the catch inside a big ice cube so nothing spoils on the way home. KYOO (きゅう): you can see all nine fish frozen in the cube."
  },
  "k:入": {
   "meanings": [
    "enter"
   ],
   "asked": "on",
-  "meaning": "The funnel: water enters from the wide side.",
-  "reading": "NEW (にゅう) guests enter through the funnel."
+  "meaning": "A funnel is stuck in the neck of a bottle on a kitchen counter. A curious mouse hops onto the wide rim, slips, and slides down the narrow spout into the dark. A funnel has only one purpose: to let things enter.",
+  "reading": "An orange-bellied newt follows the mouse and wriggles down the spout behind it. NYOO (にゅう): the newt is the next one to enter the funnel."
  }
 }

@@ -3,25 +3,25 @@
   "meanings": [
    "town on right"
   ],
-  "meaning": "A little flag-shaped town gate drawn small on the right side."
+  "meaning": "A small flag-like hook on the right side of a character, shaped like a tiny rooftop and standing for a town on right of every road."
  },
  "r:衣": {
   "meanings": [
    "garment"
   ],
-  "meaning": "A robe with a collar at the top and sleeves flowing down on either side."
+  "meaning": "A hanging garment with a high collar on top, two flapping sleeves and a long skirt below, like a robe on a hook."
  },
  "r:爪": {
   "meanings": [
    "talons"
   ],
-  "meaning": "Three curved talons hanging down like a bird's claw."
+  "meaning": "Three curved talons reaching down from above, sharp and hooked like the claws of an eagle diving for a fish."
  },
  "r:并": {
   "meanings": [
    "twins"
   ],
-  "meaning": "Two matching flags standing side by side on one base."
+  "meaning": "Two matching figures standing shoulder to shoulder under a shared roof, so alike that they are plainly twins."
  },
  "k:部": {
   "meanings": [
@@ -29,8 +29,8 @@
    "department"
   ],
   "asked": "on",
-  "meaning": "Standing, a mouth and a town on the right: each section of the town has one speaker standing up.",
-  "reading": "BOO (ぶ): the section boos."
+  "meaning": "A tall figure in a standing pose, arms crossed, waits at the edge of a town on right while a mouth in the crowd shouts the day's news. The town is cut into neat plots, each with its own signboard and its own boss. The standing figure points to each plot in turn and calls it a section.",
+  "reading": "A curved wooden boomerang is thrown over the town and comes back to the same section. BOO (ぶ): the crowd boos when the boomerang circles back, every section jeering at its own boss."
  },
  "k:相": {
   "meanings": [
@@ -38,8 +38,8 @@
    "together"
   ],
   "asked": "on",
-  "meaning": "A tree and an eye: two people look at each other across a tree, a mutual stare.",
-  "reading": "SOH (そう): 'So?' they both say."
+  "meaning": "A tree and an eye stand face to face in a clearing, and the eye stares at the tree as the tree leans over to stare back. Neither will look away, so they stand in silence until dusk. They are watching each other, a mutual gaze that ties them together.",
+  "reading": "A squashy living-room sofa sits between them, and both sit on it. SOH (そう): the sofa seats the pair together, mutual company on one cushion."
  },
  "k:定": {
   "meanings": [
@@ -47,8 +47,8 @@
    "fix"
   ],
   "asked": "on",
-  "meaning": "A canopy over a roll of cloth: you determine where the cloth goes under the canopy.",
-  "reading": "TAY (てい): 'Tay' determines the rules."
+  "meaning": "A canopy is pitched over a roll of cloth that someone unrolls with a snap. The wind tries to carry it off, so the owner hammers in a stake at each corner until nothing flaps. When the last stake goes in, the spot is fixed for good and everyone can determine where the tent stands.",
+  "reading": "A roll of sticky tape seals the corners of the canopy. TAY (てい): the tape is how the canopy stays fixed, so you can determine that nothing will blow away."
  },
  "k:実": {
   "meanings": [
@@ -56,8 +56,8 @@
    "fruit"
   ],
   "asked": "on",
-  "meaning": "A canopy, a samurai and a big person: the reality under the canopy is a fruit-bearing seed.",
-  "reading": "JEE-TSOO (じつ): 'Gee, two!' the reality is two seeds."
+  "meaning": "A canopy is raised over a big person who carries a basket stuffed with fruit. Once in the shade, they bite into it, and the juice is cold and sweet enough to wake them from a daydream. There is nothing imaginary about it, because that bite is plain reality, and the fruit is the proof.",
+  "reading": "A jigsaw puzzle is spread under the canopy, and each piece is a piece of the fruit. JEE-TSOO (じつ): the jigsaw only works in reality, with real pieces, and the fruit holds them together."
  },
  "k:表": {
   "meanings": [
@@ -65,8 +65,8 @@
    "chart"
   ],
   "asked": "on",
-  "meaning": "A samurai in a garment: the surface of the garment shows his chart.",
-  "reading": "HYOH (ひょう): a hyo chart."
+  "meaning": "A samurai peels off his garment and spreads it on a wide table so everyone can read the pattern stitched on the front. He smooths the cloth until the surface is flat and perfect, then pins up a chart across it with columns for everyone to read. The whole chart sits on the surface of the cloth.",
+  "reading": "A wide-mouthed hippo yawns over the table and swallows the chart in one gulp. HYOH (ひょう): the hippo licks the surface clean, and the chart is gone in a second."
  },
  "k:要": {
   "meanings": [
@@ -74,8 +74,8 @@
    "essence"
   ],
   "asked": "on",
-  "meaning": "A basket over a woman: the woman needs the basket, the essence of her day.",
-  "reading": "YOH (よう): 'Yo!' I need that."
+  "meaning": "A basket sits on top of a woman who holds it carefully with both hands, as if it were the last one in the world. Inside is only what she truly needs, and she has thrown out everything else. She keeps the essence and drops the clutter, because that is all she will need.",
+  "reading": "A spinning yo-yo on a string dangles from the basket's handle. YOH (よう): the yo-yo is the one thing she needs, the essence of what she keeps."
  },
  "k:和": {
   "meanings": [
@@ -83,8 +83,8 @@
    "peace"
   ],
   "asked": "on",
-  "meaning": "Grain and a mouth: a mouth eating grain in harmony.",
-  "reading": "WAH (わ): 'Wah!' says everyone, delighted with the harmony."
+  "meaning": "Grain heaps up beside an open mouth, and the two sit side by side at a crowded table. The mouth takes a bite, the grain takes a bow, and everybody at the table nods and smiles. There is no argument, only a soft calm that fills the room, a quiet harmony.",
+  "reading": "A sizzling wok with a handle is set in the middle, and everybody shares from it. WAH (わ): the wok cooks it so peacefully that harmony and peace settle over the table."
  },
  "k:受": {
   "meanings": [
@@ -92,16 +92,16 @@
    "receive"
   ],
   "asked": "kun",
-  "meaning": "Talons over a cover and a claw: talons reach down under a cover to accept a gift.",
-  "reading": "OO (う): 'Oo!' you say as you accept it."
+  "meaning": "A set of talons reaches down from the sky toward a cover held open like a blanket, and a claw rises from below to meet it. A parcel drops from the talons and the claw catches it under the cover without spilling anything. That is how one is meant to accept a gift, with both hands.",
+  "reading": "A small four-string ukulele is hidden inside the parcel and starts to strum. OO (う): the ukulele is the gift you accept, and everyone hums along as they receive it."
  },
  "k:予": {
   "meanings": [
    "beforehand"
   ],
   "asked": "on",
-  "meaning": "A kink with a line and a hook: you hook the line beforehand to prepare.",
-  "reading": "YOH (よ): 'Yo!' you say beforehand."
+  "meaning": "A shuttle zips back and forth in a loom, trailing a thread far ahead of the weaver. She looks at the thread and knows before it arrives where it will land. The pattern was arranged beforehand, and the shuttle only follows what was decided.",
+  "reading": "A mountain yodeler with a horn stands on the loom and yodels into the valley. YO (よ): the yodeler plans the whole song beforehand and tells the shuttle what to do."
  },
  "k:勝": {
   "meanings": [
@@ -109,7 +109,7 @@
    "win"
   ],
   "asked": "on",
-  "meaning": "The moon, a big pair of twins and power: the winner uses power under the moon for victory.",
-  "reading": "SHOH (しょう): the show ends in victory."
+  "meaning": "A moon rises over a pair of twins who flex their arms, and the moon fills with power as they cheer. They have trained together under it for years, and tonight their power peaks. When the whistle blows, the moonlit twins stand tall, and they taste victory.",
+  "reading": "A shogun in ornate armor strides onto the field and lifts the twins above his head. SHOH (しょう): the shogun hands them the trophy, because victory belongs to the one who can win."
  }
 }

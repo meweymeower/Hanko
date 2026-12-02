@@ -3,51 +3,51 @@
   "meanings": [
    "gate"
   ],
-  "meaning": "Two swinging doors of a gate, with a latch on each."
+  "meaning": "Two tall posts with a bar across the top and doors facing each other, a gate swinging in the wind."
  },
  "r:言": {
   "meanings": [
    "speech"
   ],
-  "meaning": "A lid of sound over lines of words coming out of a mouth."
+  "meaning": "A flat lid and three short lines stacked over a mouth, like speech streaming out of a talking face."
  },
  "r:舌": {
   "meanings": [
    "tongue"
   ],
-  "meaning": "A tongue sticking out of a mouth, with a bit of ground under it."
+  "meaning": "A mouth with a thick stalk poking up out of it, like a tongue stuck out to catch snowflakes."
  },
  "r:耳": {
   "meanings": [
    "ear"
   ],
-  "meaning": "The curve of an ear with its fold and lobe."
+  "meaning": "A tall box with bars across it and a small hook beneath, like a floppy ear on the side of a head."
  },
  "r:聿": {
   "meanings": [
    "brush"
   ],
-  "meaning": "A hand holding a calligraphy brush, ready to write."
+  "meaning": "A tall pole with three horizontal bars, like a brush held upright and dipped in ink."
  },
  "r:交": {
   "meanings": [
    "crossed legs"
   ],
-  "meaning": "A lid on top of a pair of legs crossed in an X."
+  "meaning": "A lid on top of two legs that cross over each other, like someone sitting with crossed legs on a bench."
  },
  "r:売": {
   "meanings": [
    "vendor"
   ],
-  "meaning": "Samurai under a cover on stilts, a seller at his stall."
+  "meaning": "A cap over a short line and a pair of legs, like a vendor with a hat standing behind a market stall."
  },
  "k:校": {
   "meanings": [
    "school"
   ],
   "asked": "on",
-  "meaning": "A tree, a lid and an axe: school is where you chop and shape raw wood into something useful.",
-  "reading": "KOH (こう): the school bell goes 'ko!'."
+  "meaning": "A tree stands in the school yard, and a student sits under it with crossed legs, trying to learn the lesson. The bell rings, and other students pour out of the building and drop onto the grass in the shade of the same tree. Soon the whole lawn is filled with crossed legs listening to a teacher, and it has become a school.",
+  "reading": "A sports coach with a whistle jogs through the rows of crossed legs and yells at everyone. KOH (こう): the coach runs the school like a gym class."
  },
  "k:間": {
   "meanings": [
@@ -56,8 +56,8 @@
    "between"
   ],
   "asked": "on",
-  "meaning": "The sun shining through a gate: the gap between the doors.",
-  "reading": "CAN (かん): a CAN fits in the space between."
+  "meaning": "The sun peeks through the crack between two gate doors and lays a stripe of light on the floor. The gap is just wide enough for a small cat to slip through, and there is a space left on either side. That bright stripe of light is the interval between the gate doors, a space left open.",
+  "reading": "A dented tin can sits in the space and rattles with each draft. KAHN (かん): the tin can wobbles between the gates in that gap."
  },
  "k:話": {
   "meanings": [
@@ -65,16 +65,16 @@
    "story"
   ],
   "asked": "kun",
-  "meaning": "Speech and a tongue on the ground: the tongue wags and tells a story.",
-  "reading": "HAH-NAH (はな): 'ha, nah!' I talk nonstop."
+  "meaning": "A speech bubble pops out of a mouth, and a long tongue wags like a flag right behind it. The tongue keeps wagging until it has told a whole story to anybody who is nearby. It loves to talk, and the talk goes on for hours.",
+  "reading": "A wire coat hanger dangles from the tongue and swings back and forth as the story is told. HAH-NAH (はな): the hanger sways in time with the talk."
  },
  "k:電": {
   "meanings": [
    "electricity"
   ],
   "asked": "on",
-  "meaning": "Rain over a field with a twist: lightning bolts down from the storm.",
-  "reading": "DEN (でん): a DEN full of electric gadgets."
+  "meaning": "A thunderstorm drops rain on a field, and one fork of lightning splits the sky. The bolt strikes the field, and the soil fizzes and sparks with a wild glow. The whole field hums with electricity, and the lights crackle on in the barns.",
+  "reading": "A dentist with a mirror tests the field with a metal pick, and it zaps him. DEN (でん): the dentist jumps back from the electricity."
  },
  "k:語": {
   "meanings": [
@@ -82,8 +82,8 @@
    "language"
   ],
   "asked": "on",
-  "meaning": "Speech plus five and a mouth: five spoken words make a language.",
-  "reading": "GO (ご): GO ahead, say the word."
+  "meaning": "A speech bubble comes out of someone's mouth, and a stool stands in the middle of it. A whole crowd climbs on and off the stool and talks over each other in different words. Each speaker is using a new language, and every word they use is new to the listener.",
+  "reading": "A turkey gobbler stands on the stool and gobbles at them all. GO (ご): the gobbler is the one who knows every word of the language."
  },
  "k:聞": {
   "meanings": [
@@ -92,23 +92,23 @@
    "ask"
   ],
   "asked": "kun",
-  "meaning": "An ear at the gate: you listen at the door.",
-  "reading": "KEY (き): hear the click of the KEY in the lock."
+  "meaning": "Two gate doors swing open, and a giant ear is pressed against the gap. It listens to the garden on the other side, and it hears every creak, every cough, and every whisper. When a voice asks something, the ear lifts its head and says that it will hear and ask.",
+  "reading": "A big brass key hangs from the ear and jingles, and the gate lock turns. KEE (き): the key opens the gate so you can hear, listen, and ask."
  },
  "k:読": {
   "meanings": [
    "read"
   ],
   "asked": "kun",
-  "meaning": "Speech from a samurai on stilts under a cover: a scholar reading aloud.",
-  "reading": "YO (よ): 'yo!' read this."
+  "meaning": "A market vendor waves a thick book over his head and chants it out loud, line by line. The speech pours from his mouth and the crowd squeezes in to hear the next page. People pay a coin just to stay and read every word with him.",
+  "reading": "A mountain yodeler with a horn climbs onto his stall and joins in. YO (よ): the yodeler yells every line he has to read."
  },
  "k:書": {
   "meanings": [
    "write"
   ],
   "asked": "kun",
-  "meaning": "A brush and a sun: write your name in the morning light.",
-  "reading": "KAH (か): CARrying a pen to write."
+  "meaning": "A brush dips into black ink and carries a little sun on its tip. It sweeps across the paper, leaving bold black lines that dry in the sunlight. The brush moves slowly and carefully until the whole page is covered with the strokes of something you write.",
+  "reading": "A small red car rolls across the page with ink on its tires and leaves tracks. KAH (か): the car is how you write a fresh line down the paper."
  }
 }

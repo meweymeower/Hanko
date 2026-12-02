@@ -3,25 +3,25 @@
   "meanings": [
    "wine jar"
   ],
-  "meaning": "A tall jar with a narrow neck and a cross inside, like a pot of wine."
+  "meaning": "A fat clay jar with a pinched neck and a cross-shaped stamp on its belly, sealed up like a wine jar in a cellar."
  },
  "r:豆": {
   "meanings": [
    "beans"
   ],
-  "meaning": "A tall stand with a bowl on top and beans inside."
+  "meaning": "A little footed stand holding a lid-shaped bowl, and rattling inside it are round beans."
  },
  "r:黄": {
   "meanings": [
    "yellow"
   ],
-  "meaning": "A field of yellow with grass on top and legs below."
+  "meaning": "A glowing field of grass with a cross-shaped scarecrow standing in the middle, everything in it painted bright yellow."
  },
  "r:束": {
   "meanings": [
    "tied logs"
   ],
-  "meaning": "A tree with a ring tied around its trunk."
+  "meaning": "A single tree trunk with a rope cinched around its middle, so the cut ends look like tied logs."
  },
  "k:調": {
   "meanings": [
@@ -29,8 +29,8 @@
    "investigate"
   ],
   "asked": "on",
-  "meaning": "Speech and a mouth, soil and a frame: you tune the speech until the soil of the sound is just right.",
-  "reading": "CHOH (ちょう): choir tunes."
+  "meaning": "A tiny speech bubble drifts out of a doorway frame and lands on the ground, where a wide mouth is humming. The mouth holds one note until the ground trembles and the whole song sounds perfectly in tune. A detective hears it and starts to investigate where the music is coming from, tuning her ears as she goes.",
+  "reading": "She follows the humming and finds a giant bar of chocolate singing along. CHOH (ちょう): the chocolate keeps the note steady so she can tune the song and finish her investigation."
  },
  "k:進": {
   "meanings": [
@@ -38,8 +38,8 @@
    "progress"
   ],
   "asked": "on",
-  "meaning": "A road and a short-tailed bird: the bird advances down the road.",
-  "reading": "SHEEN (しん): a shin goes forward."
+  "meaning": "A short-tailed bird struts down the road with its chest puffed out, one step after another. The road slides backward under its feet like a treadmill, shoving the bird onward without effort. By sunset it has come so far that you can see it on the horizon, still managing to advance and make progress.",
+  "reading": "A padded shin guard is strapped to each of its skinny legs, so no pebble can stop it. SHIN (しん): the shin guards let the bird advance and make progress down that road."
  },
  "k:求": {
   "meanings": [
@@ -47,8 +47,8 @@
    "want"
   ],
   "asked": "on",
-  "meaning": "A line, water and a dot: you request a drop of water.",
-  "reading": "KYOO (きゅう): 'Cue!' you request."
+  "meaning": "A long line hangs over an empty bowl, and a water drop and a single dot keep falling toward it and missing. The thirsty line stretches out its neck and holds up a tin cup. It does nothing but request more drops, because it wants water badly.",
+  "reading": "Someone answers by tossing it a big ice cube, which clinks into the cup. KYOO (きゅう): the cube is the thing it requested, and now it has what it wants."
  },
  "k:配": {
   "meanings": [
@@ -56,16 +56,16 @@
    "spouse"
   ],
   "asked": "on",
-  "meaning": "A wine jar and a coiled self: you distribute the wine jar to yourself and others.",
-  "reading": "HIGH (はい): 'Hi!' you say as you distribute."
+  "meaning": "A wine jar sits in the middle of a party, and a coiled self wraps around it like a snake hugging a pillar. The coiled self tips the jar and pours a cup for every guest down the long table. Its only job tonight is to distribute the wine evenly, and it already has a spouse waiting at the end of the table with an empty glass.",
+  "reading": "A buzzing beehive hangs over the table, and the bees dive into the cups to steal sips. HAH-EE (はい): the hive wants its share, so the self has to distribute the wine to the bees too, and the spouse laughs."
  },
  "k:葉": {
   "meanings": [
    "leaf"
   ],
   "asked": "kun",
-  "meaning": "Grass over a mat and a tree: a leaf is the grass mat on a tree.",
-  "reading": "HAH (は): 'Ha!' says the leaf."
+  "meaning": "A patch of grass sits on a mat, and a tall tree stands right beside it. A gust of wind rips the mat loose and flings it into the branches. It sticks there and flaps in the breeze, one green leaf among thousands.",
+  "reading": "Under the tree, a rope hammock swings between two trunks, and a tired sleeper lies in it with a single leaf stuck to her forehead. HAH (は): the hammock is the only place the leaf will ever sit still."
  },
  "k:落": {
   "meanings": [
@@ -73,16 +73,16 @@
    "drop"
   ],
   "asked": "on",
-  "meaning": "Grass, a splash, a dragging foot and a mouth: the grass gets a splash as the mouth drops.",
-  "reading": "RAH-KOO (らく): 'Rock!' falls."
+  "meaning": "A tuft of grass grows at the edge of a cliff while a heel-mouth chews on it hungrily. A splash of water leaps up from the river below and soaks the crumbling rim. The edge gives way, and the heel-mouth, grass and all, begins to fall and drop toward the stream.",
+  "reading": "Halfway down, it smacks into a tennis racket someone holds out over the gorge. RAH-KOO (らく): the racket catches the fall, and the drop turns into a bounce."
  },
  "k:頭": {
   "meanings": [
    "head"
   ],
   "asked": "kun",
-  "meaning": "Beans on a page: a head is a bean-shaped page of thoughts.",
-  "reading": "AH-TAH-MAH (あたま): 'Ah, Tom, Ma!' your head hurts."
+  "meaning": "A pile of beans sits on top of a big page, and the page slides until it lands on somebody's shoulders. The beans pop together into a round shape with two eyes and a nose. Everyone points and agrees that the beans have formed a head.",
+  "reading": "A lion tamer cracks his whip and makes the bean head bow to the crowd. ah-TAH-mah (あたま): the tamer is proud of how well his bean head performs."
  },
  "k:横": {
   "meanings": [
@@ -90,8 +90,8 @@
    "horizontal"
   ],
   "asked": "on",
-  "meaning": "A tree and the yellow: a tree lying sideways in a yellow field.",
-  "reading": "OH (おう): 'Oh!' the tree lies sideways."
+  "meaning": "A tree topples over and lies across the ground, and a yellow fellow with a bright yellow beard sits down on its trunk. He pushes with his boots, and the tree rolls until it blocks the whole path. Now the trunk points sideways instead of up, and you have to step over it.",
+  "reading": "He plays a long black oboe while he sits there, and the sound rattles the trunk. OH (おう): the oboe note keeps the log lying sideways, wedged across the road."
  },
  "k:路": {
   "meanings": [
@@ -99,15 +99,15 @@
    "route"
   ],
   "asked": "on",
-  "meaning": "A foot, a dragging foot and a mouth: footsteps along a path, with a mouth giving directions.",
-  "reading": "ROH (ろ): 'Row!' down the path."
+  "meaning": "A foot kicks open a heel-mouth, and the mouth yawns wide enough to walk through, with a long path behind it. The foot steps inside and follows the path as it winds around the hills. It is the best path to travel, and a route you can trust.",
+  "reading": "A clanking tin robot marches along ahead and stamps the route flat for the foot. RO (ろ): the robot knows every turn of the path."
  },
  "k:速": {
   "meanings": [
    "fast"
   ],
   "asked": "on",
-  "meaning": "A road and a bundle of tree: a fast runner dashes down the road past the trees.",
-  "reading": "SOH-KOO (そく): 'So, quick!' he is fast."
+  "meaning": "A road runs straight out from a pile of tied logs, and the logs go rolling down it. They roll faster and faster until the road blurs. Nothing could keep up with them, because those logs are so fast.",
+  "reading": "A kid on a kick scooter with two wheels tries to race them down the hill. SOH-KOO (そく): the scooter is fast, but the logs are still faster."
  }
 }

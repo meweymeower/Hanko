@@ -3,31 +3,31 @@
   "meanings": [
    "horse"
   ],
-  "meaning": "A horse with its mane on top, four legs and a tail."
+  "meaning": "A horse stands in a muddy paddock with its mane flying, four thin legs and a swishing tail."
  },
  "r:尸": {
   "meanings": [
    "sprawl"
   ],
-  "meaning": "A body sprawled out lying flat."
+  "meaning": "A tired figure lies in a sprawl on the floor, one flat arm flung out under a heavy lid of a roof."
  },
  "r:介": {
   "meanings": [
    "between"
   ],
-  "meaning": "A roof over two strokes bracketing the middle, like a person squeezed between."
+  "meaning": "Two people squeeze toward each other until a small person is wedged between them, flattened under a hat-like roof, and the shape of that person's pinched stance is the radical between."
  },
  "r:史": {
   "meanings": [
    "chronicle"
   ],
-  "meaning": "A mouth box with a long hanging brush stroke through it and a sweeping tail."
+  "meaning": "A mouth box holds a long brush stroke that slices down through it and flicks out into a sweeping tail, the pen of a chronicle writer."
  },
  "r:僉": {
   "meanings": [
    "assembly"
   ],
-  "meaning": "A roof over two mouths over two people, a crowd gathered."
+  "meaning": "A gathered crowd stands under one big roof, mouths wide open in rows above many people, and this noisy assembly fills the whole hall."
  },
  "k:界": {
   "meanings": [
@@ -35,8 +35,8 @@
    "boundary"
   ],
   "asked": "on",
-  "meaning": "A field with a roof and stilts: the borders of the world.",
-  "reading": "KAI (かい): 'hi' to the world."
+  "meaning": "A farmer stands at the edge of his field with a person wedged between him and his neighbor, because the two keep shoving the fence line. Whoever stands between them gets squashed flat against the dirt. That squashed gap is the boundary, where one realm ends and the next begins.",
+  "reading": "A diamond kite on a string yanks the farmer's hat off: KAH-EE (かい), says the kite, flying right along the boundary of the realm and tugging its line across the field."
  },
  "k:重": {
   "meanings": [
@@ -44,16 +44,16 @@
    "important"
   ],
   "asked": "kun",
-  "meaning": "A pole, a sun and a village: carrying a heavy load home.",
-  "reading": "OH-MOH (おも): 'oh, moh!' that's heavy."
+  "meaning": "A man in a hatted cross costume tries to carry a whole village on his back, and the houses creak and sag onto his shoulders. His knees buckle and his face goes purple as chimneys poke his ears. Nothing has ever felt so heavy, and dropping the village would be the most important mistake of his life.",
+  "reading": "He grunts a tired EH (え) and the whole thing tips: eh, this heavy village is too important to drop, so he heaves it up again."
  },
  "k:売": {
   "meanings": [
    "sell"
   ],
   "asked": "kun",
-  "meaning": "A samurai with a cover on stilts: selling to the lord.",
-  "reading": "OO (う): 'oo!' what a sell."
+  "meaning": "A samurai sets up a stall with a cover pulled over it and bolts a pair of stilts under the legs to attract customers. He towers over the market, shouting prices at the crowd and waving his katana. Every passerby hands over a coin, and the samurai on stilts is selling everything he owns.",
+  "reading": "He tunes an ukulele for the crowd and strums OO (う): the ukulele plays while he tries to sell off the last of his goods, because music helps him sell."
  },
  "k:物": {
   "meanings": [
@@ -61,8 +61,8 @@
    "object"
   ],
   "asked": "kun",
-  "meaning": "A cow under streamers and a wrap: wrapped things on the cow.",
-  "reading": "MOH-NOH (もの): 'more, no' things."
+  "meaning": "A cow wanders through a fair where long streamers flap from every pole. She gets tangled, and the streamers carry off hats, baskets and a whole table, dragging each one behind her. By sundown the cow is trailing a heap of random things, and every strange object in the fair is hers.",
+  "reading": "She lets out a long MOH-NOH (もの), a moan and a no: she moans no at anyone who tries to take a single thing back, and the pile of objects grows."
  },
  "k:使": {
   "meanings": [
@@ -71,16 +71,16 @@
    "envoy"
   ],
   "asked": "kun",
-  "meaning": "A person, a slash and a mouth: use someone's words as a messenger.",
-  "reading": "TSOO-KAH (つか): 'two cars' to use."
+  "meaning": "A leaning person bows low, a thick chronicle clamped under one arm, and hurries up a hill path. The lord at the gate has no need of a scribe, only a runner, so he hires the leaning person on the spot and sends them off with the book. Now that person is employed as the lord's messenger.",
+  "reading": "The messenger yells TSOO-KAH (つか) while sprinting, like a sneeze cut short by wind: the lord will employ any messenger who delivers the chronicle in two minutes flat."
  },
  "k:送": {
   "meanings": [
    "send"
   ],
   "asked": "kun",
-  "meaning": "A road, twin flags and a big thing: send a big package down the road.",
-  "reading": "OH-KOO (おく): 'okay', I'll send it."
+  "meaning": "A road stretches under a wide sky, and on it a big figure balances a parcel on two legs, a line of rope tied across the middle. The figure kicks the parcel down the road, mailbox after mailbox, until it rolls to the far end. Giving a parcel that push is how you send it.",
+  "reading": "The parcel smacks into a huge oak and acorns rain down: OH-KOO (おく), the oak, catches the parcel and holds it up, ready to send it on."
  },
  "k:試": {
   "meanings": [
@@ -88,8 +88,8 @@
    "try"
   ],
   "asked": "on",
-  "meaning": "Speech, a girder and a stake: test your words against the stake.",
-  "reading": "SHE (し): 'she' tries the test."
+  "meaning": "A person speaks to a stake planted in a rusty girder and says, bet you cannot hold up this bridge. The stake wobbles, the girder rattles and the whole thing creaks under a thunder of speech. The speaker laughs and tells the stake to try again, because every test starts with one more try.",
+  "reading": "A fluffy woolly sheep bleats SHEE (し) beside the bridge: the sheep tries the girder first and passes the test, so the stake can try as well."
  },
  "k:験": {
   "meanings": [
@@ -97,8 +97,8 @@
    "test"
   ],
   "asked": "on",
-  "meaning": "A horse, a mouth, a person and a roof: a horse tested by a rider.",
-  "reading": "KEN (けん): KEN tests the horse."
+  "meaning": "A horse is led into an assembly hall, where a crowd of examiners sits with clipboards in a circle. The horse must count hay bales in front of them, stamping out the number with a hoof as the hall rings with applause. Each stamp is a chance to prove the verification, and passing means the horse has taken the test.",
+  "reading": "Outside, the horse trots straight into a dog kennel and gets KEN (けん) stuck on the doorframe: the kennel is where the horse sulks after the verification test."
  },
  "k:屋": {
   "meanings": [
@@ -106,7 +106,7 @@
    "dealer"
   ],
   "asked": "kun",
-  "meaning": "A sprawled body under a roof, arriving at the ground: a shop where you settle.",
-  "reading": "YAH (や): 'yeah!' this is the shop."
+  "meaning": "A lazy shopkeeper lies in a sprawl on the floor and wakes to find the day has arrived: customers pour in, but the whole building is one roof stretched over a single counter. He sells noodles from under that roof, and the dealer behind the counter is proud of his little shop. Nothing but a roof and a sprawl is all the sign he needs.",
+  "reading": "A wooden yardstick hangs from the rafters and the dealer measures every customer with it: YAH (や), the yardstick, says the roof is exactly the right size for this dealer."
  }
 }

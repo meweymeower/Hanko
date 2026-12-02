@@ -3,13 +3,13 @@
   "meanings": [
    "reaching"
   ],
-  "meaning": "A slash with a claw gripping the end of it: an arm reaching out to catch hold of a distant stick."
+  "meaning": "A hand stretches out from behind a leaning figure, fingers almost touching its back, a long arm reaching for something just out of grasp."
  },
  "r:害": {
   "meanings": [
    "thorn roof"
   ],
-  "meaning": "A canopy over a spiked bar and a mouth, like a roof with thorns above a mouth."
+  "meaning": "A pointed roof bristling with sharp thorns, so that any bird landing on top of this thorn roof yelps and flies away at once."
  },
  "k:費": {
   "meanings": [
@@ -17,8 +17,8 @@
    "spend"
   ],
   "asked": "on",
-  "meaning": "A pole, a shell, an eye and legs, with a bow: a bow shoots your shells away, an expense.",
-  "reading": "HEE (ひ): 'hee, hee, there goes my money' as you spend."
+  "meaning": "A shopper strings a bow on a fiddle and sells it for a handful of shells at the market stall. Then she buys a second bow, and a third, until her bag of shells runs thin. By evening she stares at the empty bag and wonders how she could spend so much, and the expense is more than she planned.",
+  "reading": "A shoe with a high heel clatters away from the stall, and the shopper chases it. HEE (ひ): the heel was the final expense, and she did not even want it."
  },
  "k:観": {
   "meanings": [
@@ -26,8 +26,8 @@
    "appearance"
   ],
   "asked": "on",
-  "meaning": "A looker with a bird and an arrow: a looker watching a bird fly by gets an outlook.",
-  "reading": "KAHN (かん): a KAHN can of soda to watch the outlook."
+  "meaning": "A claw hooks a looker by the collar and pulls him up onto a high hill, where the whole valley opens out below. He looks left, then right, and his mood changes with the view. From up there, the outlook of the whole land seems brighter than its appearance from the road.",
+  "reading": "A battered tin can sits on the hilltop, holding a rolled-up map of the valley. KAHN (かん): the tin can clanks against the rock, and the outlook looks clearer once the map is open."
  },
  "k:値": {
   "meanings": [
@@ -35,8 +35,8 @@
    "value"
   ],
   "asked": "on",
-  "meaning": "A leaning person, a cross, an eye, a pole and a line: a person eyeing a cross price tag on a pole.",
-  "reading": "CHEE (ち): CHEESE has a high price."
+  "meaning": "A leaning person hangs a plumb line from the market stall to measure how much a vase is really worth. The line swings, the crowd holds its breath, and the vase wobbles on its stand. Then the seller shouts a number, and that is the price everybody remembers.",
+  "reading": "A wedge of cheese sits on the scale beside the vase, tipping it down. CHEE (ち): the cheese is heavy, so it sets the price and helps decide the value."
  },
  "k:寝": {
   "meanings": [
@@ -44,8 +44,8 @@
    "lie down"
   ],
   "asked": "on",
-  "meaning": "A comb and a claw under a cover in a canopy next to a bed: you comb, then crawl under the cover in bed to sleep.",
-  "reading": "SHEEN (しん): your bed is a SHEEN of silk to sleep on."
+  "meaning": "A bed sits under a cozy canopy, and a sleepy traveler runs a comb through her tangled hair before she tumbles in. A giant claw reaches from the ceiling to tuck the blanket around her chin. She lies down, sighs, and begins to sleep.",
+  "reading": "A padded shin guard hangs on the bedpost, since she kicks in her dreams. SHIN (しん): the shin guard protects her while she sleeps, and no one can lie down so safely."
  },
  "k:吸": {
   "meanings": [
@@ -53,8 +53,8 @@
    "suck"
   ],
   "asked": "on",
-  "meaning": "A mouth with a slash reaching out: your mouth reaches to suck in air.",
-  "reading": "KYOO (きゅう): a cue 'KYOO' as you inhale."
+  "meaning": "A wide mouth opens, and a long arm stretches out reaching for a puddle of lemonade on the table. The mouth draws in a huge breath, pulling the whole drink up into itself with a loud slurp. The drink vanishes, and you hear the mouth inhale again.",
+  "reading": "A big ice cube floats in the puddle and clinks against the glass. KYOO (きゅう): the cube is the last thing to suck up, and it crunches loudly as the mouth tries to inhale it."
  },
  "k:現": {
   "meanings": [
@@ -62,16 +62,16 @@
    "actual"
   ],
   "asked": "on",
-  "meaning": "A king and a looker: the king's looker looks at the present, the actual thing.",
-  "reading": "GEN (げん): GEN is actually here."
+  "meaning": "A king strolls out in his best robes, and a looker with a spyglass peers at the royal crown with his eyes wide. The crown glitters, and the looker gasps that the ruler is truly present. This is the actual king, not a painting.",
+  "reading": "A rumbling generator hums behind the throne, lighting up the crown. GEN (げん): the generator proves the king is present, and he stays in the actual room."
  },
  "k:演": {
   "meanings": [
    "performance"
   ],
   "asked": "on",
-  "meaning": "Splash, a field, legs and a canopy: a stage floods with a splash for the performance.",
-  "reading": "EN (えん): the show ends and the performer says 'END'."
+  "meaning": "A splash of water soaks the stage where a canopy stretches over an open field of tapping dancers. Costumes fly, music swells, and the audience claps on the grass. The performance gets wilder every minute, and the dancers keep going through the rain.",
+  "reading": "A giant envelope drops onto the stage, and a letter pops out with a sharp bow. EN (えん): the envelope holds the ticket to the performance, and everyone leans in to see it."
  },
  "k:職": {
   "meanings": [
@@ -79,8 +79,8 @@
    "post"
   ],
   "asked": "on",
-  "meaning": "A chime, an ear, a sun, a standing figure with a weapon: you hear the chime and stand ready at your employment post.",
-  "reading": "SHOH-koo (しょく): SHOCK-oh! you got a job."
+  "meaning": "A tall applicant with big ears carries a chime in one hand and a halberd in the other, ready to interview at the castle gate. The ear twitches at every sound, the chime rings, and the halberd gleams in the sun. The guard looks him over and says he has the employment, and the post is his.",
+  "reading": "A glass showcase displays his medals at the castle gate. SHOH-KOO (しょく): the showcase shows why he deserves the employment and the post."
  },
  "k:割": {
   "meanings": [
@@ -88,8 +88,8 @@
    "proportion"
   ],
   "asked": "on",
-  "meaning": "A canopy over a lid, a mouth and a knife: a knife divides the roof in proportion.",
-  "reading": "KAH-tsu (かつ): a KAT-soo cutlet gets divided."
+  "meaning": "A thorn roof juts over the kitchen where a cook raises a knife over a giant cake. She slices it again and again, carefully, in equal slices so that nobody complains. The thorns above keep greedy fingers away, and she can divide it fairly.",
+  "reading": "A sleepy cat sits beside the cake, watching each cut. KAH-TSOO (かつ): the cat purrs at the divide, hoping that its proportion will be the biggest."
  },
  "k:優": {
   "meanings": [
@@ -98,7 +98,7 @@
    "gentleness"
   ],
   "asked": "on",
-  "meaning": "A leaning person with a line, a heart, a pearl, a cover and a dragging foot: a tender person has a heart of pearl and excels.",
-  "reading": "YOO (ゆう): YOU excel."
+  "meaning": "A leaning person with a long nose and a big heart crosses the yard on a dragging foot, so slowly that nothing is frightened, to lift a fallen chick back into its nest. The person hums a soft song the whole way. Such tenderness cannot be faked, and it makes the person excel at kindness.",
+  "reading": "A white unicorn watches from the fence, and its horn glows warm as the chick settles. YOO (ゆう): the unicorn's gentleness matches the stranger's tenderness, and together they excel."
  }
 }

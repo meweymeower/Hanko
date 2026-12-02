@@ -3,63 +3,63 @@
   "meanings": [
    "legs"
   ],
-  "meaning": "Two legs spreading apart, like a wobbly table."
+  "meaning": "Two legs standing apart like an upside-down V, the left one leaning left and the right one leaning right."
  },
  "r:｜": {
   "meanings": [
    "pole"
   ],
-  "meaning": "One tall vertical pole, like a flagpole."
+  "meaning": "A single tall pole planted in the ground, as straight as a flagpole with no flag."
  },
  "r:山": {
   "meanings": [
    "mountain"
   ],
-  "meaning": "Three peaks standing on flat ground: a mountain."
+  "meaning": "Three jagged peaks in a row, a tall one in the middle and a smaller one on each side, make a mountain."
  },
  "r:女": {
   "meanings": [
    "woman"
   ],
-  "meaning": "A woman kneeling with her arms crossed in front."
+  "meaning": "A woman kneeling with her arms crossed in front of her and her legs folded neatly underneath."
  },
  "r:川": {
   "meanings": [
    "river"
   ],
-  "meaning": "Three lines flowing downward: a river."
+  "meaning": "Three wavy lines flowing side by side down the page, each one a current of the same river."
  },
  "r:日": {
   "meanings": [
    "sun"
   ],
-  "meaning": "A window with a bar across it, where the sun shines in."
+  "meaning": "A bright sun in a square window, with one line across the middle where the curtain rod sits."
  },
  "r:木": {
   "meanings": [
    "tree"
   ],
-  "meaning": "Trunk, branches and roots: a tree."
+  "meaning": "A tree with a straight trunk, two branches stretching out sideways, and roots splaying out below."
  },
  "r:口": {
   "meanings": [
    "mouth"
   ],
-  "meaning": "An open mouth, a plain square hole."
+  "meaning": "A wide open mouth drawn as a square box, ready to shout or to swallow something whole."
  },
  "r:七": {
   "meanings": [
    "bent cross"
   ],
-  "meaning": "A horizontal stroke crossed by a vertical stroke that bends to the right at its foot."
+  "meaning": "A bent cross: a long upright stroke with a crossbar that sags and hooks at its right end."
  },
  "k:八": {
   "meanings": [
    "eight"
   ],
   "asked": "on",
-  "meaning": "The legs radical: eight is a number that spreads out wide.",
-  "reading": "HATCH (はち) eight eggs at once."
+  "meaning": "A bathtub-sized spider hides under a bed with only its legs poking out, four on the left and four on the right, spread like an open fan. A nervous sleeper counts the legs one by one as they twitch and gets all the way to eight.",
+  "reading": "A hatchling pokes out of its shell beside the spider and stares up at the legs. HAH-CHEE (はち): the hatchling chirps once for each leg and stops at eight."
  },
  "k:下": {
   "meanings": [
@@ -67,24 +67,24 @@
    "below"
   ],
   "asked": "on",
-  "meaning": "The signpost hangs below the line, pointing down.",
-  "reading": "KA-BOOM (か): something falls down."
+  "meaning": "A signpost dangles from a long line of rope, its arm pointing at the ground. The rope snaps, and the signpost drops from the line and thumps into the grass below. It is the sound of something going down.",
+  "reading": "A small red car rolls down the hill and swerves around the fallen signpost. KAH (か): the car coasts to the bottom and parks below, where everything that goes down ends up."
  },
  "k:七": {
   "meanings": [
    "seven"
   ],
   "asked": "on",
-  "meaning": "A crossbar with a bent hook, like the number 7.",
-  "reading": "SHE CHEATS (しち) at the game of sevens."
+  "meaning": "A bent cross stands in a vegetable garden as a crooked scarecrow, its crossbar drooping on one side. Seven crows land on the bent bar one after another, and none of them dares to leave. Count the crows hanging on that cross: seven.",
+  "reading": "A brown shiitake mushroom pops up at the foot of the cross, and the crows start to peck at it. SHEE-CHEE (しち): the shiitake is so tasty that it keeps all seven crows coming back."
  },
  "k:山": {
   "meanings": [
    "mountain"
   ],
   "asked": "kun",
-  "meaning": "Three peaks on the ground: a mountain.",
-  "reading": "A YAK named YAMA (やま) lives on the mountain."
+  "meaning": "Three snowy peaks rise out of a flat plain, the tallest in the middle and a smaller one on each side. A tiny climber waves from the very top, and clouds wrap around the peaks like a scarf. All that rock and snow together is a mountain.",
+  "reading": "A yak mama and her calf huff and puff up the slope to reach the climber at the top. YAH-mah (やま): the yak mama would climb any mountain for her calf."
  },
  "k:女": {
   "meanings": [
@@ -92,8 +92,8 @@
    "female"
   ],
   "asked": "kun",
-  "meaning": "A kneeling woman with crossed arms.",
-  "reading": "A woman who OWNS A boat: 'own-na' (おんな)."
+  "meaning": "A woman kneels on a straw mat with her arms crossed in front of her and her legs folded underneath, calmly watching a kettle. A cat steps into the crook of her arms, and she does not move for an hour. Only a patient woman can sit that still.",
+  "reading": "The sign above the tea shop says OWNER, and the woman with the cat is standing under it. ON-nah (おんな): the owner is the woman who never spills a drop."
  },
  "k:川": {
   "meanings": [
@@ -101,8 +101,8 @@
    "stream"
   ],
   "asked": "kun",
-  "meaning": "Three lines of flowing water: a river.",
-  "reading": "A COW WAH-ters (かわ) at the river."
+  "meaning": "Three streams of water rush side by side through a green valley, curving around the rocks. A duck rides the middle current with her ducklings in a row behind her. Many streams flowing together like that make a river.",
+  "reading": "A spotted dairy cow wades into the river to cool off and sends a wave over the duck. KAH-WAH (かわ): the cow splashes the whole river and the water comes back at her."
  },
  "k:日": {
   "meanings": [
@@ -110,8 +110,8 @@
    "sun"
   ],
   "asked": "on",
-  "meaning": "The sun in its window: one sunny day.",
-  "reading": "A NICHE (にち) in the wall holds today's sun."
+  "meaning": "A square window hangs in the sky with a bright sun showing through it and one line across the middle where a curtain rod sits. Every morning a rooster pulls the curtain open and the sun floods the farmyard. That is how a whole new day begins.",
+  "reading": "A shiny nickel is pinned to the rooster's cap, and it glints in the sun. NEE-CHEE (にち): the rooster earns a nickel for every day he wakes the farm."
  },
  "k:本": {
   "meanings": [
@@ -119,8 +119,8 @@
    "origin"
   ],
   "asked": "on",
-  "meaning": "A tree with a line marking its root: the origin. Books come from trees.",
-  "reading": "'HON' (ほん), could you pass me the book?"
+  "meaning": "A tree stands in a forest with a line scratched across its trunk near the bottom, where the roots begin. A paper-maker slices along the line, carries the wood home, and turns it into pages. That bundle of pages from the base of the tree is a book.",
+  "reading": "The paper-maker blows a loud brass horn every time a new book is bound. HON (ほん): the horn announces another book that began at the tree."
  },
  "k:中": {
   "meanings": [
@@ -128,7 +128,7 @@
    "inside"
   ],
   "asked": "on",
-  "meaning": "A pole straight through a box: right in the middle.",
-  "reading": "CHEW (ちゅう) the middle of the apple first."
+  "meaning": "A mouth the size of a doorway opens wide, and a tall pole stands up inside it, straight through the center. A tiny mouse climbs the pole and clings in the exact middle, with the mouth all around it. Whatever sits in the middle is inside.",
+  "reading": "A puffing choo-choo train rolls into the mouth and circles the pole. CHOO (ちゅう): the choo-choo stops in the middle, and the whole train is inside."
  }
 }

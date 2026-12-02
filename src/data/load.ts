@@ -1,4 +1,4 @@
-import { readFileSync, readdirSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import type { BuildInput } from './build';
 import type { LevelPlan, MnemonicFile, SourceKanji, SourceVocab } from '../types';
@@ -19,5 +19,6 @@ export function loadContent(root: string): BuildInput {
     plan: readJson<LevelPlan[]>(join(dir, 'levels.json')),
     mnemonics,
     excludeVocab: readJson<string[]>(join(dir, 'vocab-exclude.json')),
+    components: existsSync(join(dir, 'components.json')) ? readJson<Record<string, string[]>>(join(dir, 'components.json')) : {},
   };
 }

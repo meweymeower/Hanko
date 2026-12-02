@@ -2,7 +2,13 @@ import type {
   Kanji, LevelData, LevelPlan, MnemonicFile, Radical, SourceKanji, SourceVocab, Vocab,
 } from '../types';
 
-export const VOCAB_PER_LEVEL = 12;
+/** Target/cap of vocabulary words per new kanji in a level (cap = this x kanji in the level). */
+export const VOCAB_PER_KANJI = 3;
+/**
+ * The original fixed per-level cap. The first selection pass still runs with it so that every word
+ * picked before the per-kanji cap existed stays in the same level (saved progress is keyed by id).
+ */
+export const LEGACY_VOCAB_PER_LEVEL = 12;
 const CJK = /[一-鿿]/g;
 
 export interface BuildInput {
@@ -13,6 +19,8 @@ export interface BuildInput {
   mnemonics: Record<number, MnemonicFile>;
   /** Words never to pick (editorial blocklist). */
   excludeVocab?: string[];
+  /** Curated component glyphs per kanji char; replaces the source `components` for radicals and `requires`. */
+  components?: Record<string, string[]>;
 }
 
 /**
@@ -20,7 +28,7 @@ export interface BuildInput {
  * Missing authored text is left empty on purpose; `validateLevels` reports it.
  * Throws only when the plan itself is unusable (unknown or repeated kanji).
  */
-export function buildLevels({ kanji: source, vocab: sourceVocab, plan, mnemonics, excludeVocab = [] }: BuildInput): LevelData[] {
+export function buildLevels({ kanji: source, vocab: sourceVocab, plan, mnemonics, excludeVocab = [], components: overrides = {} }: BuildInput): LevelData[] {
   const src = new Map(source.map((k) => [k.char, k]));
   const kanjiLevel = new Map<string, number>();
   for (const p of plan) {
@@ -42,7 +50,8 @@ export function buildLevels({ kanji: source, vocab: sourceVocab, plan, mnemonics
 
     for (const ch of p.kanji) {
       const s = src.get(ch)!;
-      for (const comp of s.components) {
+      const comps = Object.hasOwn(overrides, ch) ? overrides[ch] : s.components;
+      for (const comp of comps) {
         if (seenRadicals.has(comp)) continue;
         seenRadicals.add(comp);
         const a = authored[`r:${comp}`] ?? {};
@@ -55,7 +64,7 @@ export function buildLevels({ kanji: source, vocab: sourceVocab, plan, mnemonics
       kanji.push({
         id: `k:${ch}`, type: 'kanji', level: p.level, char: ch, jlpt: s.jlpt,
         meanings: a.meanings ?? s.meanings.slice(0, 1),
-        requires: s.components.map((c) => `r:${c}`),
+        requires: comps.map((c) => `r:${c}`),
         readings: { on: s.on, kun: s.kun },
         asked: a.asked ?? (s.on.length > 0 ? 'on' : 'kun'),
         mnemonic: { meaning: a.meaning ?? '', reading: a.reading ?? '' },
@@ -82,9 +91,26 @@ export function buildLevels({ kanji: source, vocab: sourceVocab, plan, mnemonics
       const v = candidates.find((c) => c.word.includes(ch) && !chosen.includes(c));
       if (v) chosen.push(v);
     }
+    const cap = VOCAB_PER_KANJI * p.kanji.length;
     for (const v of candidates) {
-      if (chosen.length >= VOCAB_PER_LEVEL) break;
+      if (chosen.length >= Math.min(LEGACY_VOCAB_PER_LEVEL, cap)) break;
       if (!chosen.includes(v)) chosen.push(v);
+    }
+    // Extension: add words (never removing any picked above), always serving the new kanji
+    // that currently has the fewest chosen words.
+    const count = new Map(p.kanji.map((ch) => [ch, chosen.filter((v) => v.word.includes(ch)).length]));
+    while (chosen.length < cap) {
+      let pick: SourceVocab | undefined;
+      let best = Infinity;
+      for (const ch of p.kanji) {
+        const n = count.get(ch)!;
+        if (n >= best) continue;
+        const v = candidates.find((c) => c.word.includes(ch) && !chosen.includes(c));
+        if (v) { best = n; pick = v; }
+      }
+      if (!pick) break;
+      chosen.push(pick);
+      for (const ch of p.kanji) if (pick.word.includes(ch)) count.set(ch, count.get(ch)! + 1);
     }
     const vocab: Vocab[] = chosen.map((v) => {
       usedVocab.add(v.word);

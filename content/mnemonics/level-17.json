@@ -1,0 +1,16 @@
+{
+  "r:至": { "meanings": ["arrive"], "meaning": "An arrow that has landed in the ground: arrived." },
+  "r:巾": { "meanings": ["cloth"], "meaning": "A strip of cloth hanging from a rod." },
+  "r:マ": { "meanings": ["kink"], "meaning": "A pole with a sharp kink in the top." },
+  "r:里": { "meanings": ["village"], "meaning": "A field over the ground: a village where people farm." },
+
+  "k:店": { "meanings": ["shop", "store"], "asked": "kun", "meaning": "A shelter with a mouth under a signpost: the shop's stall.", "reading": "MEE-SEH (みせ): 'me, say!' at the shop." },
+  "k:夜": { "meanings": ["night"], "asked": "kun", "meaning": "A person, a lid and an evening: when the evening has gone to bed, it's night.", "reading": "YOH-RUH (よる): 'yo, rule!' the night rules." },
+  "k:室": { "meanings": ["room"], "asked": "on", "meaning": "A canopy over ground where something has arrived: the room you've arrived in.", "reading": "SHEETS (しつ): SHEETS in the room." },
+  "k:歩": { "meanings": ["walk"], "asked": "kun", "meaning": "A stop sign over little steps: walk, stop, walk.", "reading": "AH-RUH-KOO (ある): 'a rock!' while I walk." },
+  "k:茶": { "meanings": ["tea"], "asked": "on", "meaning": "Grass, a roof and a tree: tea leaves picked under the sky.", "reading": "CHA (ちゃ): 'cha' — tea!" },
+  "k:妹": { "meanings": ["younger sister"], "asked": "kun", "meaning": "A woman beside a tree that hasn't grown yet: the younger sister.", "reading": "EE-MOH-OH-TOH (いもうと): 'ee, mo, oh, toe' little sis." },
+  "k:姉": { "meanings": ["older sister"], "asked": "kun", "meaning": "A woman beside a cloth market: big sis does the shopping.", "reading": "AH-NEH (あね): 'ah, neigh!' sis rides a horse." },
+  "k:通": { "meanings": ["pass through", "traffic", "commute"], "asked": "on", "meaning": "A road, a bucket and a kink: pass through the route.", "reading": "TSOO (つう): 'two' go through." },
+  "k:理": { "meanings": ["reason", "logic"], "asked": "on", "meaning": "A king in a village: the king's reasons make the rules.", "reading": "REE (り): 'ree-son' is reason." }
+}

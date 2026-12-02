@@ -1,0 +1,16 @@
+{
+  "r:已": { "meanings": ["coiled self"], "meaning": "A small curled figure hugging itself." },
+  "r:疒": { "meanings": ["sickbed"], "meaning": "A person lying sick in bed under a shelter." },
+  "r:欠": { "meanings": ["yawn"], "meaning": "A person with an open mouth, yawning wide." },
+  "r:羽": { "meanings": ["wings"], "meaning": "A pair of wings, each with feathers." },
+
+  "k:起": { "meanings": ["wake up", "get up", "rouse"], "asked": "kun", "meaning": "A runner on the ground, coiled up: the sleeper uncoils and gets up.", "reading": "OH (お): 'oh!' time to wake up." },
+  "k:病": { "meanings": ["sick", "ill"], "asked": "on", "meaning": "A sickbed with a person under a frame: illness.", "reading": "BYOH (びょう): 'be-yo!' I'm sick." },
+  "k:親": { "meanings": ["parent", "relative"], "asked": "kun", "meaning": "Standing, a needle and a tree, with the looker: a parent watching from the tree.", "reading": "OH-YAH (おや): 'oh, yeah' parents say." },
+  "k:歌": { "meanings": ["song", "sing"], "asked": "kun", "meaning": "A yawning mouth and a hook: singing with your mouth wide open.", "reading": "OO-TAH (うた): 'ooh, tah!' what a song." },
+  "k:習": { "meanings": ["learn"], "asked": "kun", "meaning": "Wings over a white spot: learning to fly, step by step.", "reading": "NAH-RAH (なら): 'narrow', learn the narrow path." },
+  "k:飲": { "meanings": ["drink"], "asked": "kun", "meaning": "A meal and a yawn: drinking with an open mouth.", "reading": "NOH (の): 'no, more' drink." },
+  "k:漢": { "meanings": ["Chinese", "Han"], "asked": "on", "meaning": "Splashes of water, grass and a mouth: the Han river and its people.", "reading": "KAHN (かん): 'can' you read the Chinese?" },
+  "k:意": { "meanings": ["idea", "meaning", "mind"], "asked": "on", "meaning": "A sound over a heart: the sound in your heart is an idea.", "reading": "EE (い): 'ee!' an idea." },
+  "k:別": { "meanings": ["separate", "different"], "asked": "on", "meaning": "A mouth, power and a knife: cut it apart.", "reading": "BEH-TSOO (べつ): 'bet sue', it's different." }
+}

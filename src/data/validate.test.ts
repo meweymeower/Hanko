@@ -6,7 +6,7 @@ const radical = (char: string, level = 1, over: Partial<Radical> = {}): Radical 
   id: `r:${char}`, type: 'radical', level, char, meanings: ['thing'], requires: [], mnemonic: { meaning: 'm' }, ...over,
 });
 const kanji = (char: string, level = 1, requires: string[] = ['r:a'], over: Partial<Kanji> = {}): Kanji => ({
-  id: `k:${char}`, type: 'kanji', level, char, jlpt: 5, meanings: ['m'], requires,
+  id: `k:${char}`, type: 'kanji', level, char, jlpt: 5, meanings: [`m-${char}`], requires,
   readings: { on: ['あ'], kun: [] }, asked: 'on', mnemonic: { meaning: 'm', reading: 'r' }, ...over,
 });
 const vocab = (word: string, level = 1, requires: string[] = ['k:日'], over: Partial<Vocab> = {}): Vocab => ({
@@ -23,6 +23,13 @@ describe('validateLevels', () => {
     expect(validateLevels(good())).toEqual([]);
   });
 
+  it('fails when two kanji share a primary meaning (alternatives may overlap)', () => {
+    const d = good();
+    d[1].kanji[0].meanings = ['M-日 ', 'other'];
+    expect(validateLevels(d).join('\n')).toMatch(/share the primary meaning/);
+    d[1].kanji[0].meanings = ['other', 'm-日'];
+    expect(validateLevels(d)).toEqual([]);
+  });
   it('fails when a vocab word uses a kanji taught in a later level', () => {
     const l = good();
     l[0].vocab.push(vocab('月', 1, ['k:月']));

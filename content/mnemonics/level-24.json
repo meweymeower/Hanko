@@ -1,9 +1,27 @@
 {
- "r:矛": {
+ "r:羊": {
   "meanings": [
-   "spear"
+   "sheep"
   ],
-  "meaning": "A spear with a long shaft and a hooked blade."
+  "meaning": "A sheep's head with two curled horns and a thick neck."
+ },
+ "r:主": {
+  "meanings": [
+   "candle"
+  ],
+  "meaning": "A dot flame sitting on a short stand, like a candle."
+ },
+ "r:重": {
+  "meanings": [
+   "sack"
+  ],
+  "meaning": "A heavy bundle: a flat lid, a field-like body, and a base line."
+ },
+ "r:予": {
+  "meanings": [
+   "shuttle"
+  ],
+  "meaning": "A kink on top of a vertical line with a hook, like a weaver's shuttle."
  },
  "k:特": {
   "meanings": [

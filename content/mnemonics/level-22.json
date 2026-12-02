@@ -5,18 +5,6 @@
   ],
   "meaning": "A kneeling figure stamping a seal."
  },
- "r:羊": {
-  "meanings": [
-   "sheep"
-  ],
-  "meaning": "A sheep's head with two curled horns and a thick neck."
- },
- "r:耒": {
-  "meanings": [
-   "plow"
-  ],
-  "meaning": "A wooden plow with a handle and prongs."
- },
  "r:⻖": {
   "meanings": [
    "mound"
@@ -28,6 +16,12 @@
    "short-tailed bird"
   ],
   "meaning": "A small bird with a stubby tail, perched on a branch."
+ },
+ "r:元": {
+  "meanings": [
+   "start"
+  ],
+  "meaning": "Two lines on stilts: where every race starts."
  },
  "k:服": {
   "meanings": [
@@ -85,8 +79,7 @@
  "k:運": {
   "meanings": [
    "carry",
-   "luck",
-   "transport"
+   "luck"
   ],
   "asked": "on",
   "meaning": "A road and a cart under a cover: luck carried by the cart.",

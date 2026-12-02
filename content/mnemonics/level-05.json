@@ -23,23 +23,11 @@
   ],
   "meaning": "A tall shield with a crossbar to hold it."
  },
- "r:并": {
-  "meanings": [
-   "twins"
-  ],
-  "meaning": "Two matching flags standing side by side on one base."
- },
  "r:母": {
   "meanings": [
    "mom"
   ],
   "meaning": "A woman holding two little ones close, one in each arm."
- },
- "r:毋": {
-  "meanings": [
-   "barrier"
-  ],
-  "meaning": "A gate with a bar through it: do not pass."
  },
  "r:又": {
   "meanings": [
@@ -52,6 +40,18 @@
    "axe"
   ],
   "meaning": "Two hands holding an axe, raised to chop."
+ },
+ "r:匕": {
+  "meanings": [
+   "spoon"
+  ],
+  "meaning": "A small spoon with a short handle."
+ },
+ "r:ノ": {
+  "meanings": [
+   "slash"
+  ],
+  "meaning": "One quick slash, like a sword cut from top right."
  },
  "k:今": {
   "meanings": [

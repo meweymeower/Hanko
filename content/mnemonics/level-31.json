@@ -5,6 +5,18 @@
   ],
   "meaning": "A lid over a hook-shaped hiding place, like a grave covered up with a lid."
  },
+ "r:寸": {
+  "meanings": [
+   "inch"
+  ],
+  "meaning": "A hand with a tiny mark showing exactly one inch."
+ },
+ "r:且": {
+  "meanings": [
+   "stacked tray"
+  ],
+  "meaning": "A box-like stack with two shelves and a base line."
+ },
  "k:両": {
   "meanings": [
    "both",
@@ -86,8 +98,8 @@
  },
  "k:由": {
   "meanings": [
-   "origin",
-   "cause"
+   "wherefore",
+   "grounds"
   ],
   "asked": "on",
   "meaning": "A pole through a field: the reason crops grow is the pole that brings water to the field.",

@@ -27,6 +27,14 @@ export function validateLevels(levels: LevelData[]): string[] {
   const kanjiByChar = new Map<string, Item>();
   for (const it of items) if (it.type === 'kanji') kanjiByChar.set(it.char, it);
 
+  const primary = new Map<string, string>();
+  for (const it of items) {
+    if (it.type !== 'kanji' || !it.meanings[0]) continue;
+    const m = it.meanings[0].trim().toLowerCase();
+    if (primary.has(m)) err(`${it.id} and ${primary.get(m)} share the primary meaning "${m}"`);
+    else primary.set(m, it.id);
+  }
+
   for (const it of items) {
     if (it.meanings.length === 0 || it.meanings.some(blank)) err(`${it.id} has no meaning`);
 

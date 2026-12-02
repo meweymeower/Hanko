@@ -5,12 +5,6 @@
   ],
   "meaning": "An arrow that has landed in the ground: arrived."
  },
- "r:巾": {
-  "meanings": [
-   "cloth"
-  ],
-  "meaning": "A strip of cloth hanging from a rod."
- },
  "r:マ": {
   "meanings": [
    "kink"
@@ -22,6 +16,18 @@
    "village"
   ],
   "meaning": "A field over the ground: a village where people farm."
+ },
+ "r:未": {
+  "meanings": [
+   "unfinished"
+  ],
+  "meaning": "A tree with its upper crossbar longer than its lower one."
+ },
+ "r:市": {
+  "meanings": [
+   "market"
+  ],
+  "meaning": "A lid over a cloth with a long single vertical stroke through the middle."
  },
  "k:店": {
   "meanings": [

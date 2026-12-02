@@ -11,24 +11,6 @@
   ],
   "meaning": "One tall vertical pole, like a flagpole."
  },
- "r:乙": {
-  "meanings": [
-   "twist"
-  ],
-  "meaning": "A line that bends and twists back, like a bent paperclip."
- },
- "r:匕": {
-  "meanings": [
-   "spoon"
-  ],
-  "meaning": "A small spoon with a short handle."
- },
- "r:ノ": {
-  "meanings": [
-   "slash"
-  ],
-  "meaning": "One quick slash, like a sword cut from top right."
- },
  "r:山": {
   "meanings": [
    "mountain"
@@ -64,6 +46,12 @@
    "mouth"
   ],
   "meaning": "An open mouth, a plain square hole."
+ },
+ "r:七": {
+  "meanings": [
+   "bent cross"
+  ],
+  "meaning": "A horizontal stroke crossed by a vertical stroke that bends to the right at its foot."
  },
  "k:八": {
   "meanings": [

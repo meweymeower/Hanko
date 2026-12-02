@@ -5,12 +5,6 @@
   ],
   "meaning": "A curved sword with a handle on top."
  },
- "r:攵": {
-  "meanings": [
-   "whip"
-  ],
-  "meaning": "A hand cracking a whip: a slash and a stroke."
- },
  "r:牛": {
   "meanings": [
    "cow"
@@ -34,6 +28,24 @@
    "foot"
   ],
   "meaning": "A foot with a mouth-shaped ankle and a toe."
+ },
+ "r:丶": {
+  "meanings": [
+   "dot"
+  ],
+  "meaning": "One lonely dot, like a drop of ink."
+ },
+ "r:王": {
+  "meanings": [
+   "king"
+  ],
+  "meaning": "Three bars for heaven, humans and earth, joined by the king in the middle."
+ },
+ "r:丁": {
+  "meanings": [
+   "nail"
+  ],
+  "meaning": "A flat bar with a long vertical stroke ending in a hook, like a nail."
  },
  "k:切": {
   "meanings": [

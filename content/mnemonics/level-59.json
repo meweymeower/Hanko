@@ -1,9 +1,15 @@
 {
- "r:滴": {
+ "r:責": {
   "meanings": [
-   "drip"
+   "ledger"
   ],
-  "meaning": "A droplet falling from a spout, with a stand and a crown of lines beneath it."
+  "meaning": "A spiked bar over a shell, like a stack of coins with a tally mark."
+ },
+ "r:不": {
+  "meanings": [
+   "split cap"
+  ],
+  "meaning": "A bar with a slash and a post splitting beneath it with a dot at the side."
  },
  "k:積": {
   "meanings": [

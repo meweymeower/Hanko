@@ -5,6 +5,18 @@
   ],
   "meaning": "A stretched animal skin pinned flat with a box in the middle and stakes at the top and bottom."
  },
+ "r:亅": {
+  "meanings": [
+   "hook"
+  ],
+  "meaning": "A hanging pole with a little hook on the end."
+ },
+ "r:夫": {
+  "meanings": [
+   "pinned man"
+  ],
+  "meaning": "A big person with a bar across the arms, like a figure with a pin through the shoulders."
+ },
  "k:収": {
   "meanings": [
    "obtain",
@@ -35,8 +47,7 @@
  "k:宅": {
   "meanings": [
    "residence",
-   "home",
-   "one's own house"
+   "home"
   ],
   "asked": "on",
   "meaning": "A canopy over a slash, a line and a twist: a home under a canopy.",

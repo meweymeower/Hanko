@@ -19,9 +19,8 @@
  },
  "k:撃": {
   "meanings": [
-   "attack",
-   "beat",
-   "shoot"
+   "smite",
+   "beat"
   ],
   "asked": "on",
   "meaning": "A cart hit by a hand with a club: you strike it hard.",
@@ -30,8 +29,7 @@
  "k:攻": {
   "meanings": [
    "attack",
-   "aggression",
-   "study"
+   "aggression"
   ],
   "asked": "on",
   "meaning": "A girder and a whip: swing the girder to attack.",

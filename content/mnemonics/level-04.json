@@ -1,0 +1,18 @@
+{
+  "r:水": { "meanings": ["water drop"], "meaning": "A stream with drops splashing off both sides." },
+  "r:土": { "meanings": ["ground"], "meaning": "A sapling poking up from the ground line." },
+  "r:白": { "meanings": ["pearl"], "meaning": "A pearl with a tiny ray shining off its top." },
+  "r:火": { "meanings": ["flame"], "meaning": "A campfire: a flame in the middle, sparks flying to both sides." },
+  "r:工": { "meanings": ["girder"], "meaning": "An I-beam girder: top flange, web, bottom flange." },
+  "r:生": { "meanings": ["sprout"], "meaning": "A sprout pushing up through layers of soil." },
+
+  "k:水": { "meanings": ["water"], "asked": "on", "meaning": "The water drop radical: a stream with splashes.", "reading": "A SWEET (すい) drink of water." },
+  "k:土": { "meanings": ["soil", "earth", "ground"], "asked": "on", "meaning": "A sapling growing out of the soil.", "reading": "DOH! (ど) I stepped in the dirt." },
+  "k:木": { "meanings": ["tree", "wood"], "asked": "on", "meaning": "Trunk, branches and roots: a tree.", "reading": "A MOCK (もく) tree made of wood." },
+  "k:白": { "meanings": ["white"], "asked": "kun", "meaning": "A pearl glowing pure white.", "reading": "SHE-ROW (しろ): she rows a white boat." },
+  "k:天": { "meanings": ["heaven", "sky"], "asked": "on", "meaning": "A big person with a line above their head: the sky is right there.", "reading": "TEN (てん) angels live in heaven." },
+  "k:火": { "meanings": ["fire"], "asked": "on", "meaning": "The flame radical: a fire with sparks.", "reading": "A CAR (か) is on fire." },
+  "k:右": { "meanings": ["right"], "asked": "kun", "meaning": "A slash, a line and a mouth: you eat with the hand on the right.", "reading": "ME-GEE (みぎ): 'me, gee!' as I turn right." },
+  "k:左": { "meanings": ["left"], "asked": "kun", "meaning": "A slash, a line and a girder: you hold your tools in your left.", "reading": "HE-DAH-REE (ひだり): 'he dared me' to go left." },
+  "k:生": { "meanings": ["life", "birth", "raw"], "asked": "on", "meaning": "A sprout bursting through the soil: new life.", "reading": "SAY (せい) hello to new life." }
+}

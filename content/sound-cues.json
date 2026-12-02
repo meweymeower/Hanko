@@ -1678,5 +1678,515 @@
 "say": "KEH",
 "cue": "a whistling kettle",
 "name": "kettle"
+},
+{
+"kana": "やま",
+"say": "YAH-MAH",
+"cue": "a yam clutching a folded map",
+"name": "yam map"
+},
+{
+"kana": "おんな",
+"say": "OHN-NAH",
+"cue": "an opera prima donna in a gown",
+"name": "prima donna"
+},
+{
+"kana": "しろ",
+"say": "SHEE-ROH",
+"cue": "a see-through robe on a hanger",
+"name": "sheer robe"
+},
+{
+"kana": "みぎ",
+"say": "MEE-GEE",
+"cue": "a tiny jar of golden ghee",
+"name": "mini ghee"
+},
+{
+"kana": "ひだり",
+"say": "HEE-DAH-REE",
+"cue": "a rhea hiding behind a bush",
+"name": "hidden rhea"
+},
+{
+"kana": "きた",
+"say": "KEE-TAH",
+"cue": "a six-string acoustic guitar",
+"name": "guitar"
+},
+{
+"kana": "はは",
+"say": "HAH-HAH",
+"cue": "a laughing spotted hyena",
+"name": "hyena"
+},
+{
+"kana": "ちち",
+"say": "CHEE-CHEE",
+"cue": "a chimp sprouting green chia",
+"name": "chia chimp"
+},
+{
+"kana": "おとこ",
+"say": "OH-TOH-KOH",
+"cue": "an orange traffic cone on wheels",
+"name": "auto cone"
+},
+{
+"kana": "くるま",
+"say": "KOO-ROO-MAH",
+"cue": "a llama rowing with a crew",
+"name": "crew llama"
+},
+{
+"kana": "にし",
+"say": "NEE-SHEE",
+"cue": "a long-necked lake monster",
+"name": "Nessie"
+},
+{
+"kana": "なに",
+"say": "NAH-NEE",
+"cue": "a nanny pushing a pram",
+"name": "nanny"
+},
+{
+"kana": "あめ",
+"say": "AH-MEH",
+"cue": "a wobbly one-celled blob",
+"name": "amoeba"
+},
+{
+"kana": "くに",
+"say": "KOO-NEE",
+"cue": "a clumsy albatross crash-landing",
+"name": "gooney bird"
+},
+{
+"kana": "たか",
+"say": "TAH-KAH",
+"cue": "a cart full of sticky tar",
+"name": "tar cart"
+},
+{
+"kana": "ちから",
+"say": "CHEE-KAH-RAH",
+"cue": "a camera strapped to a cheek",
+"name": "cheek camera"
+},
+{
+"kana": "くち",
+"say": "KOO-CHEE",
+"cue": "a round German kuchen cake",
+"name": "kuchen"
+},
+{
+"kana": "て",
+"say": "TEH",
+"cue": "a patched brown teddy bear",
+"name": "teddy bear"
+},
+{
+"kana": "め",
+"say": "MEH",
+"cue": "a striped green melon",
+"name": "melon"
+},
+{
+"kana": "いぬ",
+"say": "EE-NOO",
+"cue": "a tiny gnu calf",
+"name": "wee gnu"
+},
+{
+"kana": "こころ",
+"say": "KOH-KOH-ROH",
+"cue": "a crow carrying a coconut",
+"name": "coco crow"
+},
+{
+"kana": "すく",
+"say": "SOO-KOO",
+"cue": "a cook feeding zoo animals",
+"name": "zoo cook"
+},
+{
+"kana": "ふる",
+"say": "FOO-ROO",
+"cue": "a very fluffy kangaroo",
+"name": "furry roo"
+},
+{
+"kana": "ふゆ",
+"say": "FOO-YOO",
+"cue": "a gas station fuel pump",
+"name": "fuel pump"
+},
+{
+"kana": "うし",
+"say": "OO-SHEE",
+"cue": "a cinema usher with a flashlight",
+"name": "usher"
+},
+{
+"kana": "まち",
+"say": "MAH-CHEE",
+"cue": "a soft white rice cake",
+"name": "mochi"
+},
+{
+"kana": "あし",
+"say": "AH-SHEE",
+"cue": "a scorched grey tree",
+"name": "ash tree"
+},
+{
+"kana": "はや",
+"say": "HAH-YAH",
+"cue": "a barn loft stuffed with hay",
+"name": "hayloft"
+},
+{
+"kana": "あか",
+"say": "AH-KAH",
+"cue": "a black-and-white killer whale",
+"name": "orca"
+},
+{
+"kana": "からだ",
+"say": "KAH-RAH-DAH",
+"cue": "a bright red cardinal bird",
+"name": "cardinal"
+},
+{
+"kana": "つく",
+"say": "TSOO-KOO",
+"cue": "two pool cues crossed",
+"name": "two cues"
+},
+{
+"kana": "おお",
+"say": "OH-OH",
+"cue": "a long wooden rowing oar",
+"name": "oar"
+},
+{
+"kana": "ちか",
+"say": "CHEE-KAH",
+"cue": "a tiny black-capped chickadee",
+"name": "chickadee"
+},
+{
+"kana": "かんが",
+"say": "KAHN-GAH",
+"cue": "a tall conga drum",
+"name": "conga"
+},
+{
+"kana": "そら",
+"say": "SOH-RAH",
+"cue": "a long-necked plant-eating dinosaur",
+"name": "sauropod"
+},
+{
+"kana": "おと",
+"say": "OH-TOH",
+"cue": "a padded ottoman footrest",
+"name": "ottoman"
+},
+{
+"kana": "あお",
+"say": "AH-OH",
+"cue": "a spiky aloe plant",
+"name": "aloe"
+},
+{
+"kana": "いろ",
+"say": "EE-ROH",
+"cue": "an arrow stuck in a target",
+"name": "arrow"
+},
+{
+"kana": "おとうと",
+"say": "OH-TOH-OH-TOH",
+"cue": "a tow truck hauling an auto",
+"name": "auto tow truck"
+},
+{
+"kana": "あに",
+"say": "AH-NEE",
+"cue": "a star-shaped anise pod",
+"name": "anise star"
+},
+{
+"kana": "おも",
+"say": "OH-MOH",
+"cue": "a steamed pleated dumpling",
+"name": "momo"
+},
+{
+"kana": "うみ",
+"say": "OO-MEE",
+"cue": "a bandage-wrapped mummy",
+"name": "mummy"
+},
+{
+"kana": "わたくし",
+"say": "WAH-TAH-KOO-SHEE",
+"cue": "a squishy water-filled seat cushion",
+"name": "water cushion"
+},
+{
+"kana": "みせ",
+"say": "MEE-SEH",
+"cue": "a flat-topped red rock mesa",
+"name": "mesa"
+},
+{
+"kana": "ある",
+"say": "AH-ROO",
+"cue": "peppery leaves in a salad bowl",
+"name": "arugula"
+},
+{
+"kana": "いもうと",
+"say": "EE-MOH-OH-TOH",
+"cue": "a silent electric motorbike",
+"name": "e-motorbike"
+},
+{
+"kana": "あね",
+"say": "AH-NEH",
+"cue": "a waving sea anemone",
+"name": "anemone"
+},
+{
+"kana": "いえ",
+"say": "EE-EH",
+"cue": "a shaggy white snow yeti",
+"name": "yeti"
+},
+{
+"kana": "おし",
+"say": "OH-SHEE",
+"cue": "a long-legged ostrich",
+"name": "ostrich"
+},
+{
+"kana": "かぜ",
+"say": "KAH-ZEH",
+"cue": "a leaping tan gazelle",
+"name": "gazelle"
+},
+{
+"kana": "かみ",
+"say": "KAH-MEE",
+"cue": "a color-changing chameleon on a branch",
+"name": "chameleon"
+},
+{
+"kana": "くろ",
+"say": "KOO-ROH",
+"cue": "a blue picnic cooler box",
+"name": "cooler box"
+},
+{
+"kana": "とり",
+"say": "TOH-REE",
+"cue": "a red torii shrine gate",
+"name": "torii gate"
+},
+{
+"kana": "うお",
+"say": "OO-OH",
+"cue": "a hovering saucer-shaped UFO",
+"name": "UFO"
+},
+{
+"kana": "みち",
+"say": "MEE-CHEE",
+"cue": "a tiny glowing computer chip",
+"name": "mini chip"
+},
+{
+"kana": "こた",
+"say": "KOH-TAH",
+"cue": "an orange clay plant pot",
+"name": "terracotta pot"
+},
+{
+"kana": "え",
+"say": "EH",
+"cue": "an antlered elk in a meadow",
+"name": "elk"
+},
+{
+"kana": "もの",
+"say": "MOH-NOH",
+"cue": "a single-rail elevated train",
+"name": "monorail"
+},
+{
+"kana": "つか",
+"say": "TSOO-KAH",
+"cue": "a three-wheeled tuk-tuk taxi",
+"name": "tuk-tuk"
+},
+{
+"kana": "ひら",
+"say": "HEE-RAH",
+"cue": "a pink-and-black desert lizard",
+"name": "gila monster"
+},
+{
+"kana": "はじ",
+"say": "HAH-JEE",
+"cue": "a small chopping hatchet",
+"name": "hatchet"
+},
+{
+"kana": "おや",
+"say": "OH-YAH",
+"cue": "an oyster holding a pearl",
+"name": "oyster"
+},
+{
+"kana": "うた",
+"say": "OO-TAH",
+"cue": "a feathered utahraptor dinosaur",
+"name": "utahraptor"
+},
+{
+"kana": "なら",
+"say": "NAH-RAH",
+"cue": "a whale with a spiral tusk",
+"name": "narwhal"
+},
+{
+"kana": "あじ",
+"say": "AH-JEE",
+"cue": "a stone archway in a garden",
+"name": "archway"
+},
+{
+"kana": "うご",
+"say": "OO-GOH",
+"cue": "a hulking mossy cave ogre",
+"name": "ogre"
+},
+{
+"kana": "たび",
+"say": "TAH-BEE",
+"cue": "a stripy orange tabby",
+"name": "tabby"
+},
+{
+"kana": "かえ",
+"say": "KAH-EH",
+"cue": "a tiny cafe with striped awning",
+"name": "cafe"
+},
+{
+"kana": "はる",
+"say": "HAH-ROO",
+"cue": "a spiky farm field harrow",
+"name": "harrow"
+},
+{
+"kana": "あき",
+"say": "AH-KEE",
+"cue": "a taped-up ice hockey stick",
+"name": "hockey stick"
+},
+{
+"kana": "ひる",
+"say": "HEE-ROO",
+"cue": "a masked hero striking a pose",
+"name": "hero"
+},
+{
+"kana": "いそ",
+"say": "EE-SOH",
+"cue": "a playground seesaw",
+"name": "seesaw"
+},
+{
+"kana": "いし",
+"say": "EE-SHEE",
+"cue": "a long dripping icicle",
+"name": "icicle"
+},
+{
+"kana": "みみ",
+"say": "MEE-MEE",
+"cue": "a mime trapped in a box",
+"name": "mime"
+},
+{
+"kana": "こめ",
+"say": "KOH-MEH",
+"cue": "a blazing comet with a tail",
+"name": "comet"
+},
+{
+"kana": "こえ",
+"say": "KOH-EH",
+"cue": "an orange-and-white koi fish",
+"name": "koi"
+},
+{
+"kana": "くび",
+"say": "KOO-BEE",
+"cue": "a small cubbyhole cut in a wall",
+"name": "cubbyhole"
+},
+{
+"kana": "かなら",
+"say": "KAH-NAH-RAH",
+"cue": "a bright yellow canary in a cage",
+"name": "canary"
+},
+{
+"kana": "ふね",
+"say": "FOO-NEH",
+"cue": "a cartoon bone telling jokes",
+"name": "funny bone"
+},
+{
+"kana": "ゆき",
+"say": "YOO-KEE",
+"cue": "a spiky desert yucca plant",
+"name": "yucca"
+},
+{
+"kana": "ところ",
+"say": "TOH-KOH-ROH",
+"cue": "a row of people in togas",
+"name": "toga row"
+},
+{
+"kana": "うま",
+"say": "OO-MAH",
+"cue": "a sleek tawny puma",
+"name": "puma"
+},
+{
+"kana": "あたま",
+"say": "AH-TAH-MAH",
+"cue": "a perfume bottle with a spray bulb",
+"name": "atomizer"
+},
+{
+"kana": "かお",
+"say": "KAH-OH",
+"cue": "a fluffy lion-maned chow chow",
+"name": "chow chow"
+},
+{
+"kana": "ゆび",
+"say": "YOO-BEE",
+"cue": "a newbie scout in uniform",
+"name": "newbie scout"
 }
 ]

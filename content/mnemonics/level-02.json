@@ -1,23 +1,146 @@
 {
-  "r:ハ": { "meanings": ["legs"], "meaning": "Two legs spreading apart, like a wobbly table." },
-  "r:｜": { "meanings": ["pole"], "meaning": "One tall vertical pole, like a flagpole." },
-  "r:乙": { "meanings": ["twist"], "meaning": "A line that bends and twists back, like a bent paperclip." },
-  "r:匕": { "meanings": ["spoon"], "meaning": "A small spoon with a short handle." },
-  "r:ノ": { "meanings": ["slash"], "meaning": "One quick slash, like a sword cut from top right." },
-  "r:山": { "meanings": ["mountain"], "meaning": "Three peaks standing on flat ground: a mountain." },
-  "r:女": { "meanings": ["woman"], "meaning": "A woman kneeling with her arms crossed in front." },
-  "r:川": { "meanings": ["river"], "meaning": "Three lines flowing downward: a river." },
-  "r:日": { "meanings": ["sun"], "meaning": "A window with a bar across it, where the sun shines in." },
-  "r:木": { "meanings": ["tree"], "meaning": "Trunk, branches and roots: a tree." },
-  "r:口": { "meanings": ["mouth"], "meaning": "An open mouth, a plain square hole." },
-
-  "k:八": { "meanings": ["eight"], "asked": "on", "meaning": "The legs radical: eight is a number that spreads out wide.", "reading": "HATCH (はち) eight eggs at once." },
-  "k:下": { "meanings": ["down", "below"], "asked": "on", "meaning": "The signpost hangs below the line, pointing down.", "reading": "KA-BOOM (か): something falls down." },
-  "k:七": { "meanings": ["seven"], "asked": "on", "meaning": "A crossbar with a bent hook, like the number 7.", "reading": "SHE CHEATS (しち) at the game of sevens." },
-  "k:山": { "meanings": ["mountain"], "asked": "kun", "meaning": "Three peaks on the ground: a mountain.", "reading": "A YAK named YAMA (やま) lives on the mountain." },
-  "k:女": { "meanings": ["woman", "female"], "asked": "kun", "meaning": "A kneeling woman with crossed arms.", "reading": "A woman who OWNS A boat: 'own-na' (おんな)." },
-  "k:川": { "meanings": ["river"], "asked": "kun", "meaning": "Three lines of flowing water: a river.", "reading": "A COW WAH-ters (かわ) at the river." },
-  "k:日": { "meanings": ["day", "sun"], "asked": "on", "meaning": "The sun in its window: one sunny day.", "reading": "A NICHE (にち) in the wall holds today's sun." },
-  "k:本": { "meanings": ["book", "origin"], "asked": "on", "meaning": "A tree with a line marking its root: the origin. Books come from trees.", "reading": "'HON' (ほん), could you pass me the book?" },
-  "k:中": { "meanings": ["middle", "inside"], "asked": "on", "meaning": "A pole straight through a box: right in the middle.", "reading": "CHEW (ちゅう) the middle of the apple first." }
+ "r:ハ": {
+  "meanings": [
+   "legs"
+  ],
+  "meaning": "Two legs spreading apart, like a wobbly table."
+ },
+ "r:｜": {
+  "meanings": [
+   "pole"
+  ],
+  "meaning": "One tall vertical pole, like a flagpole."
+ },
+ "r:乙": {
+  "meanings": [
+   "twist"
+  ],
+  "meaning": "A line that bends and twists back, like a bent paperclip."
+ },
+ "r:匕": {
+  "meanings": [
+   "spoon"
+  ],
+  "meaning": "A small spoon with a short handle."
+ },
+ "r:ノ": {
+  "meanings": [
+   "slash"
+  ],
+  "meaning": "One quick slash, like a sword cut from top right."
+ },
+ "r:山": {
+  "meanings": [
+   "mountain"
+  ],
+  "meaning": "Three peaks standing on flat ground: a mountain."
+ },
+ "r:女": {
+  "meanings": [
+   "woman"
+  ],
+  "meaning": "A woman kneeling with her arms crossed in front."
+ },
+ "r:川": {
+  "meanings": [
+   "river"
+  ],
+  "meaning": "Three lines flowing downward: a river."
+ },
+ "r:日": {
+  "meanings": [
+   "sun"
+  ],
+  "meaning": "A window with a bar across it, where the sun shines in."
+ },
+ "r:木": {
+  "meanings": [
+   "tree"
+  ],
+  "meaning": "Trunk, branches and roots: a tree."
+ },
+ "r:口": {
+  "meanings": [
+   "mouth"
+  ],
+  "meaning": "An open mouth, a plain square hole."
+ },
+ "k:八": {
+  "meanings": [
+   "eight"
+  ],
+  "asked": "on",
+  "meaning": "The legs radical: eight is a number that spreads out wide.",
+  "reading": "HATCH (はち) eight eggs at once."
+ },
+ "k:下": {
+  "meanings": [
+   "down",
+   "below"
+  ],
+  "asked": "on",
+  "meaning": "The signpost hangs below the line, pointing down.",
+  "reading": "KA-BOOM (か): something falls down."
+ },
+ "k:七": {
+  "meanings": [
+   "seven"
+  ],
+  "asked": "on",
+  "meaning": "A crossbar with a bent hook, like the number 7.",
+  "reading": "SHE CHEATS (しち) at the game of sevens."
+ },
+ "k:山": {
+  "meanings": [
+   "mountain"
+  ],
+  "asked": "kun",
+  "meaning": "Three peaks on the ground: a mountain.",
+  "reading": "A YAK named YAMA (やま) lives on the mountain."
+ },
+ "k:女": {
+  "meanings": [
+   "woman",
+   "female"
+  ],
+  "asked": "kun",
+  "meaning": "A kneeling woman with crossed arms.",
+  "reading": "A woman who OWNS A boat: 'own-na' (おんな)."
+ },
+ "k:川": {
+  "meanings": [
+   "river",
+   "stream"
+  ],
+  "asked": "kun",
+  "meaning": "Three lines of flowing water: a river.",
+  "reading": "A COW WAH-ters (かわ) at the river."
+ },
+ "k:日": {
+  "meanings": [
+   "day",
+   "sun"
+  ],
+  "asked": "on",
+  "meaning": "The sun in its window: one sunny day.",
+  "reading": "A NICHE (にち) in the wall holds today's sun."
+ },
+ "k:本": {
+  "meanings": [
+   "book",
+   "origin"
+  ],
+  "asked": "on",
+  "meaning": "A tree with a line marking its root: the origin. Books come from trees.",
+  "reading": "'HON' (ほん), could you pass me the book?"
+ },
+ "k:中": {
+  "meanings": [
+   "middle",
+   "inside"
+  ],
+  "asked": "on",
+  "meaning": "A pole straight through a box: right in the middle.",
+  "reading": "CHEW (ちゅう) the middle of the apple first."
+ }
 }

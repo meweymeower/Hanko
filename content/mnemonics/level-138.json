@@ -1,13 +1,89 @@
 {
-"r:岡": {"meanings":["hill"],"meaning":"A frame wrapped around a mountain, like a small rounded hill with a fence."},
-"k:壁": {"meanings":["wall"],"asked":"on","meaning":"A sprawl of ground under a mouth and a needle, with something standing nearby: a wall you must not sprawl on or yell at, or a needle pokes you.","reading":"HEH-KEE (へき): a HECK of a wall, KEY locked behind it."},
-"k:稲": {"meanings":["rice plant"],"asked":"on","meaning":"Grain with talons over the sun and a pole: a rice plant that grabs the sun's light as it grows.","reading":"TOH (とう): rice plants TOE the line in the paddy."},
-"k:祉": {"meanings":["welfare"],"asked":"on","meaning":"An altar with a stop sign next to it: at the altar you stop and pray for everyone's welfare.","reading":"SHEE (し): SHE gets her welfare check."},
-"k:勧": {"meanings":["recommend"],"asked":"on","meaning":"A slash of power, a short-tailed bird and an arrow: you put power behind a bird-and-arrow pitch to recommend it.","reading":"KAHN (かん): you recommend a CAN of soup."},
-"k:甲": {"meanings":["armor"],"asked":"on","meaning":"A pole through the sun and a field: a hard shell of armor protecting a turtle in the field.","reading":"KOH (こう): a KO in the field, but the armor held."},
-"k:免": {"meanings":["excuse"],"asked":"on","meaning":"A wrap, a mouth and stilts under a line: someone on stilts wrapped in a blanket gets excused from class.","reading":"MEHN (めん): MEN get excused from chores."},
-"k:隆": {"meanings":["prosperity"],"asked":"on","meaning":"A mound with a dragging foot and a sprout: a sprout grows from the mound and the family prospers.","reading":"RYOO (りゅう): a RYU-ling dragon brings prosperity."},
-"k:仙": {"meanings":["hermit"],"asked":"on","meaning":"A leaning person beside a mountain: a hermit living alone up there.","reading":"SEHN (せん): the hermit SENDS letters down the mountain."},
-"k:圏": {"meanings":["sphere"],"asked":"on","meaning":"A cage around twins, a big person and a pair: everyone is kept inside a single sphere of influence.","reading":"KEHN (けん): KEN lives in the sphere."},
-"k:鋼": {"meanings":["steel"],"asked":"on","meaning":"Gold metal next to a hill: metal dug from the hill is forged into steel.","reading":"KOH (こう): a KO-ala made of steel."}
+ "r:岡": {
+  "meanings": [
+   "hill"
+  ],
+  "meaning": "A frame wrapped around a mountain, like a small rounded hill with a fence."
+ },
+ "k:壁": {
+  "meanings": [
+   "wall"
+  ],
+  "asked": "on",
+  "meaning": "A sprawl of ground under a mouth and a needle, with something standing nearby: a wall you must not sprawl on or yell at, or a needle pokes you.",
+  "reading": "HEH-KEE (へき): a HECK of a wall, KEY locked behind it."
+ },
+ "k:稲": {
+  "meanings": [
+   "rice plant"
+  ],
+  "asked": "on",
+  "meaning": "Grain with talons over the sun and a pole: a rice plant that grabs the sun's light as it grows.",
+  "reading": "TOH (とう): rice plants TOE the line in the paddy."
+ },
+ "k:祉": {
+  "meanings": [
+   "welfare"
+  ],
+  "asked": "on",
+  "meaning": "An altar with a stop sign next to it: at the altar you stop and pray for everyone's welfare.",
+  "reading": "SHEE (し): SHE gets her welfare check."
+ },
+ "k:勧": {
+  "meanings": [
+   "advise",
+   "persuade"
+  ],
+  "asked": "on",
+  "meaning": "A slash of power, a short-tailed bird and an arrow: you put power behind a bird-and-arrow pitch to recommend it.",
+  "reading": "KAHN (かん): you recommend a CAN of soup."
+ },
+ "k:甲": {
+  "meanings": [
+   "armor"
+  ],
+  "asked": "on",
+  "meaning": "A pole through the sun and a field: a hard shell of armor protecting a turtle in the field.",
+  "reading": "KOH (こう): a KO in the field, but the armor held."
+ },
+ "k:免": {
+  "meanings": [
+   "excuse"
+  ],
+  "asked": "on",
+  "meaning": "A wrap, a mouth and stilts under a line: someone on stilts wrapped in a blanket gets excused from class.",
+  "reading": "MEHN (めん): MEN get excused from chores."
+ },
+ "k:隆": {
+  "meanings": [
+   "prosperity"
+  ],
+  "asked": "on",
+  "meaning": "A mound with a dragging foot and a sprout: a sprout grows from the mound and the family prospers.",
+  "reading": "RYOO (りゅう): a RYU-ling dragon brings prosperity."
+ },
+ "k:仙": {
+  "meanings": [
+   "hermit"
+  ],
+  "asked": "on",
+  "meaning": "A leaning person beside a mountain: a hermit living alone up there.",
+  "reading": "SEHN (せん): the hermit SENDS letters down the mountain."
+ },
+ "k:圏": {
+  "meanings": [
+   "sphere"
+  ],
+  "asked": "on",
+  "meaning": "A cage around twins, a big person and a pair: everyone is kept inside a single sphere of influence.",
+  "reading": "KEHN (けん): KEN lives in the sphere."
+ },
+ "k:鋼": {
+  "meanings": [
+   "steel"
+  ],
+  "asked": "on",
+  "meaning": "Gold metal next to a hill: metal dug from the hill is forged into steel.",
+  "reading": "KOH (こう): a KO-ala made of steel."
+ }
 }

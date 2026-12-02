@@ -1,14 +1,97 @@
 {
-"r:瓜": {"meanings":["melon"],"meaning":"A melon hanging on a vine with a curl at the top."},
-"r:豸": {"meanings":["badger"],"meaning":"A long-backed animal with sharp claws, like a badger on the prowl."},
-"k:克": {"meanings":["overcome"],"asked":"on","meaning":"A mouth, a cross and stilts: stand on stilts to overcome a crowd.","reading":"KOH-KOO (こく): COKE overcome."},
-"k:枢": {"meanings":["hinge"],"asked":"on","meaning":"A tree in a box: a wooden hinge in a box.","reading":"SOO (すう): SUE hinge."},
-"k:糾": {"meanings":["twist"],"asked":"on","meaning":"A string with a pole and a cross: twist the string.","reading":"KYOO (きゅう): CUE twist."},
-"k:弧": {"meanings":["arc"],"asked":"on","meaning":"A melon and a bow: the bow makes an arc like the melon.","reading":"KOH (こ): COAT arc."},
-"k:露": {"meanings":["dew"],"asked":"on","meaning":"Rain, a mouth, a foot and a dragging foot: dew falls like rain.","reading":"ROH (ろ): ROW dew."},
-"k:貢": {"meanings":["tribute"],"asked":"on","meaning":"A shell and a girder: a shell tribute.","reading":"KOH (こう): CO tribute."},
-"k:裂": {"meanings":["split"],"asked":"on","meaning":"A garment, a knife and bones: split the garment with a knife.","reading":"REH-TSOO (れつ): LET split."},
-"k:威": {"meanings":["intimidate"],"asked":"on","meaning":"A woman with a spear on a cliff: she intimidates.","reading":"EE (い): EEK intimidate."},
-"k:襲": {"meanings":["attack"],"asked":"on","meaning":"A garment, moon and standing: attackers in garments.","reading":"SHOO (しゅう): SHOE attack."},
-"k:懇": {"meanings":["kind"],"asked":"on","meaning":"A badger, a heart and a stubborn dog: a kind heart.","reading":"KOHN (こん): CONE kind."}
+ "r:瓜": {
+  "meanings": [
+   "melon"
+  ],
+  "meaning": "A melon hanging on a vine with a curl at the top."
+ },
+ "r:豸": {
+  "meanings": [
+   "badger"
+  ],
+  "meaning": "A long-backed animal with sharp claws, like a badger on the prowl."
+ },
+ "k:克": {
+  "meanings": [
+   "overcome"
+  ],
+  "asked": "on",
+  "meaning": "A mouth, a cross and stilts: stand on stilts to overcome a crowd.",
+  "reading": "KOH-KOO (こく): COKE overcome."
+ },
+ "k:枢": {
+  "meanings": [
+   "hinge"
+  ],
+  "asked": "on",
+  "meaning": "A tree in a box: a wooden hinge in a box.",
+  "reading": "SOO (すう): SUE hinge."
+ },
+ "k:糾": {
+  "meanings": [
+   "twist"
+  ],
+  "asked": "on",
+  "meaning": "A string with a pole and a cross: twist the string.",
+  "reading": "KYOO (きゅう): CUE twist."
+ },
+ "k:弧": {
+  "meanings": [
+   "arc"
+  ],
+  "asked": "on",
+  "meaning": "A melon and a bow: the bow makes an arc like the melon.",
+  "reading": "KOH (こ): COAT arc."
+ },
+ "k:露": {
+  "meanings": [
+   "dew"
+  ],
+  "asked": "on",
+  "meaning": "Rain, a mouth, a foot and a dragging foot: dew falls like rain.",
+  "reading": "ROH (ろ): ROW dew."
+ },
+ "k:貢": {
+  "meanings": [
+   "tribute"
+  ],
+  "asked": "on",
+  "meaning": "A shell and a girder: a shell tribute.",
+  "reading": "KOH (こう): CO tribute."
+ },
+ "k:裂": {
+  "meanings": [
+   "split"
+  ],
+  "asked": "on",
+  "meaning": "A garment, a knife and bones: split the garment with a knife.",
+  "reading": "REH-TSOO (れつ): LET split."
+ },
+ "k:威": {
+  "meanings": [
+   "intimidate"
+  ],
+  "asked": "on",
+  "meaning": "A woman with a spear on a cliff: she intimidates.",
+  "reading": "EE (い): EEK intimidate."
+ },
+ "k:襲": {
+  "meanings": [
+   "assault",
+   "raid"
+  ],
+  "asked": "on",
+  "meaning": "A garment, moon and standing: attackers in garments.",
+  "reading": "SHOO (しゅう): SHOE attack."
+ },
+ "k:懇": {
+  "meanings": [
+   "kind",
+   "courteous",
+   "cordial"
+  ],
+  "asked": "on",
+  "meaning": "A badger, a heart and a stubborn dog: a kind heart.",
+  "reading": "KOHN (こん): CONE kind."
+ }
 }

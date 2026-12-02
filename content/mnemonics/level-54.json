@@ -1,13 +1,98 @@
 {
-  "r:及": {"meanings": ["reaching"], "meaning": "A slash with a claw gripping the end of it: an arm reaching out to catch hold of a distant stick."},
-  "k:費": {"meanings": ["expense", "spend"], "asked": "on", "meaning": "A pole, a shell, an eye and legs, with a bow: a bow shoots your shells away, an expense.", "reading": "HEE (ひ): 'hee, hee, there goes my money' as you spend."},
-  "k:観": {"meanings": ["outlook", "appearance"], "asked": "on", "meaning": "A looker with a bird and an arrow: a looker watching a bird fly by gets an outlook.", "reading": "KAHN (かん): a KAHN can of soda to watch the outlook."},
-  "k:値": {"meanings": ["price", "value"], "asked": "on", "meaning": "A leaning person, a cross, an eye, a pole and a line: a person eyeing a cross price tag on a pole.", "reading": "CHEE (ち): CHEESE has a high price."},
-  "k:寝": {"meanings": ["sleep", "lie down"], "asked": "on", "meaning": "A comb and a claw under a cover in a canopy next to a bed: you comb, then crawl under the cover in bed to sleep.", "reading": "SHEEN (しん): your bed is a SHEEN of silk to sleep on."},
-  "k:吸": {"meanings": ["inhale", "suck"], "asked": "on", "meaning": "A mouth with a slash reaching out: your mouth reaches to suck in air.", "reading": "KYOO (きゅう): a cue 'KYOO' as you inhale."},
-  "k:現": {"meanings": ["present", "actual"], "asked": "on", "meaning": "A king and a looker: the king's looker looks at the present, the actual thing.", "reading": "GEN (げん): GEN is actually here."},
-  "k:演": {"meanings": ["performance"], "asked": "on", "meaning": "Splash, a field, legs and a canopy: a stage floods with a splash for the performance.", "reading": "EN (えん): the show ends and the performer says 'END'."},
-  "k:職": {"meanings": ["employment", "post"], "asked": "on", "meaning": "A chime, an ear, a sun, a standing figure with a weapon: you hear the chime and stand ready at your employment post.", "reading": "SHOH-koo (しょく): SHOCK-oh! you got a job."},
-  "k:割": {"meanings": ["divide", "proportion"], "asked": "on", "meaning": "A canopy over a lid, a mouth and a knife: a knife divides the roof in proportion.", "reading": "KAH-tsu (かつ): a KAT-soo cutlet gets divided."},
-  "k:優": {"meanings": ["excel", "tenderness"], "asked": "on", "meaning": "A leaning person with a line, a heart, a pearl, a cover and a dragging foot: a tender person has a heart of pearl and excels.", "reading": "YOO (ゆう): YOU excel."}
+ "r:及": {
+  "meanings": [
+   "reaching"
+  ],
+  "meaning": "A slash with a claw gripping the end of it: an arm reaching out to catch hold of a distant stick."
+ },
+ "k:費": {
+  "meanings": [
+   "expense",
+   "spend"
+  ],
+  "asked": "on",
+  "meaning": "A pole, a shell, an eye and legs, with a bow: a bow shoots your shells away, an expense.",
+  "reading": "HEE (ひ): 'hee, hee, there goes my money' as you spend."
+ },
+ "k:観": {
+  "meanings": [
+   "outlook",
+   "appearance"
+  ],
+  "asked": "on",
+  "meaning": "A looker with a bird and an arrow: a looker watching a bird fly by gets an outlook.",
+  "reading": "KAHN (かん): a KAHN can of soda to watch the outlook."
+ },
+ "k:値": {
+  "meanings": [
+   "price",
+   "value"
+  ],
+  "asked": "on",
+  "meaning": "A leaning person, a cross, an eye, a pole and a line: a person eyeing a cross price tag on a pole.",
+  "reading": "CHEE (ち): CHEESE has a high price."
+ },
+ "k:寝": {
+  "meanings": [
+   "sleep",
+   "lie down"
+  ],
+  "asked": "on",
+  "meaning": "A comb and a claw under a cover in a canopy next to a bed: you comb, then crawl under the cover in bed to sleep.",
+  "reading": "SHEEN (しん): your bed is a SHEEN of silk to sleep on."
+ },
+ "k:吸": {
+  "meanings": [
+   "inhale",
+   "suck"
+  ],
+  "asked": "on",
+  "meaning": "A mouth with a slash reaching out: your mouth reaches to suck in air.",
+  "reading": "KYOO (きゅう): a cue 'KYOO' as you inhale."
+ },
+ "k:現": {
+  "meanings": [
+   "present",
+   "actual"
+  ],
+  "asked": "on",
+  "meaning": "A king and a looker: the king's looker looks at the present, the actual thing.",
+  "reading": "GEN (げん): GEN is actually here."
+ },
+ "k:演": {
+  "meanings": [
+   "performance"
+  ],
+  "asked": "on",
+  "meaning": "Splash, a field, legs and a canopy: a stage floods with a splash for the performance.",
+  "reading": "EN (えん): the show ends and the performer says 'END'."
+ },
+ "k:職": {
+  "meanings": [
+   "employment",
+   "post"
+  ],
+  "asked": "on",
+  "meaning": "A chime, an ear, a sun, a standing figure with a weapon: you hear the chime and stand ready at your employment post.",
+  "reading": "SHOH-koo (しょく): SHOCK-oh! you got a job."
+ },
+ "k:割": {
+  "meanings": [
+   "divide",
+   "proportion"
+  ],
+  "asked": "on",
+  "meaning": "A canopy over a lid, a mouth and a knife: a knife divides the roof in proportion.",
+  "reading": "KAH-tsu (かつ): a KAT-soo cutlet gets divided."
+ },
+ "k:優": {
+  "meanings": [
+   "excel",
+   "tenderness",
+   "gentleness"
+  ],
+  "asked": "on",
+  "meaning": "A leaning person with a line, a heart, a pearl, a cover and a dragging foot: a tender person has a heart of pearl and excels.",
+  "reading": "YOO (ゆう): YOU excel."
+ }
 }

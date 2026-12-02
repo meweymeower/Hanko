@@ -1,12 +1,94 @@
 {
-  "k:弁": { "meanings": ["valve", "speech"], "asked": "on", "meaning": "An elbow over clasped hands: hands turn a valve with an elbow.", "reading": "BEN (べん): BEN turns the valve." },
-  "k:典": { "meanings": ["ceremony", "code"], "asked": "on", "meaning": "A pole, a line, a sun and legs: the ceremonial code is a scroll on a stand.", "reading": "TEN (てん): TEN guests at the ceremony." },
-  "k:冒": { "meanings": ["risk", "dare"], "asked": "on", "meaning": "Sun over an eye: dare to look at the sun and risk it.", "reading": "BOH (ぼう): BOW to the risk." },
-  "k:冗": { "meanings": ["superfluous", "needless"], "asked": "on", "meaning": "A canopy over a desk: a desk under a canopy is needless.", "reading": "JOH (じょう): JOE tells superfluous jokes." },
-  "k:結": { "meanings": ["tie", "bind"], "asked": "on", "meaning": "String and a samurai's mouth: bind your promise with string.", "reading": "KEH-tsoo (けつ): KETSU, tie it." },
-  "k:渉": { "meanings": ["ford", "cross"], "asked": "on", "meaning": "Splash, stop sign and tiny: stop at the splash and cross the ford with tiny steps.", "reading": "SHOH (しょう): SHOW crossing." },
-  "k:是": { "meanings": ["right", "just so"], "asked": "on", "meaning": "Sun and roll of cloth: the right sun on the cloth.", "reading": "ZEH (ぜ): ZEBRA is right." },
-  "k:詳": { "meanings": ["detailed", "full"], "asked": "on", "meaning": "Speech and sheep: a speech to the sheep needs detail.", "reading": "SHOH (しょう): SHOW details." },
-  "k:梅": { "meanings": ["plum"], "asked": "on", "meaning": "A tree and mom: mom's plum tree.", "reading": "BYE (ばい): BYE, plum." },
-  "k:虚": { "meanings": ["emptiness", "void"], "asked": "on", "meaning": "A tiger-cliff and a line: the empty tiger cave is a void.", "reading": "KYOH (きょ): KEY-O, empty." }
+ "k:弁": {
+  "meanings": [
+   "valve",
+   "speech"
+  ],
+  "asked": "on",
+  "meaning": "An elbow over clasped hands: hands turn a valve with an elbow.",
+  "reading": "BEN (べん): BEN turns the valve."
+ },
+ "k:典": {
+  "meanings": [
+   "code",
+   "rule"
+  ],
+  "asked": "on",
+  "meaning": "A pole, a line, a sun and legs: the ceremonial code is a scroll on a stand.",
+  "reading": "TEN (てん): TEN guests at the ceremony."
+ },
+ "k:冒": {
+  "meanings": [
+   "risk",
+   "dare"
+  ],
+  "asked": "on",
+  "meaning": "Sun over an eye: dare to look at the sun and risk it.",
+  "reading": "BOH (ぼう): BOW to the risk."
+ },
+ "k:冗": {
+  "meanings": [
+   "superfluous",
+   "needless"
+  ],
+  "asked": "on",
+  "meaning": "A canopy over a desk: a desk under a canopy is needless.",
+  "reading": "JOH (じょう): JOE tells superfluous jokes."
+ },
+ "k:結": {
+  "meanings": [
+   "tie",
+   "bind"
+  ],
+  "asked": "on",
+  "meaning": "String and a samurai's mouth: bind your promise with string.",
+  "reading": "KEH-tsoo (けつ): KETSU, tie it."
+ },
+ "k:渉": {
+  "meanings": [
+   "ford",
+   "cross"
+  ],
+  "asked": "on",
+  "meaning": "Splash, stop sign and tiny: stop at the splash and cross the ford with tiny steps.",
+  "reading": "SHOH (しょう): SHOW crossing."
+ },
+ "k:是": {
+  "meanings": [
+   "just so",
+   "this",
+   "justice"
+  ],
+  "asked": "on",
+  "meaning": "Sun and roll of cloth: the right sun on the cloth.",
+  "reading": "ZEH (ぜ): ZEBRA is right."
+ },
+ "k:詳": {
+  "meanings": [
+   "detailed",
+   "full"
+  ],
+  "asked": "on",
+  "meaning": "Speech and sheep: a speech to the sheep needs detail.",
+  "reading": "SHOH (しょう): SHOW details."
+ },
+ "k:梅": {
+  "meanings": [
+   "plum",
+   "Japanese apricot",
+   "ume"
+  ],
+  "asked": "on",
+  "meaning": "A tree and mom: mom's plum tree.",
+  "reading": "BYE (ばい): BYE, plum."
+ },
+ "k:虚": {
+  "meanings": [
+   "emptiness",
+   "void"
+  ],
+  "asked": "on",
+  "meaning": "A tiger-cliff and a line: the empty tiger cave is a void.",
+  "reading": "KYOH (きょ): KEY-O, empty."
+ }
 }

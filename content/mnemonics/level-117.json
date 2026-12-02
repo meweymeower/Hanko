@@ -19,8 +19,9 @@
  },
  "k:撃": {
   "meanings": [
-   "strike",
-   "beat"
+   "attack",
+   "beat",
+   "shoot"
   ],
   "asked": "on",
   "meaning": "A cart hit by a hand with a club: you strike it hard.",
@@ -29,7 +30,8 @@
  "k:攻": {
   "meanings": [
    "attack",
-   "aggression"
+   "aggression",
+   "study"
   ],
   "asked": "on",
   "meaning": "A girder and a whip: swing the girder to attack.",
@@ -46,7 +48,7 @@
  },
  "k:修": {
   "meanings": [
-   "study",
+   "discipline",
    "master"
   ],
   "asked": "on",
@@ -56,7 +58,8 @@
  "k:隊": {
   "meanings": [
    "squad",
-   "regiment"
+   "regiment",
+   "company"
   ],
   "asked": "on",
   "meaning": "A mound, twins and a pig: a squad of pigs on a hill.",
@@ -73,8 +76,8 @@
  },
  "k:益": {
   "meanings": [
-   "profit",
-   "benefit"
+   "benefit",
+   "gain"
   ],
   "asked": "on",
   "meaning": "A dish of legs and twins: overflowing profit.",

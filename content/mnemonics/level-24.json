@@ -1,13 +1,87 @@
 {
-  "r:矛": { "meanings": ["spear"], "meaning": "A spear with a long shaft and a hooked blade." },
-
-  "k:特": { "meanings": ["special"], "asked": "on", "meaning": "A cow in front of a temple: a sacred cow, very special.", "reading": "TOH-KOO (とく): 'toe, coo!' special." },
-  "k:味": { "meanings": ["taste", "flavor"], "asked": "kun", "meaning": "A mouth by a tree not yet grown: the taste of unripe fruit.", "reading": "AH-JEE (あじ): 'ah, gee!' what taste." },
-  "k:注": { "meanings": ["pour", "pay attention"], "asked": "on", "meaning": "Splashing water with a king and a dot: pour carefully for the king.", "reading": "CHOO (ちゅう): 'chew', then pour." },
-  "k:洋": { "meanings": ["ocean", "western"], "asked": "on", "meaning": "Water and a sheep: a sheep's wool floating on the ocean.", "reading": "YOH (よう): 'yo!' the ocean." },
-  "k:員": { "meanings": ["member", "employee"], "asked": "on", "meaning": "A mouth over a shell: members count their money.", "reading": "EEN (いん): in the group." },
-  "k:動": { "meanings": ["move"], "asked": "kun", "meaning": "A heavy thing with power: it moves because of force.", "reading": "OO-GOH (うご): 'ooh, go!' it's moving." },
-  "k:野": { "meanings": ["field", "plain", "wild"], "asked": "kun", "meaning": "A village with a spear and a hook: the wild fields outside the village.", "reading": "NOH (の): 'no!' it's wild out there." },
-  "k:着": { "meanings": ["wear", "arrive"], "asked": "kun", "meaning": "A sheep with a king and an eye: put on the wool and arrive.", "reading": "KEY (き): put the KEY on, arrive." },
-  "k:待": { "meanings": ["wait"], "asked": "kun", "meaning": "A step before a temple: wait on the road.", "reading": "MAH (ま): 'ma', wait!" }
+ "r:矛": {
+  "meanings": [
+   "spear"
+  ],
+  "meaning": "A spear with a long shaft and a hooked blade."
+ },
+ "k:特": {
+  "meanings": [
+   "special"
+  ],
+  "asked": "on",
+  "meaning": "A cow in front of a temple: a sacred cow, very special.",
+  "reading": "TOH-KOO (とく): 'toe, coo!' special."
+ },
+ "k:味": {
+  "meanings": [
+   "taste",
+   "flavor"
+  ],
+  "asked": "kun",
+  "meaning": "A mouth by a tree not yet grown: the taste of unripe fruit.",
+  "reading": "AH-JEE (あじ): 'ah, gee!' what taste."
+ },
+ "k:注": {
+  "meanings": [
+   "pour",
+   "pay attention"
+  ],
+  "asked": "on",
+  "meaning": "Splashing water with a king and a dot: pour carefully for the king.",
+  "reading": "CHOO (ちゅう): 'chew', then pour."
+ },
+ "k:洋": {
+  "meanings": [
+   "ocean",
+   "western"
+  ],
+  "asked": "on",
+  "meaning": "Water and a sheep: a sheep's wool floating on the ocean.",
+  "reading": "YOH (よう): 'yo!' the ocean."
+ },
+ "k:員": {
+  "meanings": [
+   "member",
+   "employee"
+  ],
+  "asked": "on",
+  "meaning": "A mouth over a shell: members count their money.",
+  "reading": "EEN (いん): in the group."
+ },
+ "k:動": {
+  "meanings": [
+   "move"
+  ],
+  "asked": "kun",
+  "meaning": "A heavy thing with power: it moves because of force.",
+  "reading": "OO-GOH (うご): 'ooh, go!' it's moving."
+ },
+ "k:野": {
+  "meanings": [
+   "field",
+   "plain",
+   "wild"
+  ],
+  "asked": "kun",
+  "meaning": "A village with a spear and a hook: the wild fields outside the village.",
+  "reading": "NOH (の): 'no!' it's wild out there."
+ },
+ "k:着": {
+  "meanings": [
+   "wear",
+   "arrive"
+  ],
+  "asked": "kun",
+  "meaning": "A sheep with a king and an eye: put on the wool and arrive.",
+  "reading": "KEY (き): put the KEY on, arrive."
+ },
+ "k:待": {
+  "meanings": [
+   "wait"
+  ],
+  "asked": "kun",
+  "meaning": "A step before a temple: wait on the road.",
+  "reading": "MAH (ま): 'ma', wait!"
+ }
 }

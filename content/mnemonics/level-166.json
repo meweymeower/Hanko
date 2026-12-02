@@ -1,12 +1,92 @@
 {
-  "k:駄": { "meanings": ["pack horse", "worthless"], "asked": "on", "meaning": "A horse with a big load and a dot: a pack horse carrying a heavy load.", "reading": "DAH (だ): DAH, the pack horse." },
-  "k:奮": { "meanings": ["stirred up", "rouse"], "asked": "on", "meaning": "A big field with a short-tailed bird: a big bird stirs up the field.", "reading": "FOON (ふん): FOON, stirred up." },
-  "k:涯": { "meanings": ["horizon", "shore"], "asked": "on", "meaning": "A splash, ground and a cliff: the splash meets the cliff at the horizon.", "reading": "GUY (がい): a GUY at the horizon." },
-  "k:巧": { "meanings": ["skilled", "adroit"], "asked": "on", "meaning": "A girder and a wrap: a girder wrapped skillfully.", "reading": "KOH (こう): KOH, skilled." },
-  "k:把": { "meanings": ["grasp", "bundle"], "asked": "on", "meaning": "A hand on left and a coil: grasp the coil.", "reading": "HAH (は): HAH, grasp it." },
-  "k:仰": { "meanings": ["look up", "face-up"], "asked": "on", "meaning": "A leaning person and a seal: a person looks up.", "reading": "GYOH (ぎょう): GYO, look up." },
-  "k:后": { "meanings": ["empress", "queen"], "asked": "on", "meaning": "A hatchet, a mouth and a hook: the empress commands with her mouth.", "reading": "KOH (こう): KOH, empress." },
-  "k:邪": { "meanings": ["wicked", "wrong"], "asked": "on", "meaning": "Fangs in a town on right: a wicked fanged town.", "reading": "JAH (じゃ): JAH, wicked." },
-  "k:晶": { "meanings": ["crystal", "sparkle"], "asked": "on", "meaning": "Three suns: crystal sparkles.", "reading": "SHOH (しょう): SHOW the crystal." },
-  "k:洞": { "meanings": ["cave", "den"], "asked": "on", "meaning": "A splash, a frame and a mouth: a splash in the frame of a cave mouth.", "reading": "DOH (どう): DOH, the cave." }
+ "k:駄": {
+  "meanings": [
+   "pack horse",
+   "worthless"
+  ],
+  "asked": "on",
+  "meaning": "A horse with a big load and a dot: a pack horse carrying a heavy load.",
+  "reading": "DAH (だ): DAH, the pack horse."
+ },
+ "k:奮": {
+  "meanings": [
+   "stirred up",
+   "rouse"
+  ],
+  "asked": "on",
+  "meaning": "A big field with a short-tailed bird: a big bird stirs up the field.",
+  "reading": "FOON (ふん): FOON, stirred up."
+ },
+ "k:涯": {
+  "meanings": [
+   "horizon",
+   "shore"
+  ],
+  "asked": "on",
+  "meaning": "A splash, ground and a cliff: the splash meets the cliff at the horizon.",
+  "reading": "GUY (がい): a GUY at the horizon."
+ },
+ "k:巧": {
+  "meanings": [
+   "skilled",
+   "adroit"
+  ],
+  "asked": "on",
+  "meaning": "A girder and a wrap: a girder wrapped skillfully.",
+  "reading": "KOH (こう): KOH, skilled."
+ },
+ "k:把": {
+  "meanings": [
+   "grasp",
+   "bundle"
+  ],
+  "asked": "on",
+  "meaning": "A hand on left and a coil: grasp the coil.",
+  "reading": "HAH (は): HAH, grasp it."
+ },
+ "k:仰": {
+  "meanings": [
+   "look up",
+   "face-up"
+  ],
+  "asked": "on",
+  "meaning": "A leaning person and a seal: a person looks up.",
+  "reading": "GYOH (ぎょう): GYO, look up."
+ },
+ "k:后": {
+  "meanings": [
+   "empress",
+   "queen"
+  ],
+  "asked": "on",
+  "meaning": "A hatchet, a mouth and a hook: the empress commands with her mouth.",
+  "reading": "KOH (こう): KOH, empress."
+ },
+ "k:邪": {
+  "meanings": [
+   "wicked",
+   "wrong"
+  ],
+  "asked": "on",
+  "meaning": "Fangs in a town on right: a wicked fanged town.",
+  "reading": "JAH (じゃ): JAH, wicked."
+ },
+ "k:晶": {
+  "meanings": [
+   "crystal",
+   "crystallize"
+  ],
+  "asked": "on",
+  "meaning": "Three suns: crystal sparkles.",
+  "reading": "SHOH (しょう): SHOW the crystal."
+ },
+ "k:洞": {
+  "meanings": [
+   "cave",
+   "den"
+  ],
+  "asked": "on",
+  "meaning": "A splash, a frame and a mouth: a splash in the frame of a cave mouth.",
+  "reading": "DOH (どう): DOH, the cave."
+ }
 }

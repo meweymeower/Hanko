@@ -1,17 +1,114 @@
 {
-  "r:凵": { "meanings": ["pit"], "meaning": "An open pit dug in the ground." },
-  "r:氵": { "meanings": ["splash"], "meaning": "Three drops of water splashing down the left side." },
-  "r:矢": { "meanings": ["arrow"], "meaning": "An arrow with a feathered tail and a pointed tip." },
-  "r:歹": { "meanings": ["bones"], "meaning": "A pile of old bones with a stick through them." },
-  "r:禾": { "meanings": ["grain"], "meaning": "A stalk of grain bowing under the weight of its ears." },
-
-  "k:京": { "meanings": ["capital"], "asked": "on", "meaning": "A lid over a mouth and a tiny person: a small figure at the capital's gate.", "reading": "KYO (きょう): KYOto was the capital." },
-  "k:思": { "meanings": ["think"], "asked": "kun", "meaning": "A field above a heart: the thoughts in your heart's field.", "reading": "OH-MOH (おも): 'oh, mo!' I think more." },
-  "k:安": { "meanings": ["cheap", "relaxed", "safe"], "asked": "kun", "meaning": "A woman under a roof: safe, relaxed, and cheap to live in.", "reading": "YAH-SOO (やす): 'ya, sue!' it's cheap." },
-  "k:画": { "meanings": ["picture", "stroke"], "asked": "on", "meaning": "A field inside a pit, with a line on top: a picture framed.", "reading": "GAH (が): 'gah!' what a picture." },
-  "k:海": { "meanings": ["sea", "ocean"], "asked": "kun", "meaning": "Water splashing by a mother: the sea is the mother of all waters.", "reading": "OO-MEE (うみ): 'ooh, me!' I swim in the sea." },
-  "k:知": { "meanings": ["know"], "asked": "on", "meaning": "An arrow and a mouth: words hit the target when you know.", "reading": "CHEE (ち): CHEESE is what I know." },
-  "k:死": { "meanings": ["death", "die"], "asked": "on", "meaning": "A single line over an evening of bones: death.", "reading": "SHE (し): SHE has died." },
-  "k:私": { "meanings": ["I", "me", "private"], "asked": "kun", "meaning": "Grain and an elbow: my own private grain, mine.", "reading": "WAH-TAH-SHEE (わたし): 'what a she', I say, about myself." },
-  "k:有": { "meanings": ["have", "exist"], "asked": "on", "meaning": "A slash, a line and the moon: you have the moon in your hands.", "reading": "YOU (ゆう): YOU have it." }
+ "r:凵": {
+  "meanings": [
+   "pit"
+  ],
+  "meaning": "An open pit dug in the ground."
+ },
+ "r:氵": {
+  "meanings": [
+   "splash"
+  ],
+  "meaning": "Three drops of water splashing down the left side."
+ },
+ "r:矢": {
+  "meanings": [
+   "arrow"
+  ],
+  "meaning": "An arrow with a feathered tail and a pointed tip."
+ },
+ "r:歹": {
+  "meanings": [
+   "bones"
+  ],
+  "meaning": "A pile of old bones with a stick through them."
+ },
+ "r:禾": {
+  "meanings": [
+   "grain"
+  ],
+  "meaning": "A stalk of grain bowing under the weight of its ears."
+ },
+ "k:京": {
+  "meanings": [
+   "capital"
+  ],
+  "asked": "on",
+  "meaning": "A lid over a mouth and a tiny person: a small figure at the capital's gate.",
+  "reading": "KYO (きょう): KYOto was the capital."
+ },
+ "k:思": {
+  "meanings": [
+   "suppose",
+   "believe",
+   "think of"
+  ],
+  "asked": "kun",
+  "meaning": "A field above a heart: the thoughts in your heart's field.",
+  "reading": "OH-MOH (おも): 'oh, mo!' I think more."
+ },
+ "k:安": {
+  "meanings": [
+   "cheap",
+   "relaxed",
+   "safe"
+  ],
+  "asked": "kun",
+  "meaning": "A woman under a roof: safe, relaxed, and cheap to live in.",
+  "reading": "YAH-SOO (やす): 'ya, sue!' it's cheap."
+ },
+ "k:画": {
+  "meanings": [
+   "picture",
+   "stroke"
+  ],
+  "asked": "on",
+  "meaning": "A field inside a pit, with a line on top: a picture framed.",
+  "reading": "GAH (が): 'gah!' what a picture."
+ },
+ "k:海": {
+  "meanings": [
+   "sea",
+   "ocean"
+  ],
+  "asked": "kun",
+  "meaning": "Water splashing by a mother: the sea is the mother of all waters.",
+  "reading": "OO-MEE (うみ): 'ooh, me!' I swim in the sea."
+ },
+ "k:知": {
+  "meanings": [
+   "know"
+  ],
+  "asked": "on",
+  "meaning": "An arrow and a mouth: words hit the target when you know.",
+  "reading": "CHEE (ち): CHEESE is what I know."
+ },
+ "k:死": {
+  "meanings": [
+   "death",
+   "die"
+  ],
+  "asked": "on",
+  "meaning": "A single line over an evening of bones: death.",
+  "reading": "SHE (し): SHE has died."
+ },
+ "k:私": {
+  "meanings": [
+   "I",
+   "me",
+   "private"
+  ],
+  "asked": "kun",
+  "meaning": "Grain and an elbow: my own private grain, mine.",
+  "reading": "WAH-TAH-SHEE (わたし): 'what a she', I say, about myself."
+ },
+ "k:有": {
+  "meanings": [
+   "have",
+   "exist"
+  ],
+  "asked": "on",
+  "meaning": "A slash, a line and the moon: you have the moon in your hands.",
+  "reading": "YOU (ゆう): YOU have it."
+ }
 }

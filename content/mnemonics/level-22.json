@@ -1,17 +1,113 @@
 {
-  "r:卩": { "meanings": ["seal"], "meaning": "A kneeling figure stamping a seal." },
-  "r:羊": { "meanings": ["sheep"], "meaning": "A sheep's head with two curled horns and a thick neck." },
-  "r:耒": { "meanings": ["plow"], "meaning": "A wooden plow with a handle and prongs." },
-  "r:⻖": { "meanings": ["mound"], "meaning": "A hill: a steep slope with a ridge on top." },
-  "r:隹": { "meanings": ["short-tailed bird"], "meaning": "A small bird with a stubby tail, perched on a branch." },
-
-  "k:服": { "meanings": ["clothes", "clothing"], "asked": "on", "meaning": "A moon, a claw and a seal: clothes you pull on in the moonlight.", "reading": "FOO-KOO (ふく): FUCKsia colored clothes." },
-  "k:業": { "meanings": ["business", "industry", "work"], "asked": "on", "meaning": "Sheep, a plow and a tree: farm business.", "reading": "GYOH (ぎょう): 'gee, oh!' business is booming." },
-  "k:開": { "meanings": ["open"], "asked": "kun", "meaning": "A gate and clasped hands: two hands open the gate.", "reading": "AH (あ): 'ah!' the door opens." },
-  "k:院": { "meanings": ["institution", "hospital"], "asked": "on", "meaning": "A mound and a canopy over a beginning: a hospital on a hill.", "reading": "EEN (いん): in the hospital." },
-  "k:集": { "meanings": ["gather"], "asked": "kun", "meaning": "A short-tailed bird on a tree: birds gather on the branch.", "reading": "AH-TSOO (あつ): 'a-two' gathered." },
-  "k:始": { "meanings": ["begin", "start"], "asked": "kun", "meaning": "A woman, an elbow and a mouth: the start of a conversation.", "reading": "HAH-JEE-MEH (はじ): 'ha, gee, may' we start." },
-  "k:運": { "meanings": ["carry", "luck"], "asked": "on", "meaning": "A road and a cart under a cover: luck carried by the cart.", "reading": "OON (うん): 'oon!' what luck." },
-  "k:終": { "meanings": ["end", "finish"], "asked": "on", "meaning": "String, a thread and a dragging foot: the string ends.", "reading": "SHOE (しゅう): put on your SHOE, it's finished." },
-  "k:転": { "meanings": ["turn", "revolve"], "asked": "on", "meaning": "A cart with a pair and an elbow: the wheels turn.", "reading": "TEN (てん): TEN turns." }
+ "r:卩": {
+  "meanings": [
+   "seal"
+  ],
+  "meaning": "A kneeling figure stamping a seal."
+ },
+ "r:羊": {
+  "meanings": [
+   "sheep"
+  ],
+  "meaning": "A sheep's head with two curled horns and a thick neck."
+ },
+ "r:耒": {
+  "meanings": [
+   "plow"
+  ],
+  "meaning": "A wooden plow with a handle and prongs."
+ },
+ "r:⻖": {
+  "meanings": [
+   "mound"
+  ],
+  "meaning": "A hill: a steep slope with a ridge on top."
+ },
+ "r:隹": {
+  "meanings": [
+   "short-tailed bird"
+  ],
+  "meaning": "A small bird with a stubby tail, perched on a branch."
+ },
+ "k:服": {
+  "meanings": [
+   "clothes",
+   "clothing"
+  ],
+  "asked": "on",
+  "meaning": "A moon, a claw and a seal: clothes you pull on in the moonlight.",
+  "reading": "FOO-KOO (ふく): FUCKsia colored clothes."
+ },
+ "k:業": {
+  "meanings": [
+   "business",
+   "industry",
+   "work"
+  ],
+  "asked": "on",
+  "meaning": "Sheep, a plow and a tree: farm business.",
+  "reading": "GYOH (ぎょう): 'gee, oh!' business is booming."
+ },
+ "k:開": {
+  "meanings": [
+   "open"
+  ],
+  "asked": "kun",
+  "meaning": "A gate and clasped hands: two hands open the gate.",
+  "reading": "AH (あ): 'ah!' the door opens."
+ },
+ "k:院": {
+  "meanings": [
+   "institution",
+   "hospital"
+  ],
+  "asked": "on",
+  "meaning": "A mound and a canopy over a beginning: a hospital on a hill.",
+  "reading": "EEN (いん): in the hospital."
+ },
+ "k:集": {
+  "meanings": [
+   "gather"
+  ],
+  "asked": "kun",
+  "meaning": "A short-tailed bird on a tree: birds gather on the branch.",
+  "reading": "AH-TSOO (あつ): 'a-two' gathered."
+ },
+ "k:始": {
+  "meanings": [
+   "begin",
+   "start"
+  ],
+  "asked": "kun",
+  "meaning": "A woman, an elbow and a mouth: the start of a conversation.",
+  "reading": "HAH-JEE-MEH (はじ): 'ha, gee, may' we start."
+ },
+ "k:運": {
+  "meanings": [
+   "carry",
+   "luck",
+   "transport"
+  ],
+  "asked": "on",
+  "meaning": "A road and a cart under a cover: luck carried by the cart.",
+  "reading": "OON (うん): 'oon!' what luck."
+ },
+ "k:終": {
+  "meanings": [
+   "end",
+   "finish"
+  ],
+  "asked": "on",
+  "meaning": "String, a thread and a dragging foot: the string ends.",
+  "reading": "SHOE (しゅう): put on your SHOE, it's finished."
+ },
+ "k:転": {
+  "meanings": [
+   "turn",
+   "revolve"
+  ],
+  "asked": "on",
+  "meaning": "A cart with a pair and an elbow: the wheels turn.",
+  "reading": "TEN (てん): TEN turns."
+ }
 }

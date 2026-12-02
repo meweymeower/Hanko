@@ -1,12 +1,89 @@
 {
-"r:爻": {"meanings": ["crossed lines"], "meaning": "Four slashes crossed in two rows, like a woven lattice of crossing lines."},
-"k:爾": {"meanings": ["thou", "you (old)"], "asked": "on", "meaning": "A pole, line, legs and frame over crossed lines: an old lattice screen from which someone says 'thou'.", "reading": "JEE (じ): 'gee', thou art here."},
-"k:玖": {"meanings": ["nine (formal)", "black jewel"], "asked": "on", "meaning": "A king beside a long time: a king keeps a black jewel for a long time, and the formal nine.", "reading": "KYOO (きゅう): the king's 'queue' of nine jewels."},
-"k:琳": {"meanings": ["jewel", "tinkling jewel"], "asked": "on", "meaning": "A king with two trees: the king's jewelry hangs from trees and tinkles.", "reading": "REEN (りん): a 'ring' tinkles."},
-"k:瑚": {"meanings": ["coral"], "asked": "on", "meaning": "A king, a moon, a mouth and a cross: the king wears a coral jewel under the moon.", "reading": "KOH (こ): the 'coat' of coral."},
-"k:瑳": {"meanings": ["polish", "gem luster"], "asked": "on", "meaning": "A king, a slash, a girder and a sheep: polishing a gem with sheep wool until it gleams.", "reading": "SAH (さ): 'saw' it shine after polishing."},
-"k:瑶": {"meanings": ["beautiful jewel", "jade"], "asked": "on", "meaning": "A king, talons, a can and a pit: a king's jade fished from a pit by talons.", "reading": "YOH (よう): 'yo!' lovely jade."},
-"k:痘": {"meanings": ["smallpox", "pox"], "asked": "on", "meaning": "A sickbed with a bean and a mouth: pox spots like beans cover the sick patient.", "reading": "TOH (とう): 'toe' pox."},
-"k:眸": {"meanings": ["pupil", "eye pupil"], "asked": "on", "meaning": "An eye beside a cow and an elbow: the cow's eye pupil is round and dark.", "reading": "BOH (ぼう): the pupil gets 'bowed' at."},
-"k:碩": {"meanings": ["eminent", "great"], "asked": "on", "meaning": "A stone, a shell and an eye with a page: a great scholar holds a stone and a page and is eminent.", "reading": "SEH-KEE (せき): the 'sheck' of the great person."}
+ "r:爻": {
+  "meanings": [
+   "crossed lines"
+  ],
+  "meaning": "Four slashes crossed in two rows, like a woven lattice of crossing lines."
+ },
+ "k:爾": {
+  "meanings": [
+   "thou",
+   "you (old)"
+  ],
+  "asked": "on",
+  "meaning": "A pole, line, legs and frame over crossed lines: an old lattice screen from which someone says 'thou'.",
+  "reading": "JEE (じ): 'gee', thou art here."
+ },
+ "k:玖": {
+  "meanings": [
+   "nine (formal)",
+   "black jewel"
+  ],
+  "asked": "on",
+  "meaning": "A king beside a long time: a king keeps a black jewel for a long time, and the formal nine.",
+  "reading": "KYOO (きゅう): the king's 'queue' of nine jewels."
+ },
+ "k:琳": {
+  "meanings": [
+   "tinkling jewel",
+   "jewelry"
+  ],
+  "asked": "on",
+  "meaning": "A king with two trees: the king's jewelry hangs from trees and tinkles.",
+  "reading": "REEN (りん): a 'ring' tinkles."
+ },
+ "k:瑚": {
+  "meanings": [
+   "coral"
+  ],
+  "asked": "on",
+  "meaning": "A king, a moon, a mouth and a cross: the king wears a coral jewel under the moon.",
+  "reading": "KOH (こ): the 'coat' of coral."
+ },
+ "k:瑳": {
+  "meanings": [
+   "gem luster",
+   "white luster",
+   "artful smile"
+  ],
+  "asked": "on",
+  "meaning": "A king, a slash, a girder and a sheep: polishing a gem with sheep wool until it gleams.",
+  "reading": "SAH (さ): 'saw' it shine after polishing."
+ },
+ "k:瑶": {
+  "meanings": [
+   "beautiful jewel",
+   "jade"
+  ],
+  "asked": "on",
+  "meaning": "A king, talons, a can and a pit: a king's jade fished from a pit by talons.",
+  "reading": "YOH (よう): 'yo!' lovely jade."
+ },
+ "k:痘": {
+  "meanings": [
+   "smallpox",
+   "pox"
+  ],
+  "asked": "on",
+  "meaning": "A sickbed with a bean and a mouth: pox spots like beans cover the sick patient.",
+  "reading": "TOH (とう): 'toe' pox."
+ },
+ "k:眸": {
+  "meanings": [
+   "eye pupil",
+   "eyes"
+  ],
+  "asked": "on",
+  "meaning": "An eye beside a cow and an elbow: the cow's eye pupil is round and dark.",
+  "reading": "BOH (ぼう): the pupil gets 'bowed' at."
+ },
+ "k:碩": {
+  "meanings": [
+   "eminent",
+   "great"
+  ],
+  "asked": "on",
+  "meaning": "A stone, a shell and an eye with a page: a great scholar holds a stone and a page and is eminent.",
+  "reading": "SEH-KEE (せき): the 'sheck' of the great person."
+ }
 }

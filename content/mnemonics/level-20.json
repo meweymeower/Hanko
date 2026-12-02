@@ -1,21 +1,137 @@
 {
-  "r:冫": { "meanings": ["ice"], "meaning": "Two drops of ice, frozen on the left." },
-  "r:匚": { "meanings": ["box"], "meaning": "A box with its lid off, open to the right." },
-  "r:竹": { "meanings": ["bamboo"], "meaning": "Two stalks of bamboo with leaves on top." },
-  "r:貝": { "meanings": ["shell"], "meaning": "A cowrie shell, once used as money." },
-  "r:罒": { "meanings": ["net"], "meaning": "A fishing net laid sideways." },
-  "r:ヨ": { "meanings": ["comb"], "meaning": "A comb with three teeth, facing right." },
-  "r:癶": { "meanings": ["footsteps"], "meaning": "Two footprints splayed apart, walking away." },
-  "r:辛": { "meanings": ["needle"], "meaning": "A needle with a stand: sharp, spicy and bitter." },
-  "r:扌": { "meanings": ["hand on left"], "meaning": "A hand drawn small on the left side, reaching out." },
-
-  "k:楽": { "meanings": ["music", "comfort", "fun"], "asked": "on", "meaning": "White over wood and ice: a lute made of wood, played for fun.", "reading": "GAH-KOO (がく): the GOCK-oo plays music." },
-  "k:医": { "meanings": ["doctor", "medicine"], "asked": "on", "meaning": "An arrow in a box: the doctor's kit includes an arrow-shaped lancet.", "reading": "EE (い): 'ee, ow!' goes to the doctor." },
-  "k:答": { "meanings": ["answer"], "asked": "kun", "meaning": "Bamboo, a roof and a mouth: the answer is written on a bamboo slip.", "reading": "KOH-TAH (こた): 'coat, ah!' that's the answer." },
-  "k:買": { "meanings": ["buy"], "asked": "kun", "meaning": "A net over a shell: buy up the shells with a net.", "reading": "KAH (か): 'car', I want to buy." },
-  "k:事": { "meanings": ["matter", "thing", "fact"], "asked": "on", "meaning": "A line, a mouth, a hook and a comb: the matter at hand.", "reading": "JEE (じ): 'gee, that matter'." },
-  "k:発": { "meanings": ["departure", "emit", "start"], "asked": "on", "meaning": "Footsteps on stilts with a two: departure begins with a first step.", "reading": "HAH-TSOO (はつ): 'hot sue!' we depart." },
-  "k:新": { "meanings": ["new"], "asked": "on", "meaning": "Standing, a needle and a tree beside a hatchet: new wood from the axe.", "reading": "SHEEN (しん): a SHINy new thing." },
-  "k:度": { "meanings": ["degree", "times"], "asked": "on", "meaning": "A shelter, a claw and ground: counting degrees on a ruler.", "reading": "DOH (ど): 'doh!' it's ninety degrees." },
-  "k:持": { "meanings": ["hold", "have"], "asked": "kun", "meaning": "A hand on the left and a temple: hold it carefully.", "reading": "MOH (も): 'mo' for me to hold." }
+ "r:冫": {
+  "meanings": [
+   "ice"
+  ],
+  "meaning": "Two drops of ice, frozen on the left."
+ },
+ "r:匚": {
+  "meanings": [
+   "box"
+  ],
+  "meaning": "A box with its lid off, open to the right."
+ },
+ "r:竹": {
+  "meanings": [
+   "bamboo"
+  ],
+  "meaning": "Two stalks of bamboo with leaves on top."
+ },
+ "r:貝": {
+  "meanings": [
+   "shell"
+  ],
+  "meaning": "A cowrie shell, once used as money."
+ },
+ "r:罒": {
+  "meanings": [
+   "net"
+  ],
+  "meaning": "A fishing net laid sideways."
+ },
+ "r:ヨ": {
+  "meanings": [
+   "comb"
+  ],
+  "meaning": "A comb with three teeth, facing right."
+ },
+ "r:癶": {
+  "meanings": [
+   "footsteps"
+  ],
+  "meaning": "Two footprints splayed apart, walking away."
+ },
+ "r:辛": {
+  "meanings": [
+   "needle"
+  ],
+  "meaning": "A needle with a stand: sharp, spicy and bitter."
+ },
+ "r:扌": {
+  "meanings": [
+   "hand on left"
+  ],
+  "meaning": "A hand drawn small on the left side, reaching out."
+ },
+ "k:楽": {
+  "meanings": [
+   "music",
+   "comfort",
+   "fun"
+  ],
+  "asked": "on",
+  "meaning": "White over wood and ice: a lute made of wood, played for fun.",
+  "reading": "GAH-KOO (がく): the GOCK-oo plays music."
+ },
+ "k:医": {
+  "meanings": [
+   "doctor",
+   "medicine"
+  ],
+  "asked": "on",
+  "meaning": "An arrow in a box: the doctor's kit includes an arrow-shaped lancet.",
+  "reading": "EE (い): 'ee, ow!' goes to the doctor."
+ },
+ "k:答": {
+  "meanings": [
+   "answer"
+  ],
+  "asked": "kun",
+  "meaning": "Bamboo, a roof and a mouth: the answer is written on a bamboo slip.",
+  "reading": "KOH-TAH (こた): 'coat, ah!' that's the answer."
+ },
+ "k:買": {
+  "meanings": [
+   "buy"
+  ],
+  "asked": "kun",
+  "meaning": "A net over a shell: buy up the shells with a net.",
+  "reading": "KAH (か): 'car', I want to buy."
+ },
+ "k:事": {
+  "meanings": [
+   "matter",
+   "thing",
+   "fact"
+  ],
+  "asked": "on",
+  "meaning": "A line, a mouth, a hook and a comb: the matter at hand.",
+  "reading": "JEE (じ): 'gee, that matter'."
+ },
+ "k:発": {
+  "meanings": [
+   "departure",
+   "emit",
+   "start"
+  ],
+  "asked": "on",
+  "meaning": "Footsteps on stilts with a two: departure begins with a first step.",
+  "reading": "HAH-TSOO (はつ): 'hot sue!' we depart."
+ },
+ "k:新": {
+  "meanings": [
+   "new"
+  ],
+  "asked": "on",
+  "meaning": "Standing, a needle and a tree beside a hatchet: new wood from the axe.",
+  "reading": "SHEEN (しん): a SHINy new thing."
+ },
+ "k:度": {
+  "meanings": [
+   "degree",
+   "times"
+  ],
+  "asked": "on",
+  "meaning": "A shelter, a claw and ground: counting degrees on a ruler.",
+  "reading": "DOH (ど): 'doh!' it's ninety degrees."
+ },
+ "k:持": {
+  "meanings": [
+   "hold",
+   "have"
+  ],
+  "asked": "kun",
+  "meaning": "A hand on the left and a temple: hold it carefully.",
+  "reading": "MOH (も): 'mo' for me to hold."
+ }
 }

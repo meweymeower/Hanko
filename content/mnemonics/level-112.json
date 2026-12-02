@@ -37,8 +37,8 @@
  },
  "k:載": {
   "meanings": [
-   "ride",
-   "board"
+   "load",
+   "publish"
   ],
   "asked": "on",
   "meaning": "A cart over ground with a halberd stuck in it: soldiers board the cart.",
@@ -65,7 +65,8 @@
  "k:訴": {
   "meanings": [
    "sue",
-   "appeal"
+   "appeal",
+   "accuse"
   ],
   "asked": "on",
   "meaning": "Speech and a hatchet with a dot: you chop at your opponent with words and sue.",

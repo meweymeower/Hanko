@@ -29,7 +29,8 @@
  "k:随": {
   "meanings": [
    "follow",
-   "accompany"
+   "accompany",
+   "during"
   ],
   "asked": "on",
   "meaning": "A hill and a walk with flesh: follow along the hill road.",
@@ -64,8 +65,8 @@
  },
  "k:壌": {
   "meanings": [
-   "soil",
-   "earth"
+   "loam",
+   "fertile land"
   ],
   "asked": "on",
   "meaning": "Clothes and soil with legs: soil covered like clothing.",
@@ -73,7 +74,7 @@
  },
  "k:舗": {
   "meanings": [
-   "shop",
+   "storefront",
    "pave"
   ],
   "asked": "on",
@@ -82,8 +83,8 @@
  },
  "k:騰": {
   "meanings": [
-   "rise",
-   "soar"
+   "soar",
+   "leap up"
   ],
   "asked": "on",
   "meaning": "Flesh and a horse, two people and a big: a horse leaps up.",

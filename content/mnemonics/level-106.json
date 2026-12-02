@@ -1,12 +1,92 @@
 {
-  "k:幻": { "meanings": ["illusion", "vision"], "asked": "on", "meaning": "A thread dangling in air: a fine thread you cannot hold is an illusion.", "reading": "GEN (げん): GEN sees an illusion." },
-  "k:句": { "meanings": ["phrase", "clause"], "asked": "on", "meaning": "A mouth wrapped up: a phrase wrapped in your mouth.", "reading": "KOO (く): COO a phrase." },
-  "k:僧": { "meanings": ["monk", "priest"], "asked": "on", "meaning": "A leaning person with twins over a sun field: a monk leaning in prayer.", "reading": "SOH (そう): SO the monk prays." },
-  "k:弓": { "meanings": ["bow"], "asked": "on", "meaning": "A drawn bow with its string curved.", "reading": "KYOO (きゅう): CUE the bow." },
-  "k:禅": { "meanings": ["Zen"], "asked": "on", "meaning": "An altar and a single field: sit at the altar in silence for Zen.", "reading": "ZEN (ぜん): ZEN." },
-  "k:汽": { "meanings": ["steam", "vapor"], "asked": "on", "meaning": "Splash and steam: water becomes steam.", "reading": "KEE (き): KEY, steam." },
-  "k:善": { "meanings": ["goodness", "virtue"], "asked": "on", "meaning": "A sheep and a mouth: a gentle sheep speaks goodness.", "reading": "ZEN (ぜん): ZEN is good." },
-  "k:節": { "meanings": ["season", "node"], "asked": "on", "meaning": "Bamboo, stubborn and a seal: the bamboo joint marks each season.", "reading": "SEH-tsoo (せつ): SET the season." },
-  "k:宙": { "meanings": ["midair", "space"], "asked": "on", "meaning": "A canopy over a pole and a sun field: the sky above the canopy is open space.", "reading": "CHOO (ちゅう): CHEW in midair." },
-  "k:閥": { "meanings": ["clique", "faction"], "asked": "on", "meaning": "A gate with a person and a spear: a faction guards the gate.", "reading": "BAH-tsoo (ばつ): BATS faction." }
+ "k:幻": {
+  "meanings": [
+   "illusion",
+   "vision"
+  ],
+  "asked": "on",
+  "meaning": "A thread dangling in air: a fine thread you cannot hold is an illusion.",
+  "reading": "GEN (げん): GEN sees an illusion."
+ },
+ "k:句": {
+  "meanings": [
+   "phrase",
+   "clause"
+  ],
+  "asked": "on",
+  "meaning": "A mouth wrapped up: a phrase wrapped in your mouth.",
+  "reading": "KOO (く): COO a phrase."
+ },
+ "k:僧": {
+  "meanings": [
+   "monk",
+   "priest"
+  ],
+  "asked": "on",
+  "meaning": "A leaning person with twins over a sun field: a monk leaning in prayer.",
+  "reading": "SOH (そう): SO the monk prays."
+ },
+ "k:弓": {
+  "meanings": [
+   "archery bow",
+   "violin bow"
+  ],
+  "asked": "on",
+  "meaning": "A drawn bow with its string curved.",
+  "reading": "KYOO (きゅう): CUE the bow."
+ },
+ "k:禅": {
+  "meanings": [
+   "Zen"
+  ],
+  "asked": "on",
+  "meaning": "An altar and a single field: sit at the altar in silence for Zen.",
+  "reading": "ZEN (ぜん): ZEN."
+ },
+ "k:汽": {
+  "meanings": [
+   "vapor",
+   "steam power"
+  ],
+  "asked": "on",
+  "meaning": "Splash and steam: water becomes steam.",
+  "reading": "KEE (き): KEY, steam."
+ },
+ "k:善": {
+  "meanings": [
+   "goodness",
+   "virtue"
+  ],
+  "asked": "on",
+  "meaning": "A sheep and a mouth: a gentle sheep speaks goodness.",
+  "reading": "ZEN (ぜん): ZEN is good."
+ },
+ "k:節": {
+  "meanings": [
+   "occasion",
+   "node",
+   "verse"
+  ],
+  "asked": "on",
+  "meaning": "Bamboo, stubborn and a seal: the bamboo joint marks each season.",
+  "reading": "SEH-tsoo (せつ): SET the season."
+ },
+ "k:宙": {
+  "meanings": [
+   "midair",
+   "space"
+  ],
+  "asked": "on",
+  "meaning": "A canopy over a pole and a sun field: the sky above the canopy is open space.",
+  "reading": "CHOO (ちゅう): CHEW in midair."
+ },
+ "k:閥": {
+  "meanings": [
+   "clique",
+   "faction"
+  ],
+  "asked": "on",
+  "meaning": "A gate with a person and a spear: a faction guards the gate.",
+  "reading": "BAH-tsoo (ばつ): BATS faction."
+ }
 }

@@ -1,12 +1,93 @@
 {
-  "k:汗": { "meanings": ["sweat", "perspire"], "asked": "on", "meaning": "A splash and a shield: you hold a shield in the sun and splash with sweat.", "reading": "KAHN (かん): the sweat drips into a CAN (かん)." },
-  "k:菓": { "meanings": ["candy", "sweets"], "asked": "on", "meaning": "Grass on top of a field and a tree: an orchard of fruit trees growing in the grass gives you sweet candy.", "reading": "KAH (か): 'KAH!' the kid tosses candy into a CAR (か)." },
-  "k:極": { "meanings": ["extreme", "pole", "end"], "asked": "on", "meaning": "A tree, a claw, a mouth and a line: the tree stands at the pole, where you claw and shout from the extreme end of the world.", "reading": "KYOH-koo (きょく): the KYOKU of extreme cold." },
-  "k:昇": { "meanings": ["rise", "ascend"], "asked": "on", "meaning": "A sun, clasped hands and a cross: clasped hands cheer as the sun rises over the cross.", "reading": "SHOH (しょう): 'SHOW!' the sun rises on stage." },
-  "k:悩": { "meanings": ["worry", "trouble"], "asked": "on", "meaning": "A heart on left, sparkles and a pit: the heart on left sinks into a pit while sparkles of worry fly around.", "reading": "NOH (のう): 'NO!' you worry." },
-  "k:濃": { "meanings": ["thick", "concentrated"], "asked": "on", "meaning": "Splash, clothes, a pole, a cliff and a sun: splash thick syrup on your robe under a cliff-side sun and it stays concentrated.", "reading": "NOH (のう): 'NO, it's thick!' (のう)." },
-  "k:胃": { "meanings": ["stomach"], "asked": "on", "meaning": "A field on a moon: the stomach is a round field in your body's moon-like belly.", "reading": "EE (い): 'ee!' cries the stomach when it's full." },
-  "k:移": { "meanings": ["shift", "move"], "asked": "on", "meaning": "Grain and evening: you shift the grain at evening to a new barn.", "reading": "EE (い): 'ee!' shift to the next place." },
-  "k:録": { "meanings": ["record", "register"], "asked": "on", "meaning": "Gold, a comb, a water drop and a tail: on gold records, a comb and water drop mark each record with a tail.", "reading": "ROH-koo (ろく): the rocker's record, ROCK-oo." },
-  "k:券": { "meanings": ["ticket", "voucher"], "asked": "on", "meaning": "A line, a pair of big people and a sword: two big people cut a ticket in half with a sword.", "reading": "KEN (けん): Ken holds the ticket." }
+ "k:汗": {
+  "meanings": [
+   "sweat",
+   "perspire"
+  ],
+  "asked": "on",
+  "meaning": "A splash and a shield: you hold a shield in the sun and splash with sweat.",
+  "reading": "KAHN (かん): the sweat drips into a CAN (かん)."
+ },
+ "k:菓": {
+  "meanings": [
+   "candy",
+   "sweets"
+  ],
+  "asked": "on",
+  "meaning": "Grass on top of a field and a tree: an orchard of fruit trees growing in the grass gives you sweet candy.",
+  "reading": "KAH (か): 'KAH!' the kid tosses candy into a CAR (か)."
+ },
+ "k:極": {
+  "meanings": [
+   "extreme",
+   "pole",
+   "end"
+  ],
+  "asked": "on",
+  "meaning": "A tree, a claw, a mouth and a line: the tree stands at the pole, where you claw and shout from the extreme end of the world.",
+  "reading": "KYOH-koo (きょく): the KYOKU of extreme cold."
+ },
+ "k:昇": {
+  "meanings": [
+   "rise",
+   "ascend"
+  ],
+  "asked": "on",
+  "meaning": "A sun, clasped hands and a cross: clasped hands cheer as the sun rises over the cross.",
+  "reading": "SHOH (しょう): 'SHOW!' the sun rises on stage."
+ },
+ "k:悩": {
+  "meanings": [
+   "worry",
+   "trouble"
+  ],
+  "asked": "on",
+  "meaning": "A heart on left, sparkles and a pit: the heart on left sinks into a pit while sparkles of worry fly around.",
+  "reading": "NOH (のう): 'NO!' you worry."
+ },
+ "k:濃": {
+  "meanings": [
+   "concentrated",
+   "dark",
+   "undiluted"
+  ],
+  "asked": "on",
+  "meaning": "Splash, clothes, a pole, a cliff and a sun: splash thick syrup on your robe under a cliff-side sun and it stays concentrated.",
+  "reading": "NOH (のう): 'NO, it's thick!' (のう)."
+ },
+ "k:胃": {
+  "meanings": [
+   "stomach"
+  ],
+  "asked": "on",
+  "meaning": "A field on a moon: the stomach is a round field in your body's moon-like belly.",
+  "reading": "EE (い): 'ee!' cries the stomach when it's full."
+ },
+ "k:移": {
+  "meanings": [
+   "shift",
+   "move"
+  ],
+  "asked": "on",
+  "meaning": "Grain and evening: you shift the grain at evening to a new barn.",
+  "reading": "EE (い): 'ee!' shift to the next place."
+ },
+ "k:録": {
+  "meanings": [
+   "record",
+   "register"
+  ],
+  "asked": "on",
+  "meaning": "Gold, a comb, a water drop and a tail: on gold records, a comb and water drop mark each record with a tail.",
+  "reading": "ROH-koo (ろく): the rocker's record, ROCK-oo."
+ },
+ "k:券": {
+  "meanings": [
+   "ticket",
+   "voucher"
+  ],
+  "asked": "on",
+  "meaning": "A line, a pair of big people and a sword: two big people cut a ticket in half with a sword.",
+  "reading": "KEN (けん): Ken holds the ticket."
+ }
 }

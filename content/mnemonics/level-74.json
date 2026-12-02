@@ -1,15 +1,103 @@
 {
-  "r:虍": { "meanings": ["tiger"], "meaning": "A tiger's striped head with a hook on top and fangs below." },
-  "r:鼻": { "meanings": ["snout"], "meaning": "A nose on top of a field of two hands, a big snout." },
-
-  "k:兵": { "meanings": ["soldier"], "asked": "on", "meaning": "A hatchet over a line and legs: the soldier's hatchet and legs.", "reading": "HEH-EE (へい): HEY, soldier." },
-  "k:細": { "meanings": ["thin", "slender"], "asked": "kun", "meaning": "Thread and a field: threads across a field are thin.", "reading": "HOH-SOH (ほそ): HOE, so thin." },
-  "k:劇": { "meanings": ["drama", "play"], "asked": "on", "meaning": "A tiger, a pig and a knife: a drama with a tiger, a pig and a knife.", "reading": "GEH-KEE (げき): GECKO plays drama." },
-  "k:署": { "meanings": ["police station"], "asked": "on", "meaning": "A net over the sun and a cane: nets and canes at the station.", "reading": "SHOH (しょ): SHOW at the station." },
-  "k:底": { "meanings": ["bottom"], "asked": "kun", "meaning": "A clan under a lean-to: the bottom of the lean-to.", "reading": "SOH-KOH (そこ): SO CO, bottom." },
-  "k:栄": { "meanings": ["prosper", "glory"], "asked": "on", "meaning": "Sparkle, a cover and a tree: a tree that sparkles prospers.", "reading": "AY (えい): AY, prosper." },
-  "k:塩": { "meanings": ["salt"], "asked": "kun", "meaning": "Ground, a dish and a mouth: salt on a dish tastes in the mouth.", "reading": "SHEE-OH (しお): SHE OH, salt." },
-  "k:恋": { "meanings": ["love", "romance"], "asked": "on", "meaning": "A heart under a lid and legs: heart legs run in love.", "reading": "REN (れん): REN loves." },
-  "k:干": { "meanings": ["dry"], "asked": "on", "meaning": "A shield: dry in the sun.", "reading": "KAHN (かん): CAN dries." },
-  "k:鼻": { "meanings": ["nose"], "asked": "kun", "meaning": "A snout with hands: the nose.", "reading": "HAH-NAH (はな): HA, NAh nose." }
+ "r:虍": {
+  "meanings": [
+   "tiger"
+  ],
+  "meaning": "A tiger's striped head with a hook on top and fangs below."
+ },
+ "r:鼻": {
+  "meanings": [
+   "snout"
+  ],
+  "meaning": "A nose on top of a field of two hands, a big snout."
+ },
+ "k:兵": {
+  "meanings": [
+   "soldier"
+  ],
+  "asked": "on",
+  "meaning": "A hatchet over a line and legs: the soldier's hatchet and legs.",
+  "reading": "HEH-EE (へい): HEY, soldier."
+ },
+ "k:細": {
+  "meanings": [
+   "thin",
+   "slender",
+   "narrow"
+  ],
+  "asked": "kun",
+  "meaning": "Thread and a field: threads across a field are thin.",
+  "reading": "HOH-SOH (ほそ): HOE, so thin."
+ },
+ "k:劇": {
+  "meanings": [
+   "drama",
+   "play"
+  ],
+  "asked": "on",
+  "meaning": "A tiger, a pig and a knife: a drama with a tiger, a pig and a knife.",
+  "reading": "GEH-KEE (げき): GECKO plays drama."
+ },
+ "k:署": {
+  "meanings": [
+   "police station"
+  ],
+  "asked": "on",
+  "meaning": "A net over the sun and a cane: nets and canes at the station.",
+  "reading": "SHOH (しょ): SHOW at the station."
+ },
+ "k:底": {
+  "meanings": [
+   "bottom"
+  ],
+  "asked": "kun",
+  "meaning": "A clan under a lean-to: the bottom of the lean-to.",
+  "reading": "SOH-KOH (そこ): SO CO, bottom."
+ },
+ "k:栄": {
+  "meanings": [
+   "prosper",
+   "glory",
+   "flourish"
+  ],
+  "asked": "on",
+  "meaning": "Sparkle, a cover and a tree: a tree that sparkles prospers.",
+  "reading": "AY (えい): AY, prosper."
+ },
+ "k:塩": {
+  "meanings": [
+   "salt"
+  ],
+  "asked": "kun",
+  "meaning": "Ground, a dish and a mouth: salt on a dish tastes in the mouth.",
+  "reading": "SHEE-OH (しお): SHE OH, salt."
+ },
+ "k:恋": {
+  "meanings": [
+   "romance",
+   "in love",
+   "yearn for"
+  ],
+  "asked": "on",
+  "meaning": "A heart under a lid and legs: heart legs run in love.",
+  "reading": "REN (れん): REN loves."
+ },
+ "k:干": {
+  "meanings": [
+   "dry",
+   "ebb",
+   "interfere"
+  ],
+  "asked": "on",
+  "meaning": "A shield: dry in the sun.",
+  "reading": "KAHN (かん): CAN dries."
+ },
+ "k:鼻": {
+  "meanings": [
+   "nose"
+  ],
+  "asked": "kun",
+  "meaning": "A snout with hands: the nose.",
+  "reading": "HAH-NAH (はな): HA, NAh nose."
+ }
 }

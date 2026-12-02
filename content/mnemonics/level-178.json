@@ -1,12 +1,96 @@
 {
-  "k:呈": {"meanings": ["display", "present", "offer"], "asked": "on", "meaning": "A king opens his mouth and presents his speech on a stage for all to see.", "reading": "TEH-ee (てい): the king says 'TAY, I display my crown!'"},
-  "k:疎": {"meanings": ["estranged", "distant", "neglect"], "asked": "on", "meaning": "A stop sign, a pole, a line and a mouth under a tree: you stop talking to your neighbor under the tree and grow distant from them.", "reading": "SOH (そ): 'so what?' you shrug at the friend you drifted from."},
-  "k:疾": {"meanings": ["swift", "rapidly"], "asked": "on", "meaning": "An arrow flies out of the sickbed: the patient bolts from the hospital rapidly.", "reading": "SHEE-tsoo (しつ): 'she's TSOO fast', the swift runner."},
-  "k:謡": {"meanings": ["noh song", "ballad", "sing"], "asked": "on", "meaning": "Speech with a claw and a shield over a pit: a singer shouts words at a shield on the edge of a pit, chanting a ballad.", "reading": "YOH (よう): 'yo!' the singer yells, starting the song."},
-  "k:鎌": {"meanings": ["sickle", "scythe"], "asked": "on", "meaning": "Gold metal with a king and twins on legs: a golden king reaps grain with a curved sickle.", "reading": "KEN (けん): KEN the farmer swings his sickle."},
-  "k:酷": {"meanings": ["cruel", "harsh"], "asked": "on", "meaning": "A slash, a mouth and ground beside a liquor jar: a drunk on the ground growls cruel words from his mouth.", "reading": "KOH-koo (こく): the cruel COKE-oo steals your cola."},
-  "k:痴": {"meanings": ["foolish", "stupid"], "asked": "on", "meaning": "A mouth, an arrow and a sickbed: a fool opens his mouth, shoots an arrow at himself and ends up in the sickbed.", "reading": "CHEE (ち): the foolish man says 'CHEE-se!' to everyone."},
-  "k:悠": {"meanings": ["leisurely", "long time"], "asked": "on", "meaning": "A leaning person with a pole, a heart and a whip: a calm person with a relaxed heart strolls along, never whipping himself to hurry.", "reading": "YOO (ゆう): 'you' have all the time in the world."},
-  "k:叙": {"meanings": ["narrate", "describe", "confer"], "asked": "on", "meaning": "Grain, a roof and a claw: a storyteller grabs a handful of grain and narrates the tale of the harvest.", "reading": "JOH (じょ): JOE narrates the story."},
-  "k:茎": {"meanings": ["stalk", "stem"], "asked": "on", "meaning": "Grass over a claw and the ground: the part of the grass that claws up out of the ground is the stalk.", "reading": "KEH-ee (けい): the stalk is KAY, the KEY to the plant."}
+ "k:呈": {
+  "meanings": [
+   "display",
+   "present",
+   "offer"
+  ],
+  "asked": "on",
+  "meaning": "A king opens his mouth and presents his speech on a stage for all to see.",
+  "reading": "TEH-ee (てい): the king says 'TAY, I display my crown!'"
+ },
+ "k:疎": {
+  "meanings": [
+   "estranged",
+   "distant",
+   "neglect"
+  ],
+  "asked": "on",
+  "meaning": "A stop sign, a pole, a line and a mouth under a tree: you stop talking to your neighbor under the tree and grow distant from them.",
+  "reading": "SOH (そ): 'so what?' you shrug at the friend you drifted from."
+ },
+ "k:疾": {
+  "meanings": [
+   "rapid",
+   "illness"
+  ],
+  "asked": "on",
+  "meaning": "An arrow flies out of the sickbed: the patient bolts from the hospital rapidly.",
+  "reading": "SHEE-tsoo (しつ): 'she's TSOO fast', the swift runner."
+ },
+ "k:謡": {
+  "meanings": [
+   "noh song",
+   "ballad",
+   "sing"
+  ],
+  "asked": "on",
+  "meaning": "Speech with a claw and a shield over a pit: a singer shouts words at a shield on the edge of a pit, chanting a ballad.",
+  "reading": "YOH (よう): 'yo!' the singer yells, starting the song."
+ },
+ "k:鎌": {
+  "meanings": [
+   "sickle",
+   "scythe"
+  ],
+  "asked": "on",
+  "meaning": "Gold metal with a king and twins on legs: a golden king reaps grain with a curved sickle.",
+  "reading": "KEN (けん): KEN the farmer swings his sickle."
+ },
+ "k:酷": {
+  "meanings": [
+   "cruel",
+   "harsh"
+  ],
+  "asked": "on",
+  "meaning": "A slash, a mouth and ground beside a liquor jar: a drunk on the ground growls cruel words from his mouth.",
+  "reading": "KOH-koo (こく): the cruel COKE-oo steals your cola."
+ },
+ "k:痴": {
+  "meanings": [
+   "stupid",
+   "fool"
+  ],
+  "asked": "on",
+  "meaning": "A mouth, an arrow and a sickbed: a fool opens his mouth, shoots an arrow at himself and ends up in the sickbed.",
+  "reading": "CHEE (ち): the foolish man says 'CHEE-se!' to everyone."
+ },
+ "k:悠": {
+  "meanings": [
+   "leisurely",
+   "long time"
+  ],
+  "asked": "on",
+  "meaning": "A leaning person with a pole, a heart and a whip: a calm person with a relaxed heart strolls along, never whipping himself to hurry.",
+  "reading": "YOO (ゆう): 'you' have all the time in the world."
+ },
+ "k:叙": {
+  "meanings": [
+   "narrate",
+   "describe",
+   "confer"
+  ],
+  "asked": "on",
+  "meaning": "Grain, a roof and a claw: a storyteller grabs a handful of grain and narrates the tale of the harvest.",
+  "reading": "JOH (じょ): JOE narrates the story."
+ },
+ "k:茎": {
+  "meanings": [
+   "stalk",
+   "stem"
+  ],
+  "asked": "on",
+  "meaning": "Grass over a claw and the ground: the part of the grass that claws up out of the ground is the stalk.",
+  "reading": "KEH-ee (けい): the stalk is KAY, the KEY to the plant."
+ }
 }

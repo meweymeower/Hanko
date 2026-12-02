@@ -1,12 +1,87 @@
 {
-  "k:丸": { "meanings": ["round", "circle"], "asked": "kun", "meaning": "A fishhook with a dot: the hook swings round and round.", "reading": "MAH-ROO (まる): MARU the cat curls up round." },
-  "k:玉": { "meanings": ["jewel", "ball"], "asked": "kun", "meaning": "A king holds a single dot: his round jewel.", "reading": "TAH-MAH (たま): TAMA the cat chases the jewel ball." },
-  "k:了": { "meanings": ["finish", "complete"], "asked": "on", "meaning": "A line with a hook: you hook the last line and finish.", "reading": "RYOH (りょう): 'RYO' is done." },
-  "k:戸": { "meanings": ["door"], "asked": "kun", "meaning": "A line over a sprawl with a door-handle line: a single-leaf door.", "reading": "TOH (と): the door hits your TOE." },
-  "k:毛": { "meanings": ["fur"], "asked": "kun", "meaning": "A single curl of fur on an animal's back.", "reading": "KEH (け): 'KEH!' says the fur ball." },
-  "k:村": { "meanings": ["village"], "asked": "kun", "meaning": "An inch of tree: a small village in the woods.", "reading": "MOO-RAH (むら): a cow says MOO, rah! in the village." },
-  "k:央": { "meanings": ["center", "middle"], "asked": "on", "meaning": "A big person under a cover with a slash and line: standing right in the center.", "reading": "OH (おう): 'OH!' in the middle." },
-  "k:竹": { "meanings": ["bamboo"], "asked": "kun", "meaning": "Two stalks of bamboo with leaves on top.", "reading": "TAH-KEH (たけ): the panda takes a TAKE of bamboo." },
-  "k:宝": { "meanings": ["treasure"], "asked": "on", "meaning": "A king and a dot under a canopy: a treasure kept in a house.", "reading": "HOH (ほう): HO HO, treasure!" },
-  "k:虫": { "meanings": ["insect", "bug"], "asked": "kun", "meaning": "A little bug with a long body and squiggly legs.", "reading": "MOO-SHEE (むし): the MOOSE sees a bug." }
+ "k:丸": {
+  "meanings": [
+   "circle",
+   "pill"
+  ],
+  "asked": "kun",
+  "meaning": "A fishhook with a dot: the hook swings round and round.",
+  "reading": "MAH-ROO (まる): MARU the cat curls up round."
+ },
+ "k:玉": {
+  "meanings": [
+   "jewel",
+   "ball"
+  ],
+  "asked": "kun",
+  "meaning": "A king holds a single dot: his round jewel.",
+  "reading": "TAH-MAH (たま): TAMA the cat chases the jewel ball."
+ },
+ "k:了": {
+  "meanings": [
+   "finish",
+   "complete"
+  ],
+  "asked": "on",
+  "meaning": "A line with a hook: you hook the last line and finish.",
+  "reading": "RYOH (りょう): 'RYO' is done."
+ },
+ "k:戸": {
+  "meanings": [
+   "door"
+  ],
+  "asked": "kun",
+  "meaning": "A line over a sprawl with a door-handle line: a single-leaf door.",
+  "reading": "TOH (と): the door hits your TOE."
+ },
+ "k:毛": {
+  "meanings": [
+   "fur"
+  ],
+  "asked": "kun",
+  "meaning": "A single curl of fur on an animal's back.",
+  "reading": "KEH (け): 'KEH!' says the fur ball."
+ },
+ "k:村": {
+  "meanings": [
+   "village"
+  ],
+  "asked": "kun",
+  "meaning": "An inch of tree: a small village in the woods.",
+  "reading": "MOO-RAH (むら): a cow says MOO, rah! in the village."
+ },
+ "k:央": {
+  "meanings": [
+   "center",
+   "middle"
+  ],
+  "asked": "on",
+  "meaning": "A big person under a cover with a slash and line: standing right in the center.",
+  "reading": "OH (おう): 'OH!' in the middle."
+ },
+ "k:竹": {
+  "meanings": [
+   "bamboo"
+  ],
+  "asked": "kun",
+  "meaning": "Two stalks of bamboo with leaves on top.",
+  "reading": "TAH-KEH (たけ): the panda takes a TAKE of bamboo."
+ },
+ "k:宝": {
+  "meanings": [
+   "treasure"
+  ],
+  "asked": "on",
+  "meaning": "A king and a dot under a canopy: a treasure kept in a house.",
+  "reading": "HOH (ほう): HO HO, treasure!"
+ },
+ "k:虫": {
+  "meanings": [
+   "insect",
+   "bug"
+  ],
+  "asked": "kun",
+  "meaning": "A little bug with a long body and squiggly legs.",
+  "reading": "MOO-SHEE (むし): the MOOSE sees a bug."
+ }
 }

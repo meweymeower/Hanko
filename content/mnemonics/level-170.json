@@ -45,8 +45,8 @@
  },
  "k:牲": {
   "meanings": [
-   "sacrifice",
-   "offering"
+   "offering",
+   "animal sacrifice"
   ],
   "asked": "on",
   "meaning": "A cow beside the word for life: a cow's life given as an offering.",
@@ -54,7 +54,6 @@
  },
  "k:秩": {
   "meanings": [
-   "order",
    "regularity"
   ],
   "asked": "on",
@@ -82,7 +81,8 @@
  "k:芳": {
   "meanings": [
    "fragrant",
-   "perfume"
+   "perfume",
+   "favorable"
   ],
   "asked": "on",
   "meaning": "Grass beside a direction: fragrant scents spread in every direction from grass.",

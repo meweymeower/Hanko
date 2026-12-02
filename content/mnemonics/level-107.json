@@ -1,14 +1,94 @@
 {
-  "r:巛": { "meanings": ["flood"], "meaning": "Three wavy streams flowing down side by side, a flood." },
-
-  "k:履": { "meanings": ["footwear", "shoes"], "asked": "on", "meaning": "A sprawl with a step, a sun and a dragging foot: shoes that drag in the sun.", "reading": "REE (り): REE-bok shoes." },
-  "k:昆": { "meanings": ["insect"], "asked": "on", "meaning": "Sun and compare: compare insects in the sun.", "reading": "KOHN (こん): CON the insect." },
-  "k:舌": { "meanings": ["tongue"], "asked": "on", "meaning": "A mouth with a tongue sticking out.", "reading": "ZEH-tsoo (ぜつ): ZETSU tongue." },
-  "k:笛": { "meanings": ["flute"], "asked": "on", "meaning": "Bamboo over a field: a bamboo flute.", "reading": "TEH-key (てき): TECH flute." },
-  "k:率": { "meanings": ["rate", "ratio"], "asked": "on", "meaning": "Mystery over a cross and ice: a mystery rate.", "reading": "SOH-tsoo (そつ): SO, rate." },
-  "k:尾": { "meanings": ["tail"], "asked": "on", "meaning": "A sprawl with fur: the furry tail.", "reading": "BEE (び): BEE tail." },
-  "k:災": { "meanings": ["disaster"], "asked": "on", "meaning": "Flood over flame: flood and fire make disaster.", "reading": "SIGH (さい): SIGH, disaster." },
-  "k:裕": { "meanings": ["abundance", "rich"], "asked": "on", "meaning": "Clothes and a valley mouth: clothes in abundance.", "reading": "YOO (ゆう): YOU are rich." },
-  "k:嫌": { "meanings": ["dislike", "hate"], "asked": "on", "meaning": "A woman with a comb and twins: she dislikes it.", "reading": "KEN (けん): KEN dislikes it." },
-  "k:穴": { "meanings": ["hole"], "asked": "kun", "meaning": "A canopy over legs: a hole in the ground.", "reading": "AH-NAH (あな): AH, NA, a hole." }
+ "r:巛": {
+  "meanings": [
+   "flood"
+  ],
+  "meaning": "Three wavy streams flowing down side by side, a flood."
+ },
+ "k:履": {
+  "meanings": [
+   "footwear",
+   "shoes"
+  ],
+  "asked": "on",
+  "meaning": "A sprawl with a step, a sun and a dragging foot: shoes that drag in the sun.",
+  "reading": "REE (り): REE-bok shoes."
+ },
+ "k:昆": {
+  "meanings": [
+   "descendants",
+   "elder brother"
+  ],
+  "asked": "on",
+  "meaning": "Sun and compare: compare insects in the sun.",
+  "reading": "KOHN (こん): CON the insect."
+ },
+ "k:舌": {
+  "meanings": [
+   "tongue"
+  ],
+  "asked": "on",
+  "meaning": "A mouth with a tongue sticking out.",
+  "reading": "ZEH-tsoo (ぜつ): ZETSU tongue."
+ },
+ "k:笛": {
+  "meanings": [
+   "flute"
+  ],
+  "asked": "on",
+  "meaning": "Bamboo over a field: a bamboo flute.",
+  "reading": "TEH-key (てき): TECH flute."
+ },
+ "k:率": {
+  "meanings": [
+   "rate",
+   "ratio"
+  ],
+  "asked": "on",
+  "meaning": "Mystery over a cross and ice: a mystery rate.",
+  "reading": "SOH-tsoo (そつ): SO, rate."
+ },
+ "k:尾": {
+  "meanings": [
+   "tail"
+  ],
+  "asked": "on",
+  "meaning": "A sprawl with fur: the furry tail.",
+  "reading": "BEE (び): BEE tail."
+ },
+ "k:災": {
+  "meanings": [
+   "disaster"
+  ],
+  "asked": "on",
+  "meaning": "Flood over flame: flood and fire make disaster.",
+  "reading": "SIGH (さい): SIGH, disaster."
+ },
+ "k:裕": {
+  "meanings": [
+   "abundance",
+   "rich"
+  ],
+  "asked": "on",
+  "meaning": "Clothes and a valley mouth: clothes in abundance.",
+  "reading": "YOO (ゆう): YOU are rich."
+ },
+ "k:嫌": {
+  "meanings": [
+   "dislike",
+   "hate"
+  ],
+  "asked": "on",
+  "meaning": "A woman with a comb and twins: she dislikes it.",
+  "reading": "KEN (けん): KEN dislikes it."
+ },
+ "k:穴": {
+  "meanings": [
+   "hole",
+   "cave"
+  ],
+  "asked": "kun",
+  "meaning": "A canopy over legs: a hole in the ground.",
+  "reading": "AH-NAH (あな): AH, NA, a hole."
+ }
 }

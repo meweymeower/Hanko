@@ -1,12 +1,94 @@
 {
-  "k:覚": {"meanings": ["memorize", "learn", "remember"], "asked": "on", "meaning": "A looker under sparkles and a cover stares at the page until the sparkles stick: that is how you memorize something.", "reading": "KAH-koo (かく): a KAH-koo bird memorizes your name by staring at you."},
-  "k:喜": {"meanings": ["rejoice", "joy"], "asked": "on", "meaning": "A samurai stacks a mouth on a drum-like bean and twin legs dance below: pure rejoicing when dinner arrives.", "reading": "KEY (き): you rejoice because you found your car KEY."},
-  "k:悲": {"meanings": ["sad", "grieve"], "asked": "on", "meaning": "A heart wedged inside a wrong-way pair of wings that point apart: a heart pulled in two directions is sad.", "reading": "HEE (ひ): 'hee-hee' turns to sobbing; now it's sad."},
-  "k:報": {"meanings": ["report", "news"], "asked": "on", "meaning": "A needle and a seal pressed into the ground with a claw: the herald stamps the report and delivers the news.", "reading": "HOH (ほう): HO-ho! Santa gets the news report."},
-  "k:告": {"meanings": ["announce", "tell"], "asked": "on", "meaning": "A slash of sound leaves a mouth standing on the ground: you stand up and announce it to everyone.", "reading": "KOH-koo (こく): you announce you have a KOKE can of cola."},
-  "k:種": {"meanings": ["species", "kind"], "asked": "on", "meaning": "Grain beside a heavy village sun: every species of plant starts as a grain sitting in the soil.", "reading": "SHOO (しゅ): a SHOE sprouts a new species of plant."},
-  "k:達": {"meanings": ["reach", "attain"], "asked": "on", "meaning": "A road, a king, the ground and a sheep with twins: you travel the road until you reach the king's pasture.", "reading": "TAH-tsu (たつ): you reach the top of the TOT-sue hill."},
-  "k:座": {"meanings": ["seat", "sit"], "asked": "on", "meaning": "A person on the ground under a lean-to: you sit on a seat under shelter.", "reading": "ZAH (ざ): a ZAH-ZAH sound as you plop into your seat."},
-  "k:類": {"meanings": ["sort", "class"], "asked": "on", "meaning": "Rice sorted by a big eye and a shell of a head: a shopkeeper's page sorts the grains into classes.", "reading": "ROO-ee (るい): LOUIE sorts everything by class."},
-  "k:許": {"meanings": ["permit", "approve"], "asked": "on", "meaning": "Speech, a shield and a cross: a spoken word through a shield is the permit that approves your entry.", "reading": "KYO (きょ): Mr. KYO permits you to walk in."}
+ "k:覚": {
+  "meanings": [
+   "memorize",
+   "learn",
+   "remember"
+  ],
+  "asked": "on",
+  "meaning": "A looker under sparkles and a cover stares at the page until the sparkles stick: that is how you memorize something.",
+  "reading": "KAH-koo (かく): a KAH-koo bird memorizes your name by staring at you."
+ },
+ "k:喜": {
+  "meanings": [
+   "rejoice",
+   "joy"
+  ],
+  "asked": "on",
+  "meaning": "A samurai stacks a mouth on a drum-like bean and twin legs dance below: pure rejoicing when dinner arrives.",
+  "reading": "KEY (き): you rejoice because you found your car KEY."
+ },
+ "k:悲": {
+  "meanings": [
+   "sad",
+   "grieve"
+  ],
+  "asked": "on",
+  "meaning": "A heart wedged inside a wrong-way pair of wings that point apart: a heart pulled in two directions is sad.",
+  "reading": "HEE (ひ): 'hee-hee' turns to sobbing; now it's sad."
+ },
+ "k:報": {
+  "meanings": [
+   "report",
+   "news"
+  ],
+  "asked": "on",
+  "meaning": "A needle and a seal pressed into the ground with a claw: the herald stamps the report and delivers the news.",
+  "reading": "HOH (ほう): HO-ho! Santa gets the news report."
+ },
+ "k:告": {
+  "meanings": [
+   "announce",
+   "tell"
+  ],
+  "asked": "on",
+  "meaning": "A slash of sound leaves a mouth standing on the ground: you stand up and announce it to everyone.",
+  "reading": "KOH-koo (こく): you announce you have a KOKE can of cola."
+ },
+ "k:種": {
+  "meanings": [
+   "species",
+   "kind"
+  ],
+  "asked": "on",
+  "meaning": "Grain beside a heavy village sun: every species of plant starts as a grain sitting in the soil.",
+  "reading": "SHOO (しゅ): a SHOE sprouts a new species of plant."
+ },
+ "k:達": {
+  "meanings": [
+   "reach",
+   "attain"
+  ],
+  "asked": "on",
+  "meaning": "A road, a king, the ground and a sheep with twins: you travel the road until you reach the king's pasture.",
+  "reading": "TAH-tsu (たつ): you reach the top of the TOT-sue hill."
+ },
+ "k:座": {
+  "meanings": [
+   "sit",
+   "squat",
+   "cushion"
+  ],
+  "asked": "on",
+  "meaning": "A person on the ground under a lean-to: you sit on a seat under shelter.",
+  "reading": "ZAH (ざ): a ZAH-ZAH sound as you plop into your seat."
+ },
+ "k:類": {
+  "meanings": [
+   "sort",
+   "class"
+  ],
+  "asked": "on",
+  "meaning": "Rice sorted by a big eye and a shell of a head: a shopkeeper's page sorts the grains into classes.",
+  "reading": "ROO-ee (るい): LOUIE sorts everything by class."
+ },
+ "k:許": {
+  "meanings": [
+   "permit",
+   "approve"
+  ],
+  "asked": "on",
+  "meaning": "Speech, a shield and a cross: a spoken word through a shield is the permit that approves your entry.",
+  "reading": "KYO (きょ): Mr. KYO permits you to walk in."
+ }
 }

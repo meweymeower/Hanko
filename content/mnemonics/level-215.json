@@ -1,7 +1,9 @@
 {
  "k:邑": {
   "meanings": [
-   "village"
+   "hamlet",
+   "rural community",
+   "settlement"
   ],
   "asked": "on",
   "meaning": "A mouth below a winding path: the village.",
@@ -9,8 +11,8 @@
  },
  "k:倣": {
   "meanings": [
-   "imitate",
-   "emulate"
+   "emulate",
+   "copy"
   ],
   "asked": "on",
   "meaning": "A leaning person follows the direction of another and taps along: imitate his steps.",

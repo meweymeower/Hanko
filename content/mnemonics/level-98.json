@@ -1,12 +1,95 @@
 {
-  "k:硬": { "meanings": ["hard", "stiff"], "asked": "on", "meaning": "A slash and a line over a mouth, then stone and sun: a stone baked in the sun until it is stiff and hard.", "reading": "KOH (こう): a stiff, hard COAT stands up by itself." },
-  "k:湿": { "meanings": ["damp", "wet", "moist"], "asked": "on", "meaning": "Splash, sun and a pole: water splashes on a pole in the sun and leaves everything damp.", "reading": "SHEE-tsoo (しつ): the damp towel SHE-ets stick to you." },
-  "k:肌": { "meanings": ["skin", "texture"], "asked": "on", "meaning": "The moon over a desk: moonlight on a desk shows the fine texture of the skin.", "reading": "KEE (き): you KEY in your skin-care routine." },
-  "k:磨": { "meanings": ["polish", "grind"], "asked": "on", "meaning": "A lean-to, tree, mouth and stone: in the lean-to you grind a stone smooth until it is polished.", "reading": "MAH (ま): MA polishes the stone every morning." },
-  "k:舟": { "meanings": ["boat", "ship"], "asked": "on", "meaning": "A little boat with its hull and two cross-benches, seen from the side.", "reading": "SHOO (しゅう): a SHOE floats away like a boat." },
-  "k:曇": { "meanings": ["cloudy", "cloud up"], "asked": "on", "meaning": "Sun, rain and an elbow with two lines: the sun hides behind rain clouds, so the weather is cloudy.", "reading": "DON (どん): a gloomy gray DON-key sky." },
-  "k:零": { "meanings": ["zero", "nothing"], "asked": "on", "meaning": "Rain falls over a roof, a seal and a line: the rain drips until the jar holds zero.", "reading": "RAY (れい): a RAY of light finds nothing, zero." },
-  "k:綿": { "meanings": ["cotton"], "asked": "on", "meaning": "String, cloth and a pearl: white pearls of fluff spun into string and cloth are cotton.", "reading": "MEN (めん): MEN wear cotton shirts." },
-  "k:鈍": { "meanings": ["dull", "blunt", "slow"], "asked": "on", "meaning": "Gold with a sprouting stump: a gold blade stuck in a tree stump goes blunt and dull.", "reading": "DON (どん): DON is a dull, slow man." },
-  "k:涼": { "meanings": ["cool", "refreshing"], "asked": "on", "meaning": "Splash, a lid, a mouth and a tiny dot: a tiny splash under a lid makes a cool, refreshing sip.", "reading": "RYOH (りょう): a REE-YOH! of delight at the cool breeze." }
+ "k:硬": {
+  "meanings": [
+   "hard",
+   "stiff"
+  ],
+  "asked": "on",
+  "meaning": "A slash and a line over a mouth, then stone and sun: a stone baked in the sun until it is stiff and hard.",
+  "reading": "KOH (こう): a stiff, hard COAT stands up by itself."
+ },
+ "k:湿": {
+  "meanings": [
+   "damp",
+   "wet",
+   "moist"
+  ],
+  "asked": "on",
+  "meaning": "Splash, sun and a pole: water splashes on a pole in the sun and leaves everything damp.",
+  "reading": "SHEE-tsoo (しつ): the damp towel SHE-ets stick to you."
+ },
+ "k:肌": {
+  "meanings": [
+   "texture",
+   "complexion",
+   "grain"
+  ],
+  "asked": "on",
+  "meaning": "The moon over a desk: moonlight on a desk shows the fine texture of the skin.",
+  "reading": "KEE (き): you KEY in your skin-care routine."
+ },
+ "k:磨": {
+  "meanings": [
+   "grind",
+   "scour",
+   "improve"
+  ],
+  "asked": "on",
+  "meaning": "A lean-to, tree, mouth and stone: in the lean-to you grind a stone smooth until it is polished.",
+  "reading": "MAH (ま): MA polishes the stone every morning."
+ },
+ "k:舟": {
+  "meanings": [
+   "boat",
+   "ship"
+  ],
+  "asked": "on",
+  "meaning": "A little boat with its hull and two cross-benches, seen from the side.",
+  "reading": "SHOO (しゅう): a SHOE floats away like a boat."
+ },
+ "k:曇": {
+  "meanings": [
+   "cloudy",
+   "cloud up"
+  ],
+  "asked": "on",
+  "meaning": "Sun, rain and an elbow with two lines: the sun hides behind rain clouds, so the weather is cloudy.",
+  "reading": "DON (どん): a gloomy gray DON-key sky."
+ },
+ "k:零": {
+  "meanings": [
+   "zero",
+   "nothing"
+  ],
+  "asked": "on",
+  "meaning": "Rain falls over a roof, a seal and a line: the rain drips until the jar holds zero.",
+  "reading": "RAY (れい): a RAY of light finds nothing, zero."
+ },
+ "k:綿": {
+  "meanings": [
+   "cotton"
+  ],
+  "asked": "on",
+  "meaning": "String, cloth and a pearl: white pearls of fluff spun into string and cloth are cotton.",
+  "reading": "MEN (めん): MEN wear cotton shirts."
+ },
+ "k:鈍": {
+  "meanings": [
+   "dull",
+   "blunt",
+   "slow"
+  ],
+  "asked": "on",
+  "meaning": "Gold with a sprouting stump: a gold blade stuck in a tree stump goes blunt and dull.",
+  "reading": "DON (どん): DON is a dull, slow man."
+ },
+ "k:涼": {
+  "meanings": [
+   "refreshing",
+   "nice and cool"
+  ],
+  "asked": "on",
+  "meaning": "Splash, a lid, a mouth and a tiny dot: a tiny splash under a lid makes a cool, refreshing sip.",
+  "reading": "RYOH (りょう): a REE-YOH! of delight at the cool breeze."
+ }
 }

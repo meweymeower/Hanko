@@ -1,12 +1,91 @@
 {
-  "k:聴": { "meanings": ["listen"], "asked": "on", "meaning": "An ear, ten, a net and a heart: ten ears open, a net of attention, and heart, to listen.", "reading": "CHOH (ちょう): you listen to a CHOP-sound (ちょう)." },
-  "k:執": { "meanings": ["tenacious", "grasp"], "asked": "on", "meaning": "A needle and a ground-standing person: they grasp the needle tenaciously and won't let go.", "reading": "SHEE-TSOO (しつ): 'SHE-TSU,' she grasps it tight (しつ)." },
-  "k:削": { "meanings": ["sharpen", "whittle"], "asked": "on", "meaning": "A small shape and moon next to a knife: the knife sharpens the pencil, shaving it small.", "reading": "SAH-KOO (さく): you sharpen the SACK (さく)." },
-  "k:陣": { "meanings": ["camp", "battle array"], "asked": "on", "meaning": "A hill and a car: a camp with chariots lined up on the hill.", "reading": "JEEN (じん): the camp is full of JEANS (じん)." },
-  "k:弾": { "meanings": ["bullet"], "asked": "on", "meaning": "A bow, ten and a small field: the bow shoots a bullet at the field.", "reading": "DAHN (だん): a bullet goes 'DAHN!' (だん)." },
-  "k:償": { "meanings": ["reparation", "make up for"], "asked": "on", "meaning": "A person with shells (money) under a roof: they pay for what they did to make up for it.", "reading": "SHOW (しょう): they make up for it with a SHOW (しょう)." },
-  "k:刑": { "meanings": ["punishment", "sentence"], "asked": "on", "meaning": "A frame and a knife: the sentence is carried out by a blade.", "reading": "KAY (けい): the judge says 'OK, KAY, sentenced' (けい)." },
-  "k:契": { "meanings": ["pledge", "promise"], "asked": "on", "meaning": "A big person carving into ground with a knife: he cuts his pledge into a tablet.", "reading": "KAY (けい): you pledge, 'OK, KAY' (けい)." },
-  "k:掲": { "meanings": ["put up", "display"], "asked": "on", "meaning": "A hand, a sun and a wrapped spoon: a hand raises a sign to put up.", "reading": "KAY (けい): you put up a KAY-sign (けい)." },
-  "k:恵": { "meanings": ["blessing", "kindness"], "asked": "on", "meaning": "A field and a heart: a heart that gives the field's harvest is a blessing.", "reading": "KAY (けい): 'OK, KAY!' says the blessing (けい)." }
+ "k:聴": {
+  "meanings": [
+   "listen"
+  ],
+  "asked": "on",
+  "meaning": "An ear, ten, a net and a heart: ten ears open, a net of attention, and heart, to listen.",
+  "reading": "CHOH (ちょう): you listen to a CHOP-sound (ちょう)."
+ },
+ "k:執": {
+  "meanings": [
+   "tenacious",
+   "grasp"
+  ],
+  "asked": "on",
+  "meaning": "A needle and a ground-standing person: they grasp the needle tenaciously and won't let go.",
+  "reading": "SHEE-TSOO (しつ): 'SHE-TSU,' she grasps it tight (しつ)."
+ },
+ "k:削": {
+  "meanings": [
+   "sharpen",
+   "whittle"
+  ],
+  "asked": "on",
+  "meaning": "A small shape and moon next to a knife: the knife sharpens the pencil, shaving it small.",
+  "reading": "SAH-KOO (さく): you sharpen the SACK (さく)."
+ },
+ "k:陣": {
+  "meanings": [
+   "camp",
+   "battle array"
+  ],
+  "asked": "on",
+  "meaning": "A hill and a car: a camp with chariots lined up on the hill.",
+  "reading": "JEEN (じん): the camp is full of JEANS (じん)."
+ },
+ "k:弾": {
+  "meanings": [
+   "bullet"
+  ],
+  "asked": "on",
+  "meaning": "A bow, ten and a small field: the bow shoots a bullet at the field.",
+  "reading": "DAHN (だん): a bullet goes 'DAHN!' (だん)."
+ },
+ "k:償": {
+  "meanings": [
+   "reparation",
+   "make up for"
+  ],
+  "asked": "on",
+  "meaning": "A person with shells (money) under a roof: they pay for what they did to make up for it.",
+  "reading": "SHOW (しょう): they make up for it with a SHOW (しょう)."
+ },
+ "k:刑": {
+  "meanings": [
+   "sentence",
+   "criminal punishment"
+  ],
+  "asked": "on",
+  "meaning": "A frame and a knife: the sentence is carried out by a blade.",
+  "reading": "KAY (けい): the judge says 'OK, KAY, sentenced' (けい)."
+ },
+ "k:契": {
+  "meanings": [
+   "pledge",
+   "promise"
+  ],
+  "asked": "on",
+  "meaning": "A big person carving into ground with a knife: he cuts his pledge into a tablet.",
+  "reading": "KAY (けい): you pledge, 'OK, KAY' (けい)."
+ },
+ "k:掲": {
+  "meanings": [
+   "put up",
+   "display"
+  ],
+  "asked": "on",
+  "meaning": "A hand, a sun and a wrapped spoon: a hand raises a sign to put up.",
+  "reading": "KAY (けい): you put up a KAY-sign (けい)."
+ },
+ "k:恵": {
+  "meanings": [
+   "grace",
+   "kindness",
+   "favor"
+  ],
+  "asked": "on",
+  "meaning": "A field and a heart: a heart that gives the field's harvest is a blessing.",
+  "reading": "KAY (けい): 'OK, KAY!' says the blessing (けい)."
+ }
 }

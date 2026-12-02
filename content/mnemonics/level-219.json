@@ -1,11 +1,82 @@
 {
-"k:晟": {"meanings": ["clear", "bright"], "asked": "on", "meaning": "A slash of sun beside a spear: sun cuts through the clouds and the sky is clear.", "reading": "SEH-EE (せい): clear 'say' it plain."},
-"k:晨": {"meanings": ["morning", "dawn"], "asked": "on", "meaning": "A dragon and the sun: the dragon wakes with the sun in the early morning.", "reading": "SHIN (しん): the sunrise on my 'shin'."},
-"k:朕": {"meanings": ["imperial we", "royal we"], "asked": "on", "meaning": "A moon over twins with a person and a big line: the emperor calls himself 'we'.", "reading": "CHIN (ちん): the emperor lifts his 'chin' and says we."},
-"k:柊": {"meanings": ["holly"], "asked": "on", "meaning": "A tree with a dragging foot and a dot: a prickly holly tree snags your foot.", "reading": "SHOO (しゅう): 'shoo!' the holly pricks you."},
-"k:柾": {"meanings": ["straight grain", "spindle tree"], "asked": "kun", "meaning": "A line and a stop sign beside a tree: wood that stops dead straight, with a straight grain.", "reading": "MAH-SAH (まさ): 'MA, saw' the straight board."},
-"k:梢": {"meanings": ["treetop", "twig tip"], "asked": "on", "meaning": "A tree with a sparkle and a moon: the tips of the treetops sparkle in moonlight.", "reading": "SHOH (しょう): the treetops put on a 'show'."},
-"k:梧": {"meanings": ["parasol tree", "phoenix tree"], "asked": "on", "meaning": "A tree, a stool, a line and a mouth: a big tree where you sit on a stool and sing.", "reading": "GOH (ご): 'go' sit under the parasol tree."},
-"k:椋": {"meanings": ["starling tree", "grey starling"], "asked": "on", "meaning": "A tree with a lid, a mouth and something tiny: a tiny bird with a loud mouth lives in the tree.", "reading": "RYOH (りょう): the starling 'Ryo' sings."},
-"k:椰": {"meanings": ["coconut palm", "coconut tree"], "asked": "on", "meaning": "A tree beside an ear and a town on right: ears hear coconuts drop in the town's palm tree.", "reading": "YAH (や): 'yah!' a coconut falls."}
+ "k:晟": {
+  "meanings": [
+   "sunny",
+   "sunlight"
+  ],
+  "asked": "on",
+  "meaning": "A slash of sun beside a spear: sun cuts through the clouds and the sky is clear.",
+  "reading": "SEH-EE (せい): clear 'say' it plain."
+ },
+ "k:晨": {
+  "meanings": [
+   "early morning",
+   "daybreak"
+  ],
+  "asked": "on",
+  "meaning": "A dragon and the sun: the dragon wakes with the sun in the early morning.",
+  "reading": "SHIN (しん): the sunrise on my 'shin'."
+ },
+ "k:朕": {
+  "meanings": [
+   "imperial we",
+   "royal we"
+  ],
+  "asked": "on",
+  "meaning": "A moon over twins with a person and a big line: the emperor calls himself 'we'.",
+  "reading": "CHIN (ちん): the emperor lifts his 'chin' and says we."
+ },
+ "k:柊": {
+  "meanings": [
+   "holly"
+  ],
+  "asked": "on",
+  "meaning": "A tree with a dragging foot and a dot: a prickly holly tree snags your foot.",
+  "reading": "SHOO (しゅう): 'shoo!' the holly pricks you."
+ },
+ "k:柾": {
+  "meanings": [
+   "straight grain",
+   "spindle tree"
+  ],
+  "asked": "kun",
+  "meaning": "A line and a stop sign beside a tree: wood that stops dead straight, with a straight grain.",
+  "reading": "MAH-SAH (まさ): 'MA, saw' the straight board."
+ },
+ "k:梢": {
+  "meanings": [
+   "treetop",
+   "twig tip"
+  ],
+  "asked": "on",
+  "meaning": "A tree with a sparkle and a moon: the tips of the treetops sparkle in moonlight.",
+  "reading": "SHOH (しょう): the treetops put on a 'show'."
+ },
+ "k:梧": {
+  "meanings": [
+   "parasol tree",
+   "phoenix tree"
+  ],
+  "asked": "on",
+  "meaning": "A tree, a stool, a line and a mouth: a big tree where you sit on a stool and sing.",
+  "reading": "GOH (ご): 'go' sit under the parasol tree."
+ },
+ "k:椋": {
+  "meanings": [
+   "starling tree",
+   "grey starling"
+  ],
+  "asked": "on",
+  "meaning": "A tree with a lid, a mouth and something tiny: a tiny bird with a loud mouth lives in the tree.",
+  "reading": "RYOH (りょう): the starling 'Ryo' sings."
+ },
+ "k:椰": {
+  "meanings": [
+   "coconut palm",
+   "coconut tree"
+  ],
+  "asked": "on",
+  "meaning": "A tree beside an ear and a town on right: ears hear coconuts drop in the town's palm tree.",
+  "reading": "YAH (や): 'yah!' a coconut falls."
+ }
 }

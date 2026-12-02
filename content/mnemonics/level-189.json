@@ -51,8 +51,9 @@
  },
  "k:窃": {
   "meanings": [
-   "steal",
-   "stealth"
+   "stealth",
+   "secret",
+   "pilfer"
   ],
   "asked": "on",
   "meaning": "A cave with a blade and a person: a person with a blade creeping out of a cave to steal.",
@@ -69,8 +70,8 @@
  },
  "k:慨": {
   "meanings": [
-   "lament",
-   "sigh"
+   "indignation",
+   "deplore"
   ],
   "asked": "on",
   "meaning": "A heart with fangs and a stubborn eye: your heart grinds its fangs and you sigh in lament.",

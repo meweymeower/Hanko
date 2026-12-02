@@ -1,12 +1,92 @@
 {
-  "k:境": { "meanings": ["boundary", "border"], "asked": "on", "meaning": "Ground beside a chime, a sun and stilts: at the boundary the ground chimes when the sun rises over the stilts of the border guard.", "reading": "KYOH (きょう): 'KYOH-te!' the border guard calls at the boundary." },
-  "k:輸": { "meanings": ["transport", "export"], "asked": "on", "meaning": "A cart with a roof, a moon and a knife: you transport goods by cart under a roof, and cut them loose by moonlight.", "reading": "YOO (ゆ): 'YOU transport it!'" },
-  "k:述": { "meanings": ["mention", "state"], "asked": "on", "meaning": "A road, a cross, a dot and a tree: on the road you state a point by pointing to a tree and a cross.", "reading": "JOO-tsoo (じゅつ): 'JUICE, sue!' you state loudly to the judge." },
-  "k:武": { "meanings": ["warrior", "military"], "asked": "on", "meaning": "A stop sign and a stake: the warrior plants a stake and holds up a stop sign to the enemy.", "reading": "BOO (ぶ): the warrior goes 'boo!' at the enemy." },
-  "k:象": { "meanings": ["elephant"], "asked": "on", "meaning": "A wrapped pig and a mouth over a line: the elephant is a huge pig wrapped in gray skin.", "reading": "SHOH (しょう): 'show' us the elephant." },
-  "k:額": { "meanings": ["forehead", "frame"], "asked": "on", "meaning": "A canopy, a dragging foot and a mouth beside a page: a framed page hangs by the forehead under the canopy, and a shell and eye pay for it.", "reading": "GAH-koo (がく): the frame hits 'GOCK-oo' on the forehead." },
-  "k:担": { "meanings": ["carry", "shoulder"], "asked": "on", "meaning": "A hand on left under a sun and a line: you carry the sun on your shoulder with a hand on left holding it.", "reading": "TAN (たん): the tan man carries the load." },
-  "k:量": { "meanings": ["quantity", "measure"], "asked": "on", "meaning": "A sun, a line and a village: measure the quantity of sun in the village.", "reading": "RYOH (りょう): a RYOH-ng line of quantity." },
-  "k:型": { "meanings": ["mold", "type"], "asked": "on", "meaning": "A knife, ground, clasped hands and a slash: clasped hands press a knife into the ground to cut out a mold.", "reading": "KAY (けい): the bakery's cake mold, 'KAY'." },
-  "k:管": { "meanings": ["pipe", "tube"], "asked": "on", "meaning": "Bamboo, a canopy and a mouth: bamboo under a canopy is a pipe you blow into.", "reading": "KAHN (かん): the pipe is a CAN (かん)." }
+ "k:境": {
+  "meanings": [
+   "boundary",
+   "border"
+  ],
+  "asked": "on",
+  "meaning": "Ground beside a chime, a sun and stilts: at the boundary the ground chimes when the sun rises over the stilts of the border guard.",
+  "reading": "KYOH (きょう): 'KYOH-te!' the border guard calls at the boundary."
+ },
+ "k:輸": {
+  "meanings": [
+   "transport",
+   "export"
+  ],
+  "asked": "on",
+  "meaning": "A cart with a roof, a moon and a knife: you transport goods by cart under a roof, and cut them loose by moonlight.",
+  "reading": "YOO (ゆ): 'YOU transport it!'"
+ },
+ "k:述": {
+  "meanings": [
+   "mention",
+   "state"
+  ],
+  "asked": "on",
+  "meaning": "A road, a cross, a dot and a tree: on the road you state a point by pointing to a tree and a cross.",
+  "reading": "JOO-tsoo (じゅつ): 'JUICE, sue!' you state loudly to the judge."
+ },
+ "k:武": {
+  "meanings": [
+   "warrior",
+   "military"
+  ],
+  "asked": "on",
+  "meaning": "A stop sign and a stake: the warrior plants a stake and holds up a stop sign to the enemy.",
+  "reading": "BOO (ぶ): the warrior goes 'boo!' at the enemy."
+ },
+ "k:象": {
+  "meanings": [
+   "elephant"
+  ],
+  "asked": "on",
+  "meaning": "A wrapped pig and a mouth over a line: the elephant is a huge pig wrapped in gray skin.",
+  "reading": "SHOH (しょう): 'show' us the elephant."
+ },
+ "k:額": {
+  "meanings": [
+   "forehead",
+   "frame"
+  ],
+  "asked": "on",
+  "meaning": "A canopy, a dragging foot and a mouth beside a page: a framed page hangs by the forehead under the canopy, and a shell and eye pay for it.",
+  "reading": "GAH-koo (がく): the frame hits 'GOCK-oo' on the forehead."
+ },
+ "k:担": {
+  "meanings": [
+   "shoulder",
+   "bear",
+   "take charge"
+  ],
+  "asked": "on",
+  "meaning": "A hand on left under a sun and a line: you carry the sun on your shoulder with a hand on left holding it.",
+  "reading": "TAN (たん): the tan man carries the load."
+ },
+ "k:量": {
+  "meanings": [
+   "quantity",
+   "measure"
+  ],
+  "asked": "on",
+  "meaning": "A sun, a line and a village: measure the quantity of sun in the village.",
+  "reading": "RYOH (りょう): a RYOH-ng line of quantity."
+ },
+ "k:型": {
+  "meanings": [
+   "mold",
+   "type"
+  ],
+  "asked": "on",
+  "meaning": "A knife, ground, clasped hands and a slash: clasped hands press a knife into the ground to cut out a mold.",
+  "reading": "KAY (けい): the bakery's cake mold, 'KAY'."
+ },
+ "k:管": {
+  "meanings": [
+   "pipe",
+   "tube"
+  ],
+  "asked": "on",
+  "meaning": "Bamboo, a canopy and a mouth: bamboo under a canopy is a pipe you blow into.",
+  "reading": "KAHN (かん): the pipe is a CAN (かん)."
+ }
 }

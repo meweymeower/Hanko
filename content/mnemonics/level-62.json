@@ -1,13 +1,91 @@
 {
-  "r:皮": { "meanings": ["pelt"], "meaning": "A claw peeling the pelt off an animal, with a cliff-like flap of fur on top." },
-
-  "k:暮": { "meanings": ["evening", "dusk"], "asked": "on", "meaning": "Grass and a big sun sinking together: the evening settles in.", "reading": "BOH (ぼ): a BOAT sails off at evening." },
-  "k:窓": { "meanings": ["window"], "asked": "on", "meaning": "A hole under a canopy with a heart-shaped elbow peeking through: a window you stare out of.", "reading": "SOH (そう): 'SO, what do you see through the window?'" },
-  "k:降": { "meanings": ["fall", "descend"], "asked": "on", "meaning": "A mound with a dragging foot and a cross: rain makes you slip and fall down the hill.", "reading": "KOH (こう): KO, you fall down." },
-  "k:勤": { "meanings": ["diligence", "serve"], "asked": "on", "meaning": "Grass over ground and a mouth working with power: diligence at work.", "reading": "KEEN (きん): KEEN to work hard." },
-  "k:刻": { "meanings": ["engrave", "chop"], "asked": "on", "meaning": "A lid and a pig knife: you engrave marks with a knife.", "reading": "KOH-KOO (こく): the clock goes COCK-oo as you engrave it." },
-  "k:誤": { "meanings": ["mistake", "err"], "asked": "on", "meaning": "Speech from a mouth with legs wobbling: a mistake in what you said.", "reading": "GOH (ご): 'GO back, that is a mistake!'" },
-  "k:破": { "meanings": ["tear", "break"], "asked": "on", "meaning": "A stone pelt is cut by a claw: the hide tears and breaks.", "reading": "HAH (は): HA! the paper tears." },
-  "k:彼": { "meanings": ["he", "that"], "asked": "on", "meaning": "He is the pelt-wearing man who takes a step with a claw.", "reading": "HEE (ひ): HE, hee-hee." },
-  "k:払": { "meanings": ["pay", "clear out"], "asked": "on", "meaning": "A hand on the left passes an elbow-shaped coin: you pay.", "reading": "FOO-TSOO (ふつ): 'FOOT-soo!' pay for the footstool." }
+ "r:皮": {
+  "meanings": [
+   "pelt"
+  ],
+  "meaning": "A claw peeling the pelt off an animal, with a cliff-like flap of fur on top."
+ },
+ "k:暮": {
+  "meanings": [
+   "dusk",
+   "twilight",
+   "make a living"
+  ],
+  "asked": "on",
+  "meaning": "Grass and a big sun sinking together: the evening settles in.",
+  "reading": "BOH (ぼ): a BOAT sails off at evening."
+ },
+ "k:窓": {
+  "meanings": [
+   "window"
+  ],
+  "asked": "on",
+  "meaning": "A hole under a canopy with a heart-shaped elbow peeking through: a window you stare out of.",
+  "reading": "SOH (そう): 'SO, what do you see through the window?'"
+ },
+ "k:降": {
+  "meanings": [
+   "descend",
+   "get off",
+   "surrender"
+  ],
+  "asked": "on",
+  "meaning": "A mound with a dragging foot and a cross: rain makes you slip and fall down the hill.",
+  "reading": "KOH (こう): KO, you fall down."
+ },
+ "k:勤": {
+  "meanings": [
+   "diligence",
+   "serve"
+  ],
+  "asked": "on",
+  "meaning": "Grass over ground and a mouth working with power: diligence at work.",
+  "reading": "KEEN (きん): KEEN to work hard."
+ },
+ "k:刻": {
+  "meanings": [
+   "engrave",
+   "chop"
+  ],
+  "asked": "on",
+  "meaning": "A lid and a pig knife: you engrave marks with a knife.",
+  "reading": "KOH-KOO (こく): the clock goes COCK-oo as you engrave it."
+ },
+ "k:誤": {
+  "meanings": [
+   "mistake",
+   "err",
+   "mislead"
+  ],
+  "asked": "on",
+  "meaning": "Speech from a mouth with legs wobbling: a mistake in what you said.",
+  "reading": "GOH (ご): 'GO back, that is a mistake!'"
+ },
+ "k:破": {
+  "meanings": [
+   "tear",
+   "break"
+  ],
+  "asked": "on",
+  "meaning": "A stone pelt is cut by a claw: the hide tears and breaks.",
+  "reading": "HAH (は): HA! the paper tears."
+ },
+ "k:彼": {
+  "meanings": [
+   "he",
+   "that"
+  ],
+  "asked": "on",
+  "meaning": "He is the pelt-wearing man who takes a step with a claw.",
+  "reading": "HEE (ひ): HE, hee-hee."
+ },
+ "k:払": {
+  "meanings": [
+   "pay",
+   "clear out"
+  ],
+  "asked": "on",
+  "meaning": "A hand on the left passes an elbow-shaped coin: you pay.",
+  "reading": "FOO-TSOO (ふつ): 'FOOT-soo!' pay for the footstool."
+ }
 }

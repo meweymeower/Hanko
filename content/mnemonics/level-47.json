@@ -1,15 +1,106 @@
 {
-  "r:非": { "meanings": ["wrong"], "meaning": "Two wings pulled apart in opposite directions, like a mistake." },
-  "r:示": { "meanings": ["show"], "meaning": "An altar table with a slanted sign on top, showing something." },
-
-  "k:説": { "meanings": ["theory", "explanation"], "asked": "on", "meaning": "Speech, a mouth and stilts: speaking aloud to give an explanation.", "reading": "SEH-TSOO (せつ): SET-sue (せつ) gives the theory." },
-  "k:警": { "meanings": ["warn", "admonish"], "asked": "on", "meaning": "Speech with a whip and grass: warn them with a whip.", "reading": "KAY (けい): 'KAY' (けい), I warn you." },
-  "k:席": { "meanings": ["seat"], "asked": "on", "meaning": "A cloth under a lean-to: a seat of cloth.", "reading": "SEH-KEE (せき): the SEH-key (せき) opens the seat." },
-  "k:非": { "meanings": ["mistake", "un-"], "asked": "on", "meaning": "Two wings pulled apart: a mistake.", "reading": "HEE (ひ): 'Hee!' you cry at the mistake (ひ)." },
-  "k:察": { "meanings": ["guess", "judge"], "asked": "on", "meaning": "An altar sign under a canopy: you guess what it shows.", "reading": "SAH-TSOO (さつ): SAT-sue (さつ) guesses." },
-  "k:識": { "meanings": ["know", "discriminate"], "asked": "on", "meaning": "A chime, speech and a sun with a halberd: you know the sound.", "reading": "SHEE-KEE (しき): SHEEKy (しき) knows." },
-  "k:敗": { "meanings": ["defeat", "failure"], "asked": "on", "meaning": "A shell and a whip: a whip on the shell is defeat.", "reading": "HIGH (はい): you say 'HIGH' (はい) after defeat." },
-  "k:因": { "meanings": ["cause"], "asked": "on", "meaning": "A big person in a cage: the cause is the cage.", "reading": "EEN (いん): the INN (いん) is the cause." },
-  "k:愛": { "meanings": ["love"], "asked": "on", "meaning": "A claw and a cover over a heart with a foot: the claw covers the heart in love.", "reading": "EYE (あい): you love with your EYE (あい)." },
-  "k:薬": { "meanings": ["medicine"], "asked": "on", "meaning": "Grass above a white tree with ice: herbs for medicine.", "reading": "YAH-KOO (やく): the YAK (やく) takes medicine." }
+ "r:非": {
+  "meanings": [
+   "wrong"
+  ],
+  "meaning": "Two wings pulled apart in opposite directions, like a mistake."
+ },
+ "r:示": {
+  "meanings": [
+   "show"
+  ],
+  "meaning": "An altar table with a slanted sign on top, showing something."
+ },
+ "k:説": {
+  "meanings": [
+   "theory",
+   "explanation"
+  ],
+  "asked": "on",
+  "meaning": "Speech, a mouth and stilts: speaking aloud to give an explanation.",
+  "reading": "SEH-TSOO (せつ): SET-sue (せつ) gives the theory."
+ },
+ "k:警": {
+  "meanings": [
+   "warn",
+   "admonish"
+  ],
+  "asked": "on",
+  "meaning": "Speech with a whip and grass: warn them with a whip.",
+  "reading": "KAY (けい): 'KAY' (けい), I warn you."
+ },
+ "k:席": {
+  "meanings": [
+   "seat",
+   "mat"
+  ],
+  "asked": "on",
+  "meaning": "A cloth under a lean-to: a seat of cloth.",
+  "reading": "SEH-KEE (せき): the SEH-key (せき) opens the seat."
+ },
+ "k:非": {
+  "meanings": [
+   "un-",
+   "non-",
+   "injustice"
+  ],
+  "asked": "on",
+  "meaning": "Two wings pulled apart: a mistake.",
+  "reading": "HEE (ひ): 'Hee!' you cry at the mistake (ひ)."
+ },
+ "k:察": {
+  "meanings": [
+   "guess",
+   "judge"
+  ],
+  "asked": "on",
+  "meaning": "An altar sign under a canopy: you guess what it shows.",
+  "reading": "SAH-TSOO (さつ): SAT-sue (さつ) guesses."
+ },
+ "k:識": {
+  "meanings": [
+   "recognize",
+   "discriminate",
+   "knowledge"
+  ],
+  "asked": "on",
+  "meaning": "A chime, speech and a sun with a halberd: you know the sound.",
+  "reading": "SHEE-KEE (しき): SHEEKy (しき) knows."
+ },
+ "k:敗": {
+  "meanings": [
+   "failure",
+   "fail",
+   "reversal"
+  ],
+  "asked": "on",
+  "meaning": "A shell and a whip: a whip on the shell is defeat.",
+  "reading": "HIGH (はい): you say 'HIGH' (はい) after defeat."
+ },
+ "k:因": {
+  "meanings": [
+   "cause"
+  ],
+  "asked": "on",
+  "meaning": "A big person in a cage: the cause is the cage.",
+  "reading": "EEN (いん): the INN (いん) is the cause."
+ },
+ "k:愛": {
+  "meanings": [
+   "love",
+   "affection"
+  ],
+  "asked": "on",
+  "meaning": "A claw and a cover over a heart with a foot: the claw covers the heart in love.",
+  "reading": "EYE (あい): you love with your EYE (あい)."
+ },
+ "k:薬": {
+  "meanings": [
+   "medicine",
+   "chemical"
+  ],
+  "asked": "on",
+  "meaning": "Grass above a white tree with ice: herbs for medicine.",
+  "reading": "YAH-KOO (やく): the YAK (やく) takes medicine."
+ }
 }

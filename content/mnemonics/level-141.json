@@ -1,12 +1,84 @@
 {
-"k:犠": {"meanings":["sacrifice"],"asked":"on","meaning":"A cow and a sheep with a king, a hook and a spear in hand: animals offered in a sacrifice.","reading":"GEE (ぎ): GEE, what a sacrifice."},
-"k:雅": {"meanings":["elegant"],"asked":"on","meaning":"A fang beside a short-tailed bird: an elegant bird with a delicate bite.","reading":"GAH (が): GAH, how elegant!"},
-"k:繁": {"meanings":["flourish"],"asked":"on","meaning":"A string with mom and a whip: mom's string business flourishes.","reading":"HAHN (はん): HAN flourishes."},
-"k:敷": {"meanings":["spread"],"asked":"on","meaning":"A field with a compass and a whip: spread a mat out across the field.","reading":"FOO (ふ): spread FOO-d on the mat."},
-"k:巡": {"meanings":["patrol"],"asked":"on","meaning":"A road and flowing river: patrol along the river road.","reading":"JOON (じゅん): patrol JUNE."},
-"k:堀": {"meanings":["moat"],"asked":"on","meaning":"Ground with a sprawl and a mountain: a moat dug in the ground around a castle.","reading":"KOO-TSOO (くつ): the CUTE shoe fell into the moat."},
-"k:殖": {"meanings":["multiply"],"asked":"on","meaning":"Bones with a cross and an eye: the animals multiply before your eyes.","reading":"SHOH-KOO (しょく): SHOW COOKS multiply."},
-"k:頻": {"meanings":["repeatedly"],"asked":"on","meaning":"A stop sign, small things and a page: the same stop sign appears repeatedly on every page.","reading":"HEEN (ひん): HEEN, again and again."},
-"k:褒": {"meanings":["commend"],"asked":"on","meaning":"A garment with a mouth and a lid: you put a mouth on the garment to commend it.","reading":"HOH (ほう): HO ho, commend!"},
-"k:儀": {"meanings":["ceremony"],"asked":"on","meaning":"A leaning person with a sheep and a spear in hand: a person performs a ceremony.","reading":"GEE (ぎ): GEE, a ceremony."}
+ "k:犠": {
+  "meanings": [
+   "sacrifice"
+  ],
+  "asked": "on",
+  "meaning": "A cow and a sheep with a king, a hook and a spear in hand: animals offered in a sacrifice.",
+  "reading": "GEE (ぎ): GEE, what a sacrifice."
+ },
+ "k:雅": {
+  "meanings": [
+   "elegant"
+  ],
+  "asked": "on",
+  "meaning": "A fang beside a short-tailed bird: an elegant bird with a delicate bite.",
+  "reading": "GAH (が): GAH, how elegant!"
+ },
+ "k:繁": {
+  "meanings": [
+   "flourish"
+  ],
+  "asked": "on",
+  "meaning": "A string with mom and a whip: mom's string business flourishes.",
+  "reading": "HAHN (はん): HAN flourishes."
+ },
+ "k:敷": {
+  "meanings": [
+   "spread"
+  ],
+  "asked": "on",
+  "meaning": "A field with a compass and a whip: spread a mat out across the field.",
+  "reading": "FOO (ふ): spread FOO-d on the mat."
+ },
+ "k:巡": {
+  "meanings": [
+   "patrol"
+  ],
+  "asked": "on",
+  "meaning": "A road and flowing river: patrol along the river road.",
+  "reading": "JOON (じゅん): patrol JUNE."
+ },
+ "k:堀": {
+  "meanings": [
+   "moat"
+  ],
+  "asked": "on",
+  "meaning": "Ground with a sprawl and a mountain: a moat dug in the ground around a castle.",
+  "reading": "KOO-TSOO (くつ): the CUTE shoe fell into the moat."
+ },
+ "k:殖": {
+  "meanings": [
+   "multiply"
+  ],
+  "asked": "on",
+  "meaning": "Bones with a cross and an eye: the animals multiply before your eyes.",
+  "reading": "SHOH-KOO (しょく): SHOW COOKS multiply."
+ },
+ "k:頻": {
+  "meanings": [
+   "repeatedly"
+  ],
+  "asked": "on",
+  "meaning": "A stop sign, small things and a page: the same stop sign appears repeatedly on every page.",
+  "reading": "HEEN (ひん): HEEN, again and again."
+ },
+ "k:褒": {
+  "meanings": [
+   "commend"
+  ],
+  "asked": "on",
+  "meaning": "A garment with a mouth and a lid: you put a mouth on the garment to commend it.",
+  "reading": "HOH (ほう): HO ho, commend!"
+ },
+ "k:儀": {
+  "meanings": [
+   "rite",
+   "ritual",
+   "affair"
+  ],
+  "asked": "on",
+  "meaning": "A leaning person with a sheep and a spear in hand: a person performs a ceremony.",
+  "reading": "GEE (ぎ): GEE, a ceremony."
+ }
 }

@@ -1,12 +1,88 @@
 {
-  "k:令": { "meanings": ["command", "order"], "asked": "on", "meaning": "A roof over a seal and a line: a command is stamped with a seal under the royal roof.", "reading": "RAY (れい): the king's command comes as a RAY of light." },
-  "k:仲": { "meanings": ["relationship", "go-between"], "asked": "kun", "meaning": "A leaning person, a pole and a mouth: a go-between leans on the pole between two people talking, keeping their relationship smooth.", "reading": "NAH-KAH (なか): NAH, KAh, you two are on good terms." },
-  "k:秒": { "meanings": ["second"], "asked": "on", "meaning": "Grain and a slash of tiny size: a second is a tiny sliver of time, like one grain cut thin.", "reading": "BYOH (びょう): BEE-YOH, it's one second!" },
-  "k:拾": { "meanings": ["pick up", "find"], "asked": "kun", "meaning": "A hand on the left, a roof and a mouth: a hand reaches under the roof to pick up whatever the mouth was eating.", "reading": "HEE-ROH (ひろ): HE ROws the boat to pick up a coin." },
-  "k:島": { "meanings": ["island"], "asked": "kun", "meaning": "A bird perched on a mountain: an island is a mountain in the sea where birds land.", "reading": "SHEE-MAH (しま): SHE MAkes her home on an island." },
-  "k:階": { "meanings": ["floor", "stairs"], "asked": "on", "meaning": "A mound, a compare and a pearl: you compare mounds of steps, each floor of a building stacked like a pearl-white stair.", "reading": "KAH-EE (かい): KAI! the lift stops at this floor." },
-  "k:根": { "meanings": ["root"], "asked": "kun", "meaning": "A tree next to the stubborn: the stubborn part of the tree digs in, the root.", "reading": "NEH (ね): 'neh', the root says, 'I'm not moving.'" },
-  "k:短": { "meanings": ["short"], "asked": "kun", "meaning": "An arrow next to a bean on a mouth: an arrow beside a bean-stalk with a mouth is too short to reach.", "reading": "MEE-JEE-KAH (みじか): ME, JEEk, how short I am!" },
-  "k:植": { "meanings": ["plant"], "asked": "on", "meaning": "A tree with a cross and an eye: you watch the cross-shaped sprout of the tree you plant.", "reading": "SHOH-KOO (しょく): the SHOW-COOk plants herbs." },
-  "k:倍": { "meanings": ["double", "times"], "asked": "on", "meaning": "A leaning person, a mouth and a standing figure: one person speaks and two stand, the crowd doubles.", "reading": "BYE (ばい): BYE, the crowd doubles after you leave." }
+ "k:令": {
+  "meanings": [
+   "command",
+   "order"
+  ],
+  "asked": "on",
+  "meaning": "A roof over a seal and a line: a command is stamped with a seal under the royal roof.",
+  "reading": "RAY (れい): the king's command comes as a RAY of light."
+ },
+ "k:仲": {
+  "meanings": [
+   "relationship",
+   "go-between"
+  ],
+  "asked": "kun",
+  "meaning": "A leaning person, a pole and a mouth: a go-between leans on the pole between two people talking, keeping their relationship smooth.",
+  "reading": "NAH-KAH (なか): NAH, KAh, you two are on good terms."
+ },
+ "k:秒": {
+  "meanings": [
+   "second"
+  ],
+  "asked": "on",
+  "meaning": "Grain and a slash of tiny size: a second is a tiny sliver of time, like one grain cut thin.",
+  "reading": "BYOH (びょう): BEE-YOH, it's one second!"
+ },
+ "k:拾": {
+  "meanings": [
+   "pick up",
+   "find"
+  ],
+  "asked": "kun",
+  "meaning": "A hand on the left, a roof and a mouth: a hand reaches under the roof to pick up whatever the mouth was eating.",
+  "reading": "HEE-ROH (ひろ): HE ROws the boat to pick up a coin."
+ },
+ "k:島": {
+  "meanings": [
+   "island"
+  ],
+  "asked": "kun",
+  "meaning": "A bird perched on a mountain: an island is a mountain in the sea where birds land.",
+  "reading": "SHEE-MAH (しま): SHE MAkes her home on an island."
+ },
+ "k:階": {
+  "meanings": [
+   "floor",
+   "storey",
+   "stairs"
+  ],
+  "asked": "on",
+  "meaning": "A mound, a compare and a pearl: you compare mounds of steps, each floor of a building stacked like a pearl-white stair.",
+  "reading": "KAH-EE (かい): KAI! the lift stops at this floor."
+ },
+ "k:根": {
+  "meanings": [
+   "root"
+  ],
+  "asked": "kun",
+  "meaning": "A tree next to the stubborn: the stubborn part of the tree digs in, the root.",
+  "reading": "NEH (ね): 'neh', the root says, 'I'm not moving.'"
+ },
+ "k:短": {
+  "meanings": [
+   "short"
+  ],
+  "asked": "kun",
+  "meaning": "An arrow next to a bean on a mouth: an arrow beside a bean-stalk with a mouth is too short to reach.",
+  "reading": "MEE-JEE-KAH (みじか): ME, JEEk, how short I am!"
+ },
+ "k:植": {
+  "meanings": [
+   "plant"
+  ],
+  "asked": "on",
+  "meaning": "A tree with a cross and an eye: you watch the cross-shaped sprout of the tree you plant.",
+  "reading": "SHOH-KOO (しょく): the SHOW-COOk plants herbs."
+ },
+ "k:倍": {
+  "meanings": [
+   "double",
+   "times"
+  ],
+  "asked": "on",
+  "meaning": "A leaning person, a mouth and a standing figure: one person speaks and two stand, the crowd doubles.",
+  "reading": "BYE (ばい): BYE, the crowd doubles after you leave."
+ }
 }

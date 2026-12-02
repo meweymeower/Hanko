@@ -1,13 +1,99 @@
 {
-  "r:韋": {"meanings": ["tanned hide"], "meaning": "A stretched animal skin pinned flat with a box in the middle and stakes at the top and bottom."},
-  "k:収": {"meanings": ["obtain", "collect"], "asked": "on", "meaning": "A pole and a claw: grab the pole with your claw to obtain the harvest.", "reading": "SHOO (しゅう): you SHOO away birds and collect the crops."},
-  "k:規": {"meanings": ["standard", "rule"], "asked": "on", "meaning": "A big ground under a looker: a looker watching the ground sets the standard.", "reading": "KEY (き): the KEY to the standard."},
-  "k:備": {"meanings": ["prepare", "equip"], "asked": "on", "meaning": "A leaning person with a bucket and a cliff and grass: prepare supplies and equip yourself for the cliff.", "reading": "BEE (び): a BEE gets ready and equipped."},
-  "k:宅": {"meanings": ["house", "home"], "asked": "on", "meaning": "A canopy over a slash, a line and a twist: a home under a canopy.", "reading": "TAH-koo (たく): a TACO at your house."},
-  "k:呼": {"meanings": ["call"], "asked": "on", "meaning": "A mouth with a slash, twins and a hook: use your mouth to call out twice, hooking their attention.", "reading": "KOH (こ): KO! you call out."},
-  "k:師": {"meanings": ["teacher", "expert"], "asked": "on", "meaning": "A pole, a line, a cloth and a mouth: the teacher's cloth and mouth teach the class.", "reading": "SHE (し): SHE is the teacher."},
-  "k:供": {"meanings": ["offer", "accompany"], "asked": "on", "meaning": "A leaning person with a pair and legs: a person offers a pair of gifts, standing on little legs.", "reading": "KYOH (きょう): KYOH! I offer this."},
-  "k:違": {"meanings": ["differ", "wrong"], "asked": "on", "meaning": "A mouth on a road beside a tanned hide: the road looks different from the hide road.", "reading": "EE (い): 'EE, that's different.'"},
-  "k:差": {"meanings": ["gap", "distinction"], "asked": "on", "meaning": "A sheep with a girder and twins: a sheep next to a girder shows the gap between them.", "reading": "SAH (さ): the SAW shows the gap."},
-  "k:与": {"meanings": ["give", "award"], "asked": "on", "meaning": "A wrap, a line and a signpost: wrap a gift and point it out to give.", "reading": "YO (よ): 'YO, take this gift.'"}
+ "r:韋": {
+  "meanings": [
+   "tanned hide"
+  ],
+  "meaning": "A stretched animal skin pinned flat with a box in the middle and stakes at the top and bottom."
+ },
+ "k:収": {
+  "meanings": [
+   "obtain",
+   "collect"
+  ],
+  "asked": "on",
+  "meaning": "A pole and a claw: grab the pole with your claw to obtain the harvest.",
+  "reading": "SHOO (しゅう): you SHOO away birds and collect the crops."
+ },
+ "k:規": {
+  "meanings": [
+   "standard",
+   "rule"
+  ],
+  "asked": "on",
+  "meaning": "A big ground under a looker: a looker watching the ground sets the standard.",
+  "reading": "KEY (き): the KEY to the standard."
+ },
+ "k:備": {
+  "meanings": [
+   "prepare",
+   "equip"
+  ],
+  "asked": "on",
+  "meaning": "A leaning person with a bucket and a cliff and grass: prepare supplies and equip yourself for the cliff.",
+  "reading": "BEE (び): a BEE gets ready and equipped."
+ },
+ "k:宅": {
+  "meanings": [
+   "residence",
+   "home",
+   "one's own house"
+  ],
+  "asked": "on",
+  "meaning": "A canopy over a slash, a line and a twist: a home under a canopy.",
+  "reading": "TAH-koo (たく): a TACO at your house."
+ },
+ "k:呼": {
+  "meanings": [
+   "call"
+  ],
+  "asked": "on",
+  "meaning": "A mouth with a slash, twins and a hook: use your mouth to call out twice, hooking their attention.",
+  "reading": "KOH (こ): KO! you call out."
+ },
+ "k:師": {
+  "meanings": [
+   "teacher",
+   "expert"
+  ],
+  "asked": "on",
+  "meaning": "A pole, a line, a cloth and a mouth: the teacher's cloth and mouth teach the class.",
+  "reading": "SHE (し): SHE is the teacher."
+ },
+ "k:供": {
+  "meanings": [
+   "offer",
+   "accompany"
+  ],
+  "asked": "on",
+  "meaning": "A leaning person with a pair and legs: a person offers a pair of gifts, standing on little legs.",
+  "reading": "KYOH (きょう): KYOH! I offer this."
+ },
+ "k:違": {
+  "meanings": [
+   "differ",
+   "wrong"
+  ],
+  "asked": "on",
+  "meaning": "A mouth on a road beside a tanned hide: the road looks different from the hide road.",
+  "reading": "EE (い): 'EE, that's different.'"
+ },
+ "k:差": {
+  "meanings": [
+   "gap",
+   "distinction"
+  ],
+  "asked": "on",
+  "meaning": "A sheep with a girder and twins: a sheep next to a girder shows the gap between them.",
+  "reading": "SAH (さ): the SAW shows the gap."
+ },
+ "k:与": {
+  "meanings": [
+   "give",
+   "award",
+   "impart"
+  ],
+  "asked": "on",
+  "meaning": "A wrap, a line and a signpost: wrap a gift and point it out to give.",
+  "reading": "YO (よ): 'YO, take this gift.'"
+ }
 }

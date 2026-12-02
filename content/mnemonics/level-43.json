@@ -1,14 +1,98 @@
 {
-  "r:毛": { "meanings": ["fur"], "meaning": "A tuft of fur with a long curl hanging down." },
-
-  "k:残": { "meanings": ["remain", "leftover"], "asked": "on", "meaning": "Bones, fur and a dot: only bones and a little fur remain.", "reading": "ZAHN (ざん): ZAN (ざん), what remains is only a scrap." },
-  "k:念": { "meanings": ["wish", "sense"], "asked": "on", "meaning": "A roof over a heart: a wish held beneath a roof in your heart.", "reading": "NEN (ねん): 'Nen!' you mutter, a wish for more (ねん)." },
-  "k:例": { "meanings": ["example", "precedent"], "asked": "on", "meaning": "A leaning person, bones and a knife: a person points to old bones as an example.", "reading": "RAY (れい): a RAY (れい) of light is an example of speed." },
-  "k:望": { "meanings": ["hope", "desire"], "asked": "on", "meaning": "A king, a lost one and the moon: the king stares at the moon in hope.", "reading": "BOH (ぼう): the BOW (ぼう) of a ship rides on hope." },
-  "k:完": { "meanings": ["complete", "perfect"], "asked": "on", "meaning": "A canopy over a start: when the canopy is up, the work is complete.", "reading": "KAHN (かん): the CAN (かん) is complete." },
-  "k:束": { "meanings": ["bundle", "tie"], "asked": "on", "meaning": "A tree with a rope and a mouth: tie the branches into a bundle.", "reading": "SOH-KOO (そく): the SOCK-oo (そく) bundle is tied." },
-  "k:折": { "meanings": ["fold", "break"], "asked": "on", "meaning": "A hand on the left of a hatchet: chop and fold.", "reading": "SEH-TSOO (せつ): SET-sue (せつ) folds the paper." },
-  "k:法": { "meanings": ["law", "method"], "asked": "on", "meaning": "Splash, ground and elbow: the law is written on the ground by the river.", "reading": "HOH (ほう): the judge says 'HO' (ほう) at the law." },
-  "k:信": { "meanings": ["trust", "faith"], "asked": "on", "meaning": "A leaning person and speech: a person whose words you trust.", "reading": "SHIN (しん): trust the SHIN (しん) of the true friend." },
-  "k:昨": { "meanings": ["yesterday"], "asked": "on", "meaning": "A sun and a slash: the sun that was cut off yesterday.", "reading": "SAH-KOO (さく): yesterday the SOCK-oo (さく) was lost." }
+ "r:毛": {
+  "meanings": [
+   "fur"
+  ],
+  "meaning": "A tuft of fur with a long curl hanging down."
+ },
+ "k:残": {
+  "meanings": [
+   "remain",
+   "leftover"
+  ],
+  "asked": "on",
+  "meaning": "Bones, fur and a dot: only bones and a little fur remain.",
+  "reading": "ZAHN (ざん): ZAN (ざん), what remains is only a scrap."
+ },
+ "k:念": {
+  "meanings": [
+   "thought",
+   "feeling",
+   "sense"
+  ],
+  "asked": "on",
+  "meaning": "A roof over a heart: a wish held beneath a roof in your heart.",
+  "reading": "NEN (ねん): 'Nen!' you mutter, a wish for more (ねん)."
+ },
+ "k:例": {
+  "meanings": [
+   "example",
+   "precedent"
+  ],
+  "asked": "on",
+  "meaning": "A leaning person, bones and a knife: a person points to old bones as an example.",
+  "reading": "RAY (れい): a RAY (れい) of light is an example of speed."
+ },
+ "k:望": {
+  "meanings": [
+   "hope",
+   "desire"
+  ],
+  "asked": "on",
+  "meaning": "A king, a lost one and the moon: the king stares at the moon in hope.",
+  "reading": "BOH (ぼう): the BOW (ぼう) of a ship rides on hope."
+ },
+ "k:完": {
+  "meanings": [
+   "complete",
+   "perfect"
+  ],
+  "asked": "on",
+  "meaning": "A canopy over a start: when the canopy is up, the work is complete.",
+  "reading": "KAHN (かん): the CAN (かん) is complete."
+ },
+ "k:束": {
+  "meanings": [
+   "bundle",
+   "tie"
+  ],
+  "asked": "on",
+  "meaning": "A tree with a rope and a mouth: tie the branches into a bundle.",
+  "reading": "SOH-KOO (そく): the SOCK-oo (そく) bundle is tied."
+ },
+ "k:折": {
+  "meanings": [
+   "fold",
+   "break"
+  ],
+  "asked": "on",
+  "meaning": "A hand on the left of a hatchet: chop and fold.",
+  "reading": "SEH-TSOO (せつ): SET-sue (せつ) folds the paper."
+ },
+ "k:法": {
+  "meanings": [
+   "law",
+   "method"
+  ],
+  "asked": "on",
+  "meaning": "Splash, ground and elbow: the law is written on the ground by the river.",
+  "reading": "HOH (ほう): the judge says 'HO' (ほう) at the law."
+ },
+ "k:信": {
+  "meanings": [
+   "trust",
+   "faith"
+  ],
+  "asked": "on",
+  "meaning": "A leaning person and speech: a person whose words you trust.",
+  "reading": "SHIN (しん): trust the SHIN (しん) of the true friend."
+ },
+ "k:昨": {
+  "meanings": [
+   "yesterday"
+  ],
+  "asked": "on",
+  "meaning": "A sun and a slash: the sun that was cut off yesterday.",
+  "reading": "SAH-KOO (さく): yesterday the SOCK-oo (さく) was lost."
+ }
 }

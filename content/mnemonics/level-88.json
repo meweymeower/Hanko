@@ -1,14 +1,93 @@
 {
-  "r:久": { "meanings": ["long time"], "meaning": "A slash dragging a hooked tail behind it, like a snail trail stretching on and on." },
-
-  "k:孫": { "meanings": ["grandchild"], "asked": "on", "meaning": "A child tied to a string of tiny threads: the grandchild stays attached to the family line through slashes of thread.", "reading": "SOHN (そん): your grandchild is your SON's son." },
-  "k:棒": { "meanings": ["rod", "stick"], "asked": "on", "meaning": "A tree with a pole, a line and a big person at the side: a big person chops a tree into a rod.", "reading": "BOH (ぼう): a BO staff is a rod." },
-  "k:粉": { "meanings": ["flour", "powder"], "asked": "on", "meaning": "Rice cut by a sword and pressed by twins and legs: slice and grind rice until it turns to flour.", "reading": "FOON (ふん): flour is FUN to throw." },
-  "k:泥": { "meanings": ["mud"], "asked": "on", "meaning": "Splash, a spoon and a sprawl: a splash lands, and a person sprawls with a spoon stuck in the mud.", "reading": "DEH-ee (でい): a DAY at the mud pit." },
-  "k:党": { "meanings": ["party"], "asked": "on", "meaning": "A mouth under sparkle, stilts and a cover: a loud crowd on stilts under a sparkling tent is a party.", "reading": "TOH (とう): everyone stubs a TOE at the party." },
-  "k:採": { "meanings": ["pick", "gather"], "asked": "on", "meaning": "Talons, a tree and a hand on the left: a hand and talons pick fruit from a tree.", "reading": "SIGH (さい): you SIGH while picking fruit." },
-  "k:久": { "meanings": ["long time", "old story"], "asked": "on", "meaning": "A slash over a funnel with a long snail trail: the story poured through the funnel took a long time.", "reading": "KYOO (きゅう): a CUE that lasts a long time." },
-  "k:績": { "meanings": ["achievements"], "asked": "on", "meaning": "String and thread, ground, a lid, a shell and an eye: you weave silk to earn shells, and everyone eyes your achievements.", "reading": "SEH-kee (せき): a SECKY (secretary) lists your achievements." },
-  "k:永": { "meanings": ["eternity"], "asked": "on", "meaning": "A single dot above a water drop: one drip that keeps falling for eternity.", "reading": "AY (えい): the letter A lasts for eternity." },
-  "k:汚": { "meanings": ["dirty"], "asked": "on", "meaning": "A splash and a line over the top: a splash of dirty water leaves a line of grime.", "reading": "OH (お): 'Oh!' you say, seeing how dirty it is." }
+ "r:久": {
+  "meanings": [
+   "long time"
+  ],
+  "meaning": "A slash dragging a hooked tail behind it, like a snail trail stretching on and on."
+ },
+ "k:孫": {
+  "meanings": [
+   "grandchild"
+  ],
+  "asked": "on",
+  "meaning": "A child tied to a string of tiny threads: the grandchild stays attached to the family line through slashes of thread.",
+  "reading": "SOHN (そん): your grandchild is your SON's son."
+ },
+ "k:棒": {
+  "meanings": [
+   "rod",
+   "stick"
+  ],
+  "asked": "on",
+  "meaning": "A tree with a pole, a line and a big person at the side: a big person chops a tree into a rod.",
+  "reading": "BOH (ぼう): a BO staff is a rod."
+ },
+ "k:粉": {
+  "meanings": [
+   "flour",
+   "powder"
+  ],
+  "asked": "on",
+  "meaning": "Rice cut by a sword and pressed by twins and legs: slice and grind rice until it turns to flour.",
+  "reading": "FOON (ふん): flour is FUN to throw."
+ },
+ "k:泥": {
+  "meanings": [
+   "mud"
+  ],
+  "asked": "on",
+  "meaning": "Splash, a spoon and a sprawl: a splash lands, and a person sprawls with a spoon stuck in the mud.",
+  "reading": "DEH-ee (でい): a DAY at the mud pit."
+ },
+ "k:党": {
+  "meanings": [
+   "party"
+  ],
+  "asked": "on",
+  "meaning": "A mouth under sparkle, stilts and a cover: a loud crowd on stilts under a sparkling tent is a party.",
+  "reading": "TOH (とう): everyone stubs a TOE at the party."
+ },
+ "k:採": {
+  "meanings": [
+   "pick",
+   "gather",
+   "adopt"
+  ],
+  "asked": "on",
+  "meaning": "Talons, a tree and a hand on the left: a hand and talons pick fruit from a tree.",
+  "reading": "SIGH (さい): you SIGH while picking fruit."
+ },
+ "k:久": {
+  "meanings": [
+   "long time",
+   "old story"
+  ],
+  "asked": "on",
+  "meaning": "A slash over a funnel with a long snail trail: the story poured through the funnel took a long time.",
+  "reading": "KYOO (きゅう): a CUE that lasts a long time."
+ },
+ "k:績": {
+  "meanings": [
+   "achievements"
+  ],
+  "asked": "on",
+  "meaning": "String and thread, ground, a lid, a shell and an eye: you weave silk to earn shells, and everyone eyes your achievements.",
+  "reading": "SEH-kee (せき): a SECKY (secretary) lists your achievements."
+ },
+ "k:永": {
+  "meanings": [
+   "eternity"
+  ],
+  "asked": "on",
+  "meaning": "A single dot above a water drop: one drip that keeps falling for eternity.",
+  "reading": "AY (えい): the letter A lasts for eternity."
+ },
+ "k:汚": {
+  "meanings": [
+   "dirty"
+  ],
+  "asked": "on",
+  "meaning": "A splash and a line over the top: a splash of dirty water leaves a line of grime.",
+  "reading": "OH (お): 'Oh!' you say, seeing how dirty it is."
+ }
 }

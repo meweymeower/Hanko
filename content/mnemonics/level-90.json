@@ -1,12 +1,91 @@
 {
-  "k:誌": { "meanings": ["magazine", "records"], "asked": "on", "meaning": "Speech from a samurai's heart: the samurai pours his heart out in speech and records it in a magazine.", "reading": "SHEE (し): SHE writes for the magazine." },
-  "k:簡": { "meanings": ["simple"], "asked": "on", "meaning": "Bamboo, the sun and a gate: a simple gate made from bamboo needs only the sun to open it.", "reading": "KAHN (かん): a CAN opener keeps it simple." },
-  "k:敬": { "meanings": ["respect"], "asked": "on", "meaning": "Grass, a mouth, a wrap and a whip: you show respect by wrapping your mouth in silence and never needing a whip.", "reading": "KAY (けい): OK, KAY, show respect." },
-  "k:砂": { "meanings": ["sand"], "asked": "on", "meaning": "Stone, tiny and a slash: stone worn down into tiny bits is sand.", "reading": "SAH (さ): SAH-and gets in your shoes." },
-  "k:尊": { "meanings": ["revered", "precious"], "asked": "on", "meaning": "A sake jar, twins and an inch: two twins hold up a precious jar of sake an inch from the floor, revering it.", "reading": "SOHN (そん): the revered one is your SON." },
-  "k:蒸": { "meanings": ["steam"], "asked": "on", "meaning": "Grass, a line, a hook and embers: grass cooked over embers makes steam.", "reading": "JOH (じょう): JOE sits in the steam." },
-  "k:灰": { "meanings": ["ashes"], "asked": "on", "meaning": "A cliff over a flame: the flame burned down at the cliff's edge and left ashes.", "reading": "KAI (かい): KITE flying over the ashes, rhymes with 'high'." },
-  "k:承": { "meanings": ["consent"], "asked": "on", "meaning": "A hand with a hook and a pair of lines: two hands hooked together as you say 'I consent'.", "reading": "SHOH (しょう): SHOW your consent." },
-  "k:損": { "meanings": ["loss", "damage"], "asked": "on", "meaning": "Hand on the left, a mouth, an eye and a shell: a hand grabbed the shell, a mouth complained, and you are at a loss.", "reading": "SOHN (そん): losing your SON is the biggest loss." },
-  "k:臓": { "meanings": ["organs"], "asked": "on", "meaning": "Moon-flesh, a retainer, a halberd and grass: a retainer guards the organs inside the body, hidden like grass in a field.", "reading": "ZOH (ぞう): an elephant (ZOH) has big organs." }
+ "k:誌": {
+  "meanings": [
+   "magazine",
+   "records"
+  ],
+  "asked": "on",
+  "meaning": "Speech from a samurai's heart: the samurai pours his heart out in speech and records it in a magazine.",
+  "reading": "SHEE (し): SHE writes for the magazine."
+ },
+ "k:簡": {
+  "meanings": [
+   "brevity",
+   "concise",
+   "simplicity"
+  ],
+  "asked": "on",
+  "meaning": "Bamboo, the sun and a gate: a simple gate made from bamboo needs only the sun to open it.",
+  "reading": "KAHN (かん): a CAN opener keeps it simple."
+ },
+ "k:敬": {
+  "meanings": [
+   "respect",
+   "honor"
+  ],
+  "asked": "on",
+  "meaning": "Grass, a mouth, a wrap and a whip: you show respect by wrapping your mouth in silence and never needing a whip.",
+  "reading": "KAY (けい): OK, KAY, show respect."
+ },
+ "k:砂": {
+  "meanings": [
+   "sand"
+  ],
+  "asked": "on",
+  "meaning": "Stone, tiny and a slash: stone worn down into tiny bits is sand.",
+  "reading": "SAH (さ): SAH-and gets in your shoes."
+ },
+ "k:尊": {
+  "meanings": [
+   "revered",
+   "precious"
+  ],
+  "asked": "on",
+  "meaning": "A sake jar, twins and an inch: two twins hold up a precious jar of sake an inch from the floor, revering it.",
+  "reading": "SOHN (そん): the revered one is your SON."
+ },
+ "k:蒸": {
+  "meanings": [
+   "steam",
+   "heat"
+  ],
+  "asked": "on",
+  "meaning": "Grass, a line, a hook and embers: grass cooked over embers makes steam.",
+  "reading": "JOH (じょう): JOE sits in the steam."
+ },
+ "k:灰": {
+  "meanings": [
+   "ashes"
+  ],
+  "asked": "on",
+  "meaning": "A cliff over a flame: the flame burned down at the cliff's edge and left ashes.",
+  "reading": "KAI (かい): KITE flying over the ashes, rhymes with 'high'."
+ },
+ "k:承": {
+  "meanings": [
+   "acknowledge",
+   "receive",
+   "hear"
+  ],
+  "asked": "on",
+  "meaning": "A hand with a hook and a pair of lines: two hands hooked together as you say 'I consent'.",
+  "reading": "SHOH (しょう): SHOW your consent."
+ },
+ "k:損": {
+  "meanings": [
+   "loss",
+   "damage"
+  ],
+  "asked": "on",
+  "meaning": "Hand on the left, a mouth, an eye and a shell: a hand grabbed the shell, a mouth complained, and you are at a loss.",
+  "reading": "SOHN (そん): losing your SON is the biggest loss."
+ },
+ "k:臓": {
+  "meanings": [
+   "organs"
+  ],
+  "asked": "on",
+  "meaning": "Moon-flesh, a retainer, a halberd and grass: a retainer guards the organs inside the body, hidden like grass in a field.",
+  "reading": "ZOH (ぞう): an elephant (ZOH) has big organs."
+ }
 }

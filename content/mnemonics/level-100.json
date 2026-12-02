@@ -1,14 +1,96 @@
 {
-  "r:玄": { "meanings": ["mystery"], "meaning": "A lid on top of a thread with a little dot: a dark, mysterious knot." },
-  "r:瓦": { "meanings": ["roof tile"], "meaning": "A curved clay roof tile with a hook on the side." },
-
-  "k:灯": { "meanings": ["lamp", "light"], "asked": "on", "meaning": "Flame on a line with a hook: a flame hanging from a hook is a lamp.", "reading": "TOH (とう): a TOE-tal lamp lights the foot." },
-  "k:畜": { "meanings": ["livestock"], "asked": "on", "meaning": "Mystery over a field: strange creatures in the field are the livestock.", "reading": "CHEE-koo (ちく): CHICK-oo the chicks are livestock." },
-  "k:軟": { "meanings": ["soft"], "asked": "on", "meaning": "A cart and a yawn: a cart ride so soft it makes you yawn.", "reading": "NAHN (なん): NAN bread is soft." },
-  "k:郊": { "meanings": ["suburbs", "outskirts"], "asked": "on", "meaning": "A lid, an axe and a town: the town where the axe-men live is on the outskirts.", "reading": "KOH (こう): the COAT you wear out in the suburbs." },
-  "k:軒": { "meanings": ["eaves", "house counter"], "asked": "on", "meaning": "A cart and a shield: a cart parked under the shield of the eaves of a house.", "reading": "KEN (けん): KEN lives under the eaves." },
-  "k:瓶": { "meanings": ["bottle", "jar"], "asked": "on", "meaning": "Twins and a roof tile: two clay tiles shaped into a bottle.", "reading": "BEEN (びん): a BIN of bottles." },
-  "k:召": { "meanings": ["summon", "call"], "asked": "on", "meaning": "A sword and a mouth: a sword-wielding mouth summons you.", "reading": "SHOH (しょう): the SHOW summons you onstage." },
-  "k:隻": { "meanings": ["ship counter", "vessel"], "asked": "on", "meaning": "A short-tailed bird in a claw: you count ships like birds caught in a claw.", "reading": "SEH-kee (せき): SAY, KEY, one ship." },
-  "k:脂": { "meanings": ["fat", "grease"], "asked": "on", "meaning": "A moon-body with a spoon and sun: a spoon of fat melts in the sun.", "reading": "SHEE (し): SHE has too much grease." }
+ "r:玄": {
+  "meanings": [
+   "mystery"
+  ],
+  "meaning": "A lid on top of a thread with a little dot: a dark, mysterious knot."
+ },
+ "r:瓦": {
+  "meanings": [
+   "roof tile"
+  ],
+  "meaning": "A curved clay roof tile with a hook on the side."
+ },
+ "k:灯": {
+  "meanings": [
+   "lamp",
+   "light"
+  ],
+  "asked": "on",
+  "meaning": "Flame on a line with a hook: a flame hanging from a hook is a lamp.",
+  "reading": "TOH (とう): a TOE-tal lamp lights the foot."
+ },
+ "k:畜": {
+  "meanings": [
+   "livestock"
+  ],
+  "asked": "on",
+  "meaning": "Mystery over a field: strange creatures in the field are the livestock.",
+  "reading": "CHEE-koo (ちく): CHICK-oo the chicks are livestock."
+ },
+ "k:軟": {
+  "meanings": [
+   "pliable",
+   "flexible",
+   "soft"
+  ],
+  "asked": "on",
+  "meaning": "A cart and a yawn: a cart ride so soft it makes you yawn.",
+  "reading": "NAHN (なん): NAN bread is soft."
+ },
+ "k:郊": {
+  "meanings": [
+   "suburbs",
+   "outskirts"
+  ],
+  "asked": "on",
+  "meaning": "A lid, an axe and a town: the town where the axe-men live is on the outskirts.",
+  "reading": "KOH (こう): the COAT you wear out in the suburbs."
+ },
+ "k:軒": {
+  "meanings": [
+   "eaves",
+   "house counter"
+  ],
+  "asked": "on",
+  "meaning": "A cart and a shield: a cart parked under the shield of the eaves of a house.",
+  "reading": "KEN (けん): KEN lives under the eaves."
+ },
+ "k:瓶": {
+  "meanings": [
+   "bottle",
+   "jar"
+  ],
+  "asked": "on",
+  "meaning": "Twins and a roof tile: two clay tiles shaped into a bottle.",
+  "reading": "BEEN (びん): a BIN of bottles."
+ },
+ "k:召": {
+  "meanings": [
+   "summon",
+   "call"
+  ],
+  "asked": "on",
+  "meaning": "A sword and a mouth: a sword-wielding mouth summons you.",
+  "reading": "SHOH (しょう): the SHOW summons you onstage."
+ },
+ "k:隻": {
+  "meanings": [
+   "ship counter",
+   "vessel"
+  ],
+  "asked": "on",
+  "meaning": "A short-tailed bird in a claw: you count ships like birds caught in a claw.",
+  "reading": "SEH-kee (せき): SAY, KEY, one ship."
+ },
+ "k:脂": {
+  "meanings": [
+   "fat",
+   "grease",
+   "tallow"
+  ],
+  "asked": "on",
+  "meaning": "A moon-body with a spoon and sun: a spoon of fat melts in the sun.",
+  "reading": "SHEE (し): SHE has too much grease."
+ }
 }

@@ -1,8 +1,8 @@
 {
  "k:圭": {
   "meanings": [
-   "jewel",
-   "square jewel"
+   "square jewel",
+   "angle"
   ],
   "asked": "on",
   "meaning": "Ground on ground: a stack of two ground blocks makes a square jewel.",
@@ -10,8 +10,8 @@
  },
  "k:薫": {
   "meanings": [
-   "fragrant",
-   "scent"
+   "scent",
+   "be scented"
   ],
   "asked": "on",
   "meaning": "Grass over the sun, a slash and a line over embers: fragrant grass smolders over embers.",

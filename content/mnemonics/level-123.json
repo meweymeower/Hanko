@@ -1,13 +1,97 @@
 {
-  "r:臼": { "meanings": ["mortar"], "meaning": "A stone bowl with a handle on each side, for pounding rice." },
-  "k:尋": { "meanings": ["inquire", "ask"], "asked": "on", "meaning": "A comb, a mouth, a girder and an inch: comb through every inch with your mouth to inquire.", "reading": "JIN (じん): 'gin?' you inquire at the bar." },
-  "k:径": { "meanings": ["diameter", "path"], "asked": "on", "meaning": "A step, a claw and the ground: your steps across the ground trace a path across the circle.", "reading": "KAY (けい): the path is okay (けい)." },
-  "k:脈": { "meanings": ["pulse", "vein"], "asked": "on", "meaning": "A hatchet cliff and the moon: the moon pulls the blood like a vein, a pulse.", "reading": "MYAH-KOO (みゃく): 'me, ah! koo!' my pulse." },
-  "k:嘆": { "meanings": ["lament", "sigh"], "asked": "on", "meaning": "A mouth with grass and a line, sighing over a slash of loss.", "reading": "TAHN (たん): a TAN (たん) fades, and you lament." },
-  "k:巣": { "meanings": ["nest"], "asked": "on", "meaning": "Sparkles, a field and a tree: a bird's nest in a tree shining over the field.", "reading": "SOH (そう): 'so cozy' in the nest." },
-  "k:廊": { "meanings": ["corridor", "hallway"], "asked": "on", "meaning": "A lean-to with a stubborn village mound: the stubborn guard blocks the corridor.", "reading": "ROH (ろう): a row (ろう) of doors lines the corridor." },
-  "k:偵": { "meanings": ["spy"], "asked": "on", "meaning": "A leaning person with a signpost and a shell and an eye: a spy leans in, eyeing the shell money.", "reading": "TAY (てい): 'tay' the spy's code name." },
-  "k:衛": { "meanings": ["defense", "guard"], "asked": "on", "meaning": "Crossroads, a step, a tanned hide and a mouth: a guard stands at the crossroads in a hide, defending the road.", "reading": "AY (えい): 'A-OK' the guard says." },
-  "k:厳": { "meanings": ["stern", "strict"], "asked": "on", "meaning": "An ear, sparkles, a cliff and a whip: a strict teacher cracks the whip near the cliff.", "reading": "GEN (げん): 'Gen' is a stern teacher." },
-  "k:興": { "meanings": ["amusement", "revive"], "asked": "on", "meaning": "A mortar with clasped hands and a frame: pounding the mortar together brings fun and revives the party.", "reading": "KOH (こう): 'Coke (こう)!' they cheer at the amusement." }
+ "r:臼": {
+  "meanings": [
+   "mortar"
+  ],
+  "meaning": "A stone bowl with a handle on each side, for pounding rice."
+ },
+ "k:尋": {
+  "meanings": [
+   "inquire",
+   "ask"
+  ],
+  "asked": "on",
+  "meaning": "A comb, a mouth, a girder and an inch: comb through every inch with your mouth to inquire.",
+  "reading": "JIN (じん): 'gin?' you inquire at the bar."
+ },
+ "k:径": {
+  "meanings": [
+   "diameter",
+   "path"
+  ],
+  "asked": "on",
+  "meaning": "A step, a claw and the ground: your steps across the ground trace a path across the circle.",
+  "reading": "KAY (けい): the path is okay (けい)."
+ },
+ "k:脈": {
+  "meanings": [
+   "pulse",
+   "vein"
+  ],
+  "asked": "on",
+  "meaning": "A hatchet cliff and the moon: the moon pulls the blood like a vein, a pulse.",
+  "reading": "MYAH-KOO (みゃく): 'me, ah! koo!' my pulse."
+ },
+ "k:嘆": {
+  "meanings": [
+   "lament",
+   "sigh",
+   "grieve"
+  ],
+  "asked": "on",
+  "meaning": "A mouth with grass and a line, sighing over a slash of loss.",
+  "reading": "TAHN (たん): a TAN (たん) fades, and you lament."
+ },
+ "k:巣": {
+  "meanings": [
+   "nest"
+  ],
+  "asked": "on",
+  "meaning": "Sparkles, a field and a tree: a bird's nest in a tree shining over the field.",
+  "reading": "SOH (そう): 'so cozy' in the nest."
+ },
+ "k:廊": {
+  "meanings": [
+   "corridor",
+   "hallway"
+  ],
+  "asked": "on",
+  "meaning": "A lean-to with a stubborn village mound: the stubborn guard blocks the corridor.",
+  "reading": "ROH (ろう): a row (ろう) of doors lines the corridor."
+ },
+ "k:偵": {
+  "meanings": [
+   "spy"
+  ],
+  "asked": "on",
+  "meaning": "A leaning person with a signpost and a shell and an eye: a spy leans in, eyeing the shell money.",
+  "reading": "TAY (てい): 'tay' the spy's code name."
+ },
+ "k:衛": {
+  "meanings": [
+   "defense",
+   "guard"
+  ],
+  "asked": "on",
+  "meaning": "Crossroads, a step, a tanned hide and a mouth: a guard stands at the crossroads in a hide, defending the road.",
+  "reading": "AY (えい): 'A-OK' the guard says."
+ },
+ "k:厳": {
+  "meanings": [
+   "stern",
+   "strict"
+  ],
+  "asked": "on",
+  "meaning": "An ear, sparkles, a cliff and a whip: a strict teacher cracks the whip near the cliff.",
+  "reading": "GEN (げん): 'Gen' is a stern teacher."
+ },
+ "k:興": {
+  "meanings": [
+   "amusement",
+   "revive"
+  ],
+  "asked": "on",
+  "meaning": "A mortar with clasped hands and a frame: pounding the mortar together brings fun and revives the party.",
+  "reading": "KOH (こう): 'Coke (こう)!' they cheer at the amusement."
+ }
 }

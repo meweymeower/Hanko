@@ -13,8 +13,9 @@
  },
  "k:施": {
   "meanings": [
-   "give",
-   "bestow"
+   "bestow",
+   "perform",
+   "alms"
   ],
   "asked": "on",
   "meaning": "A compass-pointed snake slithers by with a line: it bestows its gifts.",
@@ -22,8 +23,8 @@
  },
  "k:護": {
   "meanings": [
-   "protect",
-   "safeguard"
+   "safeguard",
+   "shield"
   ],
   "asked": "on",
   "meaning": "Speech from a short-tailed bird in the grass, with a claw: it protects its nest by calling.",
@@ -40,8 +41,9 @@
  },
  "k:張": {
   "meanings": [
-   "stretch",
-   "spread"
+   "spread",
+   "put up",
+   "claim"
   ],
   "asked": "on",
   "meaning": "A bow with long hair: you stretch the bowstring long.",
@@ -58,8 +60,9 @@
  },
  "k:秀": {
   "meanings": [
-   "excel",
-   "excellence"
+   "outstanding",
+   "excellence",
+   "beauty"
   ],
   "asked": "on",
   "meaning": "Grain with a bent hook: the finest grain excels.",

@@ -1,13 +1,97 @@
 {
-  "r:鬲": { "meanings": ["tripod pot"], "meaning": "A round cooking pot standing on three hollow legs, steam rising from the top." },
-  "k:騒": { "meanings": ["noisy", "clamor"], "asked": "on", "meaning": "A horse, a claw and a bug: a bug in the horse's ear makes it kick up a noisy clamor.", "reading": "SOH (そう): 'so loud!' you say in the noisy barn." },
-  "k:旗": { "meanings": ["flag", "banner"], "asked": "on", "meaning": "Compass, legs and something sweet: a flag marking the way, waving on its sweet little legs.", "reading": "KEE (き): hang the KEY on the flag pole." },
-  "k:飾": { "meanings": ["decorate", "ornament"], "asked": "on", "meaning": "A person with a cloth over a meal: decorate the table with a nice cloth.", "reading": "SHOH-KOO (しょく): a SHOW and cool (しょく) decoration." },
-  "k:魅": { "meanings": ["charm", "fascinate"], "asked": "on", "meaning": "A demon with a tree and a field, eyes wide: a charming demon that fascinates everyone.", "reading": "MEE (み): 'me! me!' pick me, says the charming demon." },
-  "k:漏": { "meanings": ["leak"], "asked": "on", "meaning": "A splash from a sprawl and rain: rain splashes through the roof and leaks onto the floor.", "reading": "ROH (ろう): a row of buckets catches the leak." },
-  "k:懐": { "meanings": ["pocket", "yearn for"], "asked": "on", "meaning": "A heart on the left, a net and a garment: the heart tucked in a garment pocket, longing for the past.", "reading": "KAI (かい): the KITE (かい) reminds you of old times." },
-  "k:覧": { "meanings": ["view", "look over"], "asked": "on", "meaning": "A retainer and a looker with a slash: the retainer looks over everything at the royal viewing.", "reading": "RAHN (らん): run (らん) to take a look." },
-  "k:乏": { "meanings": ["scarce", "poor"], "asked": "on", "meaning": "A twist and a dot under a lid: a lid on a twisted pot with only a dot of food inside, scarce.", "reading": "BOH (ぼう): a BO-staff is all the poor man owns." },
-  "k:渇": { "meanings": ["thirst", "dry up"], "asked": "on", "meaning": "A splash with a sun, wrapped around a spoon: the sun dries the splash and leaves you with a spoon and a thirst.", "reading": "KAH-TSOO (かつ): a cat's-oo (かつ) thirsty." },
-  "k:融": { "meanings": ["melt", "dissolve"], "asked": "on", "meaning": "A tripod pot, a mouth and a bug: a bug in the hot pot melts away.", "reading": "YOU (ゆう): 'you melt!'" }
+ "r:鬲": {
+  "meanings": [
+   "tripod pot"
+  ],
+  "meaning": "A round cooking pot standing on three hollow legs, steam rising from the top."
+ },
+ "k:騒": {
+  "meanings": [
+   "noisy",
+   "clamor"
+  ],
+  "asked": "on",
+  "meaning": "A horse, a claw and a bug: a bug in the horse's ear makes it kick up a noisy clamor.",
+  "reading": "SOH (そう): 'so loud!' you say in the noisy barn."
+ },
+ "k:旗": {
+  "meanings": [
+   "flag",
+   "banner"
+  ],
+  "asked": "on",
+  "meaning": "Compass, legs and something sweet: a flag marking the way, waving on its sweet little legs.",
+  "reading": "KEE (き): hang the KEY on the flag pole."
+ },
+ "k:飾": {
+  "meanings": [
+   "decorate",
+   "ornament"
+  ],
+  "asked": "on",
+  "meaning": "A person with a cloth over a meal: decorate the table with a nice cloth.",
+  "reading": "SHOH-KOO (しょく): a SHOW and cool (しょく) decoration."
+ },
+ "k:魅": {
+  "meanings": [
+   "charm",
+   "fascinate"
+  ],
+  "asked": "on",
+  "meaning": "A demon with a tree and a field, eyes wide: a charming demon that fascinates everyone.",
+  "reading": "MEE (み): 'me! me!' pick me, says the charming demon."
+ },
+ "k:漏": {
+  "meanings": [
+   "leak"
+  ],
+  "asked": "on",
+  "meaning": "A splash from a sprawl and rain: rain splashes through the roof and leaks onto the floor.",
+  "reading": "ROH (ろう): a row of buckets catches the leak."
+ },
+ "k:懐": {
+  "meanings": [
+   "pocket",
+   "yearn for"
+  ],
+  "asked": "on",
+  "meaning": "A heart on the left, a net and a garment: the heart tucked in a garment pocket, longing for the past.",
+  "reading": "KAI (かい): the KITE (かい) reminds you of old times."
+ },
+ "k:覧": {
+  "meanings": [
+   "view",
+   "look over"
+  ],
+  "asked": "on",
+  "meaning": "A retainer and a looker with a slash: the retainer looks over everything at the royal viewing.",
+  "reading": "RAHN (らん): run (らん) to take a look."
+ },
+ "k:乏": {
+  "meanings": [
+   "scarce",
+   "poor"
+  ],
+  "asked": "on",
+  "meaning": "A twist and a dot under a lid: a lid on a twisted pot with only a dot of food inside, scarce.",
+  "reading": "BOH (ぼう): a BO-staff is all the poor man owns."
+ },
+ "k:渇": {
+  "meanings": [
+   "thirst",
+   "dry up"
+  ],
+  "asked": "on",
+  "meaning": "A splash with a sun, wrapped around a spoon: the sun dries the splash and leaves you with a spoon and a thirst.",
+  "reading": "KAH-TSOO (かつ): a cat's-oo (かつ) thirsty."
+ },
+ "k:融": {
+  "meanings": [
+   "fuse",
+   "finance"
+  ],
+  "asked": "on",
+  "meaning": "A tripod pot, a mouth and a bug: a bug in the hot pot melts away.",
+  "reading": "YOU (ゆう): 'you melt!'"
+ }
 }

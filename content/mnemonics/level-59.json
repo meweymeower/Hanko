@@ -1,14 +1,98 @@
 {
-  "r:滴": { "meanings": ["drip"], "meaning": "A droplet falling from a spout, with a stand and a crown of lines beneath it." },
-
-  "k:積": { "meanings": ["volume", "product"], "asked": "on", "meaning": "Grain and shells stacked under the eyes of a tiny ground-watcher: the volume piles up.", "reading": "SEH-KEE (せき): a SECKy key counts the volume." },
-  "k:寄": { "meanings": ["draw near", "stop by"], "asked": "on", "meaning": "Under the canopy a big person hooks one mouth after another toward them: everyone draws near.", "reading": "KEE (き): you draw near to grab the KEY." },
-  "k:恐": { "meanings": ["fear", "dread"], "asked": "on", "meaning": "A girder-straight line stabs at your heart with a dot and a desk crashing down: pure fear.", "reading": "KYOH (きょう): 'KEY-OH!' you scream in fear." },
-  "k:娘": { "meanings": ["daughter", "girl"], "asked": "on", "meaning": "A stubborn woman, still in the house, is your daughter.", "reading": "JOH (じょう): your daughter is named JOE (じょう)." },
-  "k:杯": { "meanings": ["cupful", "glass"], "asked": "on", "meaning": "A tree is cut and slashed with a pole and a line, hollowed out into a cup on an altar: a cupful.", "reading": "HIGH (はい): raise your glass HIGH for a cupful." },
-  "k:怖": { "meanings": ["scary", "frightened"], "asked": "on", "meaning": "A heart on the left trembles under a cloth with a slash: the scary ghost makes you frightened.", "reading": "FOO (ふ): the ghost goes 'FOO!' to be scary." },
-  "k:適": { "meanings": ["suitable", "fitting"], "asked": "on", "meaning": "A drip down the road, standing neat under a lid: the suitable size for the job.", "reading": "TEH-KEE (てき): TECH-key, a suitable gadget." },
-  "k:背": { "meanings": ["back", "height"], "asked": "on", "meaning": "The moon of your body, with spoon and bed pressed against the wall: that is your back.", "reading": "HIGH (はい): your back stands HIGH." },
-  "k:婚": { "meanings": ["marriage"], "asked": "on", "meaning": "A woman in a clan sees the sun set on the day of the ceremony: marriage.", "reading": "KOHN (こん): an ice-cream CONE at the marriage party." },
-  "k:浮": { "meanings": ["float"], "asked": "on", "meaning": "A child in the splash with talons spread out like a swimmer: floating on the surface.", "reading": "FOO (ふ): 'FOO!' goes the floating balloon." }
+ "r:滴": {
+  "meanings": [
+   "drip"
+  ],
+  "meaning": "A droplet falling from a spout, with a stand and a crown of lines beneath it."
+ },
+ "k:積": {
+  "meanings": [
+   "volume",
+   "product"
+  ],
+  "asked": "on",
+  "meaning": "Grain and shells stacked under the eyes of a tiny ground-watcher: the volume piles up.",
+  "reading": "SEH-KEE (せき): a SECKy key counts the volume."
+ },
+ "k:寄": {
+  "meanings": [
+   "draw near",
+   "stop by"
+  ],
+  "asked": "on",
+  "meaning": "Under the canopy a big person hooks one mouth after another toward them: everyone draws near.",
+  "reading": "KEE (き): you draw near to grab the KEY."
+ },
+ "k:恐": {
+  "meanings": [
+   "fear",
+   "dread",
+   "awe"
+  ],
+  "asked": "on",
+  "meaning": "A girder-straight line stabs at your heart with a dot and a desk crashing down: pure fear.",
+  "reading": "KYOH (きょう): 'KEY-OH!' you scream in fear."
+ },
+ "k:娘": {
+  "meanings": [
+   "daughter",
+   "girl"
+  ],
+  "asked": "on",
+  "meaning": "A stubborn woman, still in the house, is your daughter.",
+  "reading": "JOH (じょう): your daughter is named JOE (じょう)."
+ },
+ "k:杯": {
+  "meanings": [
+   "cupful",
+   "glass"
+  ],
+  "asked": "on",
+  "meaning": "A tree is cut and slashed with a pole and a line, hollowed out into a cup on an altar: a cupful.",
+  "reading": "HIGH (はい): raise your glass HIGH for a cupful."
+ },
+ "k:怖": {
+  "meanings": [
+   "scary",
+   "frightened"
+  ],
+  "asked": "on",
+  "meaning": "A heart on the left trembles under a cloth with a slash: the scary ghost makes you frightened.",
+  "reading": "FOO (ふ): the ghost goes 'FOO!' to be scary."
+ },
+ "k:適": {
+  "meanings": [
+   "suitable",
+   "fitting"
+  ],
+  "asked": "on",
+  "meaning": "A drip down the road, standing neat under a lid: the suitable size for the job.",
+  "reading": "TEH-KEE (てき): TECH-key, a suitable gadget."
+ },
+ "k:背": {
+  "meanings": [
+   "back",
+   "height",
+   "stature"
+  ],
+  "asked": "on",
+  "meaning": "The moon of your body, with spoon and bed pressed against the wall: that is your back.",
+  "reading": "HIGH (はい): your back stands HIGH."
+ },
+ "k:婚": {
+  "meanings": [
+   "marriage"
+  ],
+  "asked": "on",
+  "meaning": "A woman in a clan sees the sun set on the day of the ceremony: marriage.",
+  "reading": "KOHN (こん): an ice-cream CONE at the marriage party."
+ },
+ "k:浮": {
+  "meanings": [
+   "float"
+  ],
+  "asked": "on",
+  "meaning": "A child in the splash with talons spread out like a swimmer: floating on the surface.",
+  "reading": "FOO (ふ): 'FOO!' goes the floating balloon."
+ }
 }

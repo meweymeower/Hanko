@@ -1,12 +1,92 @@
 {
-  "k:剛": { "meanings": ["sturdy", "strength"], "asked": "on", "meaning": "A knife beside a frame on a mountain: a blade that cannot cut through a sturdy mountain wall.", "reading": "GOH (ごう): GO, you sturdy hero." },
-  "k:征": { "meanings": ["conquer", "subjugate"], "asked": "on", "meaning": "A step, a line and a stop sign: you step forward, draw a line and make the enemy stop, conquering them.", "reading": "SAY (せい): SAY 'I conquer you!'" },
-  "k:俗": { "meanings": ["vulgar", "customs"], "asked": "on", "meaning": "A leaning person and a valley: a person leaning in a valley and shouting rude things is vulgar.", "reading": "ZOH-koo (ぞく): a ZOKE-y vulgar joke." },
-  "k:劣": { "meanings": ["inferior", "worse"], "asked": "on", "meaning": "A slash, tiny and power: tiny power makes you inferior.", "reading": "REH-tsoo (れつ): LET'S not, they are inferior." },
-  "k:潤": { "meanings": ["moist", "wet"], "asked": "on", "meaning": "A splash, a king and a gate: the king's gate is splashed and moist.", "reading": "JOON (じゅん): a moist JUNe morning." },
-  "k:桑": { "meanings": ["mulberry"], "asked": "on", "meaning": "Claws on a tree: claws grab the mulberry from the tree.", "reading": "SOH (そう): SEW with mulberry leaves." },
-  "k:陶": { "meanings": ["pottery", "porcelain"], "asked": "on", "meaning": "A mound, a wrap and a jar: wrap the jar on the mound of clay to make pottery.", "reading": "TOH (とう): the TOE of the pottery." },
-  "k:珠": { "meanings": ["pearl", "gem"], "asked": "on", "meaning": "A king, a cow and a tree: the king's cow wears a pearl on a tree.", "reading": "SHOO (しゅ): a SHOE with a pearl." },
-  "k:刈": { "meanings": ["reap", "clip"], "asked": "on", "meaning": "A knife and a cross: cut a cross with a knife to reap the crop.", "reading": "GUY (がい): the GUY reaps grain." },
-  "k:妃": { "meanings": ["princess", "queen"], "asked": "on", "meaning": "A woman and a coil: a woman in a coiled crown is a princess.", "reading": "HEE (ひ): 'HEE!' cheers the princess." }
+ "k:剛": {
+  "meanings": [
+   "sturdy",
+   "strength"
+  ],
+  "asked": "on",
+  "meaning": "A knife beside a frame on a mountain: a blade that cannot cut through a sturdy mountain wall.",
+  "reading": "GOH (ごう): GO, you sturdy hero."
+ },
+ "k:征": {
+  "meanings": [
+   "conquer",
+   "subjugate"
+  ],
+  "asked": "on",
+  "meaning": "A step, a line and a stop sign: you step forward, draw a line and make the enemy stop, conquering them.",
+  "reading": "SAY (せい): SAY 'I conquer you!'"
+ },
+ "k:俗": {
+  "meanings": [
+   "vulgar",
+   "customs"
+  ],
+  "asked": "on",
+  "meaning": "A leaning person and a valley: a person leaning in a valley and shouting rude things is vulgar.",
+  "reading": "ZOH-koo (ぞく): a ZOKE-y vulgar joke."
+ },
+ "k:劣": {
+  "meanings": [
+   "inferior",
+   "worse"
+  ],
+  "asked": "on",
+  "meaning": "A slash, tiny and power: tiny power makes you inferior.",
+  "reading": "REH-tsoo (れつ): LET'S not, they are inferior."
+ },
+ "k:潤": {
+  "meanings": [
+   "moist",
+   "wet"
+  ],
+  "asked": "on",
+  "meaning": "A splash, a king and a gate: the king's gate is splashed and moist.",
+  "reading": "JOON (じゅん): a moist JUNe morning."
+ },
+ "k:桑": {
+  "meanings": [
+   "mulberry"
+  ],
+  "asked": "on",
+  "meaning": "Claws on a tree: claws grab the mulberry from the tree.",
+  "reading": "SOH (そう): SEW with mulberry leaves."
+ },
+ "k:陶": {
+  "meanings": [
+   "pottery",
+   "porcelain"
+  ],
+  "asked": "on",
+  "meaning": "A mound, a wrap and a jar: wrap the jar on the mound of clay to make pottery.",
+  "reading": "TOH (とう): the TOE of the pottery."
+ },
+ "k:珠": {
+  "meanings": [
+   "pearl",
+   "gem"
+  ],
+  "asked": "on",
+  "meaning": "A king, a cow and a tree: the king's cow wears a pearl on a tree.",
+  "reading": "SHOO (しゅ): a SHOE with a pearl."
+ },
+ "k:刈": {
+  "meanings": [
+   "reap",
+   "clip"
+  ],
+  "asked": "on",
+  "meaning": "A knife and a cross: cut a cross with a knife to reap the crop.",
+  "reading": "GUY (がい): the GUY reaps grain."
+ },
+ "k:妃": {
+  "meanings": [
+   "queen",
+   "consort",
+   "princess"
+  ],
+  "asked": "on",
+  "meaning": "A woman and a coil: a woman in a coiled crown is a princess.",
+  "reading": "HEE (ひ): 'HEE!' cheers the princess."
+ }
 }

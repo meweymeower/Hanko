@@ -29,7 +29,8 @@
  "k:従": {
   "meanings": [
    "obey",
-   "accompany"
+   "accompany",
+   "submit to"
   ],
   "asked": "on",
   "meaning": "Twins step along with a roll of cloth on the road: they obey and accompany their leader.",
@@ -37,8 +38,9 @@
  },
  "k:故": {
   "meanings": [
-   "reason",
-   "happenstance"
+   "circumstances",
+   "happenstance",
+   "former"
   ],
   "asked": "on",
   "meaning": "A mouth, a cross and a whip: someone blurts the reason for the old accident.",
@@ -47,7 +49,8 @@
  "k:振": {
   "meanings": [
    "shake",
-   "wave"
+   "wave",
+   "swing"
   ],
   "asked": "on",
   "meaning": "A hand on the left beside a cliff and a garment shakes a flag in the wind.",

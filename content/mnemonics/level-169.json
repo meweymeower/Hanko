@@ -19,8 +19,8 @@
  },
  "k:亮": {
   "meanings": [
-   "clear",
-   "bright"
+   "bright",
+   "help"
   ],
   "asked": "on",
   "meaning": "A lid, a mouth, a frame and stilts: a clear voice carries from the tall stilts under the lid of sky.",
@@ -36,7 +36,8 @@
  },
  "k:肪": {
   "meanings": [
-   "fat",
+   "body fat",
+   "adipose",
    "obese"
   ],
   "asked": "on",
@@ -46,7 +47,8 @@
  "k:襟": {
   "meanings": [
    "collar",
-   "lapel"
+   "neckline",
+   "inner feelings"
   ],
   "asked": "on",
   "meaning": "Clothes beside a forest, an altar and small marks: the collar of a coat tucked in the trees.",
@@ -54,8 +56,8 @@
  },
  "k:陥": {
   "meanings": [
-   "collapse",
-   "fall into"
+   "fall into",
+   "cave in"
   ],
   "asked": "on",
   "meaning": "A hill with a wrapped sun in a sunken pit: the ground collapses and you fall into the pit.",

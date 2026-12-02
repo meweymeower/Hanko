@@ -1,14 +1,97 @@
 {
-  "r:尢": { "meanings": ["bent leg"], "meaning": "A person with one leg bent and dragging, like a limp." },
-
-  "k:双": { "meanings": ["pair", "set"], "asked": "on", "meaning": "Two claws with a dot: a pair of claws clutching a set.", "reading": "SOH (そう): SO, a pair." },
-  "k:荒": { "meanings": ["wild", "rough"], "asked": "on", "meaning": "Grass, a deceased person and a river: a river of wild grass where deceased things lie.", "reading": "KOH (こう): COKE in the wild." },
-  "k:袋": { "meanings": ["bag"], "asked": "on", "meaning": "A leaning person with a stake over a garment: a person stakes a garment inside a bag.", "reading": "TIE (たい): TIE the bag." },
-  "k:床": { "meanings": ["floor", "bed"], "asked": "on", "meaning": "A lean-to with a tree: a wooden floor in a lean-to.", "reading": "SHOH (しょう): SHOW the floor." },
-  "k:泊": { "meanings": ["overnight stay"], "asked": "on", "meaning": "A splash and a pearl: a pearl-white night by the sea, stay overnight.", "reading": "HAH-koo (はく): HOCK-oo (ha-ku) overnight." },
-  "k:掘": { "meanings": ["dig"], "asked": "kun", "meaning": "A hand, a sprawl and a mountain: a hand digs the sprawled mountain.", "reading": "HOH (ほ): HO, HO, dig!" },
-  "k:籍": { "meanings": ["register"], "asked": "on", "meaning": "Bamboo, a plow and a lid with the sun: write on bamboo slips in the sun to register.", "reading": "SEH-kee (せき): a SECKY keeps the register." },
-  "k:封": { "meanings": ["seal"], "asked": "on", "meaning": "Ground and an inch: press an inch of earth to seal it.", "reading": "FOO (ふう): FOO! seal it tight." },
-  "k:柔": { "meanings": ["soft"], "asked": "on", "meaning": "A spear and a kink over a tree: a spear that bends on a tree is soft.", "reading": "JOO (じゅう): JEW-el is soft." },
-  "k:沈": { "meanings": ["sink"], "asked": "on", "meaning": "A splash and a bent leg: a limp swimmer sinks into the water.", "reading": "CHEEN (ちん): CHIN sinks under." }
+ "r:尢": {
+  "meanings": [
+   "bent leg"
+  ],
+  "meaning": "A person with one leg bent and dragging, like a limp."
+ },
+ "k:双": {
+  "meanings": [
+   "pair",
+   "set"
+  ],
+  "asked": "on",
+  "meaning": "Two claws with a dot: a pair of claws clutching a set.",
+  "reading": "SOH (そう): SO, a pair."
+ },
+ "k:荒": {
+  "meanings": [
+   "wild",
+   "rough"
+  ],
+  "asked": "on",
+  "meaning": "Grass, a deceased person and a river: a river of wild grass where deceased things lie.",
+  "reading": "KOH (こう): COKE in the wild."
+ },
+ "k:袋": {
+  "meanings": [
+   "bag"
+  ],
+  "asked": "on",
+  "meaning": "A leaning person with a stake over a garment: a person stakes a garment inside a bag.",
+  "reading": "TIE (たい): TIE the bag."
+ },
+ "k:床": {
+  "meanings": [
+   "bed",
+   "tatami"
+  ],
+  "asked": "on",
+  "meaning": "A lean-to with a tree: a wooden floor in a lean-to.",
+  "reading": "SHOH (しょう): SHOW the floor."
+ },
+ "k:泊": {
+  "meanings": [
+   "overnight stay"
+  ],
+  "asked": "on",
+  "meaning": "A splash and a pearl: a pearl-white night by the sea, stay overnight.",
+  "reading": "HAH-koo (はく): HOCK-oo (ha-ku) overnight."
+ },
+ "k:掘": {
+  "meanings": [
+   "dig"
+  ],
+  "asked": "kun",
+  "meaning": "A hand, a sprawl and a mountain: a hand digs the sprawled mountain.",
+  "reading": "HOH (ほ): HO, HO, dig!"
+ },
+ "k:籍": {
+  "meanings": [
+   "register",
+   "enroll",
+   "membership"
+  ],
+  "asked": "on",
+  "meaning": "Bamboo, a plow and a lid with the sun: write on bamboo slips in the sun to register.",
+  "reading": "SEH-kee (せき): a SECKY keeps the register."
+ },
+ "k:封": {
+  "meanings": [
+   "seal"
+  ],
+  "asked": "on",
+  "meaning": "Ground and an inch: press an inch of earth to seal it.",
+  "reading": "FOO (ふう): FOO! seal it tight."
+ },
+ "k:柔": {
+  "meanings": [
+   "soft",
+   "gentle",
+   "tender"
+  ],
+  "asked": "on",
+  "meaning": "A spear and a kink over a tree: a spear that bends on a tree is soft.",
+  "reading": "JOO (じゅう): JEW-el is soft."
+ },
+ "k:沈": {
+  "meanings": [
+   "sink",
+   "be submerged",
+   "subside"
+  ],
+  "asked": "on",
+  "meaning": "A splash and a bent leg: a limp swimmer sinks into the water.",
+  "reading": "CHEEN (ちん): CHIN sinks under."
+ }
 }

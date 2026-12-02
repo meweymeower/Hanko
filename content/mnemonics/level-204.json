@@ -9,7 +9,9 @@
  },
  "k:琢": {
   "meanings": [
-   "polish"
+   "refine",
+   "hone",
+   "cut gems"
   ],
   "asked": "on",
   "meaning": "A king and a pig: the king polishes a jewel while the pig watches.",
@@ -25,8 +27,9 @@
  },
  "k:琉": {
   "meanings": [
-   "lapis lazuli",
-   "gem"
+   "Ryukyu",
+   "gem",
+   "precious stone"
   ],
   "asked": "on",
   "meaning": "A king, a river, a lid and an elbow: the king's gem flows like a river.",
@@ -59,8 +62,8 @@
  },
  "k:苑": {
   "meanings": [
-   "garden",
-   "park"
+   "park",
+   "imperial garden"
   ],
   "asked": "on",
   "meaning": "Grass, an evening and a seal: a garden at evening.",
@@ -76,8 +79,8 @@
  },
  "k:杜": {
   "meanings": [
-   "grove",
-   "woods"
+   "shrine forest",
+   "copse"
   ],
   "asked": "on",
   "meaning": "Ground and tree: trees on the ground form a grove.",

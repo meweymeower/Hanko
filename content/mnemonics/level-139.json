@@ -1,12 +1,87 @@
 {
-"k:棋": {"meanings":["chess piece"],"asked":"on","meaning":"A tree with sweet legs: a wooden piece carved from a tree, sweet to move on the board.","reading":"KEE (き): a chess piece opens the KEY."},
-"k:岐": {"meanings":["fork in road"],"asked":"on","meaning":"A mountain with a branch and a claw: the mountain path splits like a branch at a fork.","reading":"KEE (き): at the fork you find a KEY."},
-"k:謙": {"meanings":["humble"],"asked":"on","meaning":"Speech with twins and a comb: you speak softly and keep your hair neat, staying humble.","reading":"KEHN (けん): humble KEN never brags."},
-"k:斐": {"meanings":["beautiful"],"asked":"on","meaning":"Wrong wings over a tattoo: a patterned, beautiful feather design.","reading":"HEE (ひ): beautiful, HE sighs."},
-"k:獲": {"meanings":["seize"],"asked":"on","meaning":"A dog, grass, a bird and a claw: the dog claws a bird in the grass and seizes it.","reading":"KAH-KOO (かく): the CAR-COOK seizes his dinner."},
-"k:衝": {"meanings":["collide"],"asked":"on","meaning":"A crossroads with a pole, sun and village: two cars collide at the crossroads in the village.","reading":"SHOH (しょう): a SHOW of crashing cars."},
-"k:俊": {"meanings":["genius"],"asked":"on","meaning":"A leaning person on stilts with an elbow and a dragging foot: a genius who never rushes.","reading":"SHOON (しゅん): SHOOn the genius."},
-"k:携": {"meanings":["carry"],"asked":"on","meaning":"A hand on left, a bird and a slash: your hand carries the bird along.","reading":"KAY (けい): carry it OKAY."},
-"k:駆": {"meanings":["drive"],"asked":"on","meaning":"A horse beside a box with dots: you drive the horse hard, galloping from the box.","reading":"KOO (く): the horse goes COO-ey as you drive."},
-"k:透": {"meanings":["transparent"],"asked":"on","meaning":"Grain on the road with a slash: the grain's thin skin lets you see through it, transparent.","reading":"TOH (とう): see through a TOE-sock."}
+ "k:棋": {
+  "meanings": [
+   "chess piece"
+  ],
+  "asked": "on",
+  "meaning": "A tree with sweet legs: a wooden piece carved from a tree, sweet to move on the board.",
+  "reading": "KEE (き): a chess piece opens the KEY."
+ },
+ "k:岐": {
+  "meanings": [
+   "fork in road"
+  ],
+  "asked": "on",
+  "meaning": "A mountain with a branch and a claw: the mountain path splits like a branch at a fork.",
+  "reading": "KEE (き): at the fork you find a KEY."
+ },
+ "k:謙": {
+  "meanings": [
+   "humble",
+   "modest"
+  ],
+  "asked": "on",
+  "meaning": "Speech with twins and a comb: you speak softly and keep your hair neat, staying humble.",
+  "reading": "KEHN (けん): humble KEN never brags."
+ },
+ "k:斐": {
+  "meanings": [
+   "beautiful"
+  ],
+  "asked": "on",
+  "meaning": "Wrong wings over a tattoo: a patterned, beautiful feather design.",
+  "reading": "HEE (ひ): beautiful, HE sighs."
+ },
+ "k:獲": {
+  "meanings": [
+   "seize"
+  ],
+  "asked": "on",
+  "meaning": "A dog, grass, a bird and a claw: the dog claws a bird in the grass and seizes it.",
+  "reading": "KAH-KOO (かく): the CAR-COOK seizes his dinner."
+ },
+ "k:衝": {
+  "meanings": [
+   "collide"
+  ],
+  "asked": "on",
+  "meaning": "A crossroads with a pole, sun and village: two cars collide at the crossroads in the village.",
+  "reading": "SHOH (しょう): a SHOW of crashing cars."
+ },
+ "k:俊": {
+  "meanings": [
+   "excellence",
+   "talented",
+   "sagacious"
+  ],
+  "asked": "on",
+  "meaning": "A leaning person on stilts with an elbow and a dragging foot: a genius who never rushes.",
+  "reading": "SHOON (しゅん): SHOOn the genius."
+ },
+ "k:携": {
+  "meanings": [
+   "bring along",
+   "carry by hand",
+   "portable"
+  ],
+  "asked": "on",
+  "meaning": "A hand on left, a bird and a slash: your hand carries the bird along.",
+  "reading": "KAY (けい): carry it OKAY."
+ },
+ "k:駆": {
+  "meanings": [
+   "drive"
+  ],
+  "asked": "on",
+  "meaning": "A horse beside a box with dots: you drive the horse hard, galloping from the box.",
+  "reading": "KOO (く): the horse goes COO-ey as you drive."
+ },
+ "k:透": {
+  "meanings": [
+   "transparent"
+  ],
+  "asked": "on",
+  "meaning": "Grain on the road with a slash: the grain's thin skin lets you see through it, transparent.",
+  "reading": "TOH (とう): see through a TOE-sock."
+ }
 }

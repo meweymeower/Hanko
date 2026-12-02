@@ -1,19 +1,128 @@
 {
-  "r:刀": { "meanings": ["sword"], "meaning": "A curved sword with a handle on top." },
-  "r:攵": { "meanings": ["whip"], "meaning": "A hand cracking a whip: a slash and a stroke." },
-  "r:牛": { "meanings": ["cow"], "meaning": "A cow's head: two horns and a long nose." },
-  "r:弋": { "meanings": ["stake"], "meaning": "A stake with a notch driven in at an angle." },
-  "r:世": { "meanings": ["mat"], "meaning": "A woven mat laid flat with a pole through the middle." },
-  "r:足": { "meanings": ["foot"], "meaning": "A foot with a mouth-shaped ankle and a toe." },
-
-  "k:切": { "meanings": ["cut"], "asked": "on", "meaning": "A spoon and a sword: cut with a blade.", "reading": "SETSU (せつ): SET SUshi on the board and cut." },
-  "k:古": { "meanings": ["old"], "asked": "kun", "meaning": "A cross on a mouth: ten generations of stories, very old.", "reading": "FOO-RU (ふる): FOOL the old man." },
-  "k:冬": { "meanings": ["winter"], "asked": "kun", "meaning": "A dragging foot and two drops of ice: trudging through winter.", "reading": "FOO-YOO (ふゆ): a FUR YOU wear in winter." },
-  "k:牛": { "meanings": ["cow"], "asked": "kun", "meaning": "The cow radical alone.", "reading": "OOSH (うし): 'oosh!' the cow shoves you." },
-  "k:代": { "meanings": ["substitute", "generation", "era"], "asked": "on", "meaning": "A person next to a stake: someone stands in as a substitute.", "reading": "DIE (だい): in each era someone must die." },
-  "k:主": { "meanings": ["master", "main", "lord"], "asked": "on", "meaning": "A king with a flame on top: the master of the house.", "reading": "SHOE (しゅ): the master's shoe." },
-  "k:不": { "meanings": ["negative", "non-", "not"], "asked": "on", "meaning": "A pole and a slash blocked by a line and a dot: not allowed.", "reading": "FOO (ふ): 'phew', not that!" },
-  "k:世": { "meanings": ["world", "generation"], "asked": "on", "meaning": "The mat radical: a world laid out flat.", "reading": "SAY (せい): say hi to the world." },
-  "k:町": { "meanings": ["town", "block"], "asked": "kun", "meaning": "A field with a hook: farmland that grew into a town.", "reading": "MAH-CHEE (まち): 'ma, cheese!' in the town." },
-  "k:足": { "meanings": ["foot", "leg", "sufficient"], "asked": "kun", "meaning": "The foot radical: that's all you need to walk.", "reading": "AH-SHEE (あし): 'ah, she's got big feet'." }
+ "r:刀": {
+  "meanings": [
+   "sword"
+  ],
+  "meaning": "A curved sword with a handle on top."
+ },
+ "r:攵": {
+  "meanings": [
+   "whip"
+  ],
+  "meaning": "A hand cracking a whip: a slash and a stroke."
+ },
+ "r:牛": {
+  "meanings": [
+   "cow"
+  ],
+  "meaning": "A cow's head: two horns and a long nose."
+ },
+ "r:弋": {
+  "meanings": [
+   "stake"
+  ],
+  "meaning": "A stake with a notch driven in at an angle."
+ },
+ "r:世": {
+  "meanings": [
+   "mat"
+  ],
+  "meaning": "A woven mat laid flat with a pole through the middle."
+ },
+ "r:足": {
+  "meanings": [
+   "foot"
+  ],
+  "meaning": "A foot with a mouth-shaped ankle and a toe."
+ },
+ "k:切": {
+  "meanings": [
+   "cut"
+  ],
+  "asked": "on",
+  "meaning": "A spoon and a sword: cut with a blade.",
+  "reading": "SETSU (せつ): SET SUshi on the board and cut."
+ },
+ "k:古": {
+  "meanings": [
+   "old"
+  ],
+  "asked": "kun",
+  "meaning": "A cross on a mouth: ten generations of stories, very old.",
+  "reading": "FOO-RU (ふる): FOOL the old man."
+ },
+ "k:冬": {
+  "meanings": [
+   "winter"
+  ],
+  "asked": "kun",
+  "meaning": "A dragging foot and two drops of ice: trudging through winter.",
+  "reading": "FOO-YOO (ふゆ): a FUR YOU wear in winter."
+ },
+ "k:牛": {
+  "meanings": [
+   "cow"
+  ],
+  "asked": "kun",
+  "meaning": "The cow radical alone.",
+  "reading": "OOSH (うし): 'oosh!' the cow shoves you."
+ },
+ "k:代": {
+  "meanings": [
+   "substitute",
+   "generation",
+   "era"
+  ],
+  "asked": "on",
+  "meaning": "A person next to a stake: someone stands in as a substitute.",
+  "reading": "DIE (だい): in each era someone must die."
+ },
+ "k:主": {
+  "meanings": [
+   "master",
+   "main",
+   "lord"
+  ],
+  "asked": "on",
+  "meaning": "A king with a flame on top: the master of the house.",
+  "reading": "SHOE (しゅ): the master's shoe."
+ },
+ "k:不": {
+  "meanings": [
+   "negative",
+   "non-",
+   "not"
+  ],
+  "asked": "on",
+  "meaning": "A pole and a slash blocked by a line and a dot: not allowed.",
+  "reading": "FOO (ふ): 'phew', not that!"
+ },
+ "k:世": {
+  "meanings": [
+   "world",
+   "generation"
+  ],
+  "asked": "on",
+  "meaning": "The mat radical: a world laid out flat.",
+  "reading": "SAY (せい): say hi to the world."
+ },
+ "k:町": {
+  "meanings": [
+   "town",
+   "block"
+  ],
+  "asked": "kun",
+  "meaning": "A field with a hook: farmland that grew into a town.",
+  "reading": "MAH-CHEE (まち): 'ma, cheese!' in the town."
+ },
+ "k:足": {
+  "meanings": [
+   "foot",
+   "leg",
+   "sufficient"
+  ],
+  "asked": "kun",
+  "meaning": "The foot radical: that's all you need to walk.",
+  "reading": "AH-SHEE (あし): 'ah, she's got big feet'."
+ }
 }

@@ -1,15 +1,105 @@
 {
-  "r:臣": { "meanings": ["retainer"], "meaning": "A bowing retainer in a box, his eye looking down." },
-  "r:片": { "meanings": ["half log"], "meaning": "A log split in half, with only the left half standing." },
-
-  "k:略": { "meanings": ["abbreviation", "outline"], "asked": "on", "meaning": "A field, a mouth and a dragging foot: you drag your foot across the field and shorten your speech in abbreviation.", "reading": "RYAH-koo (りゃく): 'RYAN-cook' wrote the abbreviation." },
-  "k:板": { "meanings": ["plank", "board"], "asked": "kun", "meaning": "A tree and a claw under a cliff: a plank is a tree split by a claw at the cliff.", "reading": "EE-tah (いた): 'eat, a plank' (いた)." },
-  "k:詰": { "meanings": ["packed", "stuff"], "asked": "kun", "meaning": "Speech, a mouth and a samurai: a samurai makes a speech with his mouth full, packed.", "reading": "TSOO (つ): 'tsu!' the box is packed." },
-  "k:臣": { "meanings": ["retainer", "subject"], "asked": "on", "meaning": "A retainer inside a box: the retainer bows in his little box.", "reading": "SHEEN (しん): the retainer SHIN (しん) is sore from bowing." },
-  "k:乾": { "meanings": ["dry", "drought"], "asked": "on", "meaning": "A twist, a cross and a sun: the sun twists a cross-shaped stick until it is dry.", "reading": "KAHN (かん): dry as a CAN (かん)." },
-  "k:延": { "meanings": ["prolong", "stretch"], "asked": "on", "meaning": "A line, a stop sign and a long stride: take a long stride at the stop sign to prolong the walk.", "reading": "EN (えん): 'N' is prolonged, EN (えん)." },
-  "k:版": { "meanings": ["edition", "printing plate"], "asked": "on", "meaning": "A half log, a claw and a cliff: a half log carved with a claw is the printing plate for a new edition.", "reading": "HAHN (はん): the edition has HAWN (はん) on it." },
-  "k:預": { "meanings": ["deposit", "entrust"], "asked": "kun", "meaning": "A yawn, a hook and a page: you leave a page with someone with a hooked yawn, depositing it in trust.", "reading": "AH-zoo (あず): 'AH, zoo!' deposit the animal." },
-  "k:照": { "meanings": ["illuminate", "shine"], "asked": "on", "meaning": "A sun and a sword with embers: sun and embers illuminate the sword.", "reading": "SHOH (しょう): the SHOW is lit up." },
-  "k:翌": { "meanings": ["next", "following"], "asked": "on", "meaning": "Wings, standing and ice: the next day you stand with your wings on the ice.", "reading": "YOH-koo (よく): 'YOKE-oo' the next day." }
+ "r:臣": {
+  "meanings": [
+   "retainer"
+  ],
+  "meaning": "A bowing retainer in a box, his eye looking down."
+ },
+ "r:片": {
+  "meanings": [
+   "half log"
+  ],
+  "meaning": "A log split in half, with only the left half standing."
+ },
+ "k:略": {
+  "meanings": [
+   "abbreviation",
+   "outline"
+  ],
+  "asked": "on",
+  "meaning": "A field, a mouth and a dragging foot: you drag your foot across the field and shorten your speech in abbreviation.",
+  "reading": "RYAH-koo (りゃく): 'RYAN-cook' wrote the abbreviation."
+ },
+ "k:板": {
+  "meanings": [
+   "plank",
+   "board"
+  ],
+  "asked": "kun",
+  "meaning": "A tree and a claw under a cliff: a plank is a tree split by a claw at the cliff.",
+  "reading": "EE-tah (いた): 'eat, a plank' (いた)."
+ },
+ "k:詰": {
+  "meanings": [
+   "packed",
+   "stuff"
+  ],
+  "asked": "kun",
+  "meaning": "Speech, a mouth and a samurai: a samurai makes a speech with his mouth full, packed.",
+  "reading": "TSOO (つ): 'tsu!' the box is packed."
+ },
+ "k:臣": {
+  "meanings": [
+   "retainer",
+   "subject"
+  ],
+  "asked": "on",
+  "meaning": "A retainer inside a box: the retainer bows in his little box.",
+  "reading": "SHEEN (しん): the retainer SHIN (しん) is sore from bowing."
+ },
+ "k:乾": {
+  "meanings": [
+   "desiccate",
+   "drought",
+   "dryness"
+  ],
+  "asked": "on",
+  "meaning": "A twist, a cross and a sun: the sun twists a cross-shaped stick until it is dry.",
+  "reading": "KAHN (かん): dry as a CAN (かん)."
+ },
+ "k:延": {
+  "meanings": [
+   "prolong",
+   "stretch"
+  ],
+  "asked": "on",
+  "meaning": "A line, a stop sign and a long stride: take a long stride at the stop sign to prolong the walk.",
+  "reading": "EN (えん): 'N' is prolonged, EN (えん)."
+ },
+ "k:版": {
+  "meanings": [
+   "edition",
+   "printing plate"
+  ],
+  "asked": "on",
+  "meaning": "A half log, a claw and a cliff: a half log carved with a claw is the printing plate for a new edition.",
+  "reading": "HAHN (はん): the edition has HAWN (はん) on it."
+ },
+ "k:預": {
+  "meanings": [
+   "deposit",
+   "entrust"
+  ],
+  "asked": "kun",
+  "meaning": "A yawn, a hook and a page: you leave a page with someone with a hooked yawn, depositing it in trust.",
+  "reading": "AH-zoo (あず): 'AH, zoo!' deposit the animal."
+ },
+ "k:照": {
+  "meanings": [
+   "illuminate",
+   "shine"
+  ],
+  "asked": "on",
+  "meaning": "A sun and a sword with embers: sun and embers illuminate the sword.",
+  "reading": "SHOH (しょう): the SHOW is lit up."
+ },
+ "k:翌": {
+  "meanings": [
+   "following",
+   "next day"
+  ],
+  "asked": "on",
+  "meaning": "Wings, standing and ice: the next day you stand with your wings on the ice.",
+  "reading": "YOH-koo (よく): 'YOKE-oo' the next day."
+ }
 }

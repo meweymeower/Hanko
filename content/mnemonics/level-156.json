@@ -10,7 +10,7 @@
  },
  "k:孔": {
   "meanings": [
-   "hole",
+   "cavity",
    "opening"
   ],
   "asked": "on",
@@ -19,7 +19,8 @@
  },
  "k:瞳": {
   "meanings": [
-   "pupil"
+   "pupil",
+   "iris"
   ],
   "asked": "on",
   "meaning": "An eye with a village and a standing figure inside it: the tiny standing figure in the middle of your eye is the pupil.",
@@ -27,8 +28,9 @@
  },
  "k:租": {
   "meanings": [
-   "tax",
-   "levy"
+   "crop tax",
+   "levy",
+   "tariff"
   ],
   "asked": "on",
   "meaning": "A line of grain and an eye: the tax collector's eye counts every line of grain before he takes his share.",

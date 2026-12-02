@@ -1,8 +1,9 @@
 {
  "k:霊": {
   "meanings": [
-   "spirit",
-   "soul"
+   "soul",
+   "ghost",
+   "spirits"
   ],
   "asked": "on",
   "meaning": "Rain falling over three mouths and a line: ghostly spirits drip down with the rain and call out in the dark.",
@@ -45,7 +46,8 @@
  "k:凶": {
   "meanings": [
    "evil",
-   "bad luck"
+   "bad luck",
+   "villain"
   ],
   "asked": "on",
   "meaning": "A pit with a dot and slash inside: you fell into the pit of bad luck.",
@@ -53,7 +55,8 @@
  },
  "k:鐘": {
   "meanings": [
-   "bell"
+   "temple bell",
+   "gong"
   ],
   "asked": "on",
   "meaning": "Gold, a village and a figure standing: a golden bell rings over the village while a person stands beneath it.",
@@ -61,7 +64,9 @@
  },
  "k:澄": {
   "meanings": [
-   "clear"
+   "clear",
+   "clarify",
+   "settle"
   ],
   "asked": "on",
   "meaning": "Splashing water, a mouth, beans and footsteps: water so clear you can see the beans and footsteps at the bottom.",

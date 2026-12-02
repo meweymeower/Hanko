@@ -1,12 +1,86 @@
 {
-"k:撤": {"meanings":["remove"],"asked":"on","meaning":"A hand, a lid, an elbow and a whip: you remove things with a whip and a hand.","reading":"TEH-TSOO (てつ): TEH, remove the TOOth."},
-"k:措": {"meanings":["set aside"],"asked":"on","meaning":"A hand and a pair with the sun: you set aside the sun with your hand.","reading":"SOH (そ): SO set aside."},
-"k:拠": {"meanings":["foothold"],"asked":"on","meaning":"A hand with a desk and a dragging foot: a foothold on a desk.","reading":"KYOH (きょ): KYO finds a foothold."},
-"k:棄": {"meanings":["abandon"],"asked":"on","meaning":"A tree, a lid, a pit and an elbow: abandon the tree in the pit.","reading":"KEE (き): abandon the KEY."},
-"k:徹": {"meanings":["penetrate"],"asked":"on","meaning":"A step, a lid, an elbow and a whip: whipping step by step to penetrate.","reading":"TEH-TSOO (てつ): TET the TOO."},
-"k:樹": {"meanings":["trees"],"asked":"on","meaning":"A tree with a mouth and ground and an inch: many trees with a mouth in a field.","reading":"JOO (じゅ): the JEW trees."},
-"k:至": {"meanings":["reach"],"asked":"on","meaning":"A line with ground and an elbow: you reach the arrived point.","reading":"SHEE (し): SHE reaches."},
-"k:侵": {"meanings":["invade"],"asked":"on","meaning":"A leaning person with a comb, claw and cover: a person invades the home.","reading":"SHEEN (しん): SHEEN of invade."},
-"k:郷": {"meanings":["hometown"],"asked":"on","meaning":"A stubborn thread and a town on right: your hometown.","reading":"KYOH (きょう): KYO at home."},
-"k:誠": {"meanings":["sincerity"],"asked":"on","meaning":"Speech with a slash and a spear: speak with sincerity.","reading":"SEH (せい): SAY it sincerely."}
+ "k:撤": {
+  "meanings": [
+   "withdraw",
+   "dismantle",
+   "disarm"
+  ],
+  "asked": "on",
+  "meaning": "A hand, a lid, an elbow and a whip: you remove things with a whip and a hand.",
+  "reading": "TEH-TSOO (てつ): TEH, remove the TOOth."
+ },
+ "k:措": {
+  "meanings": [
+   "set aside"
+  ],
+  "asked": "on",
+  "meaning": "A hand and a pair with the sun: you set aside the sun with your hand.",
+  "reading": "SOH (そ): SO set aside."
+ },
+ "k:拠": {
+  "meanings": [
+   "foothold"
+  ],
+  "asked": "on",
+  "meaning": "A hand with a desk and a dragging foot: a foothold on a desk.",
+  "reading": "KYOH (きょ): KYO finds a foothold."
+ },
+ "k:棄": {
+  "meanings": [
+   "abandon"
+  ],
+  "asked": "on",
+  "meaning": "A tree, a lid, a pit and an elbow: abandon the tree in the pit.",
+  "reading": "KEE (き): abandon the KEY."
+ },
+ "k:徹": {
+  "meanings": [
+   "penetrate"
+  ],
+  "asked": "on",
+  "meaning": "A step, a lid, an elbow and a whip: whipping step by step to penetrate.",
+  "reading": "TEH-TSOO (てつ): TET the TOO."
+ },
+ "k:樹": {
+  "meanings": [
+   "trees"
+  ],
+  "asked": "on",
+  "meaning": "A tree with a mouth and ground and an inch: many trees with a mouth in a field.",
+  "reading": "JOO (じゅ): the JEW trees."
+ },
+ "k:至": {
+  "meanings": [
+   "arrive",
+   "climax",
+   "result in"
+  ],
+  "asked": "on",
+  "meaning": "A line with ground and an elbow: you reach the arrived point.",
+  "reading": "SHEE (し): SHE reaches."
+ },
+ "k:侵": {
+  "meanings": [
+   "invade"
+  ],
+  "asked": "on",
+  "meaning": "A leaning person with a comb, claw and cover: a person invades the home.",
+  "reading": "SHEEN (しん): SHEEN of invade."
+ },
+ "k:郷": {
+  "meanings": [
+   "hometown"
+  ],
+  "asked": "on",
+  "meaning": "A stubborn thread and a town on right: your hometown.",
+  "reading": "KYOH (きょう): KYO at home."
+ },
+ "k:誠": {
+  "meanings": [
+   "sincerity"
+  ],
+  "asked": "on",
+  "meaning": "Speech with a slash and a spear: speak with sincerity.",
+  "reading": "SEH (せい): SAY it sincerely."
+ }
 }

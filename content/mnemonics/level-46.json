@@ -1,12 +1,89 @@
 {
-  "k:留": { "meanings": ["detain", "fasten"], "asked": "on", "meaning": "A sword, an elbow and a field: a sword at the field gate detains you.", "reading": "RYOO (りゅう): a RYOO (りゅう) dragon detains you." },
-  "k:幸": { "meanings": ["happiness", "luck"], "asked": "on", "meaning": "A cross, a needle and a lid: a little needle brings happiness.", "reading": "KOH (こう): 'Koh!' you shout with happiness (こう)." },
-  "k:遠": { "meanings": ["far", "distant"], "asked": "on", "meaning": "A road with a robe and a mouth: far away down the road.", "reading": "EHN (えん): the EN (えん) is far away." },
-  "k:笑": { "meanings": ["laugh"], "asked": "on", "meaning": "Bamboo over a big person: the big person laughs under the bamboo.", "reading": "SHOH (しょう): the SHOW (しょう) makes you laugh." },
-  "k:箱": { "meanings": ["box"], "asked": "on", "meaning": "Bamboo, a tree and an eye: a box of bamboo with an eye hole.", "reading": "SOH (そう): 'So!' the box is open (そう)." },
-  "k:原": { "meanings": ["meadow", "original"], "asked": "on", "meaning": "A cliff with a pearl and tiny: a meadow beneath the cliff.", "reading": "GEHN (げん): GEN (げん) is on the meadow." },
-  "k:側": { "meanings": ["side"], "asked": "on", "meaning": "A leaning person, a shell and an eye beside a knife: stand at the side.", "reading": "SOH-KOO (そく): a SOCK-oo (そく) on the side." },
-  "k:官": { "meanings": ["bureaucrat", "government"], "asked": "on", "meaning": "A canopy with a mouth: the bureaucrat under the canopy.", "reading": "KAHN (かん): a CAN (かん) of paper for the bureaucrat." },
-  "k:果": { "meanings": ["fruit", "reward"], "asked": "on", "meaning": "A field on a tree: the tree bears fruit.", "reading": "KAH (か): 'Ka!' you bite the fruit (か)." },
-  "k:常": { "meanings": ["usual", "ordinary"], "asked": "on", "meaning": "Cloth with a mouth and sparkle under a cover: the usual cloth.", "reading": "JOH (じょう): JOE (じょう) is usual." }
+ "k:留": {
+  "meanings": [
+   "detain",
+   "fasten"
+  ],
+  "asked": "on",
+  "meaning": "A sword, an elbow and a field: a sword at the field gate detains you.",
+  "reading": "RYOO (りゅう): a RYOO (りゅう) dragon detains you."
+ },
+ "k:幸": {
+  "meanings": [
+   "happiness",
+   "luck"
+  ],
+  "asked": "on",
+  "meaning": "A cross, a needle and a lid: a little needle brings happiness.",
+  "reading": "KOH (こう): 'Koh!' you shout with happiness (こう)."
+ },
+ "k:遠": {
+  "meanings": [
+   "far",
+   "distant"
+  ],
+  "asked": "on",
+  "meaning": "A road with a robe and a mouth: far away down the road.",
+  "reading": "EHN (えん): the EN (えん) is far away."
+ },
+ "k:笑": {
+  "meanings": [
+   "laugh"
+  ],
+  "asked": "on",
+  "meaning": "Bamboo over a big person: the big person laughs under the bamboo.",
+  "reading": "SHOH (しょう): the SHOW (しょう) makes you laugh."
+ },
+ "k:箱": {
+  "meanings": [
+   "box"
+  ],
+  "asked": "on",
+  "meaning": "Bamboo, a tree and an eye: a box of bamboo with an eye hole.",
+  "reading": "SOH (そう): 'So!' the box is open (そう)."
+ },
+ "k:原": {
+  "meanings": [
+   "meadow",
+   "original"
+  ],
+  "asked": "on",
+  "meaning": "A cliff with a pearl and tiny: a meadow beneath the cliff.",
+  "reading": "GEHN (げん): GEN (げん) is on the meadow."
+ },
+ "k:側": {
+  "meanings": [
+   "side"
+  ],
+  "asked": "on",
+  "meaning": "A leaning person, a shell and an eye beside a knife: stand at the side.",
+  "reading": "SOH-KOO (そく): a SOCK-oo (そく) on the side."
+ },
+ "k:官": {
+  "meanings": [
+   "bureaucrat",
+   "government"
+  ],
+  "asked": "on",
+  "meaning": "A canopy with a mouth: the bureaucrat under the canopy.",
+  "reading": "KAHN (かん): a CAN (かん) of paper for the bureaucrat."
+ },
+ "k:果": {
+  "meanings": [
+   "fruit",
+   "reward"
+  ],
+  "asked": "on",
+  "meaning": "A field on a tree: the tree bears fruit.",
+  "reading": "KAH (か): 'Ka!' you bite the fruit (か)."
+ },
+ "k:常": {
+  "meanings": [
+   "usual",
+   "ordinary"
+  ],
+  "asked": "on",
+  "meaning": "Cloth with a mouth and sparkle under a cover: the usual cloth.",
+  "reading": "JOH (じょう): JOE (じょう) is usual."
+ }
 }

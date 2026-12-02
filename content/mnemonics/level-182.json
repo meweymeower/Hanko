@@ -1,12 +1,93 @@
 {
-  "k:愉": {"meanings": ["pleasure", "happy"], "asked": "on", "meaning": "A heart on the left with a roof and a knife-cut moon: a heart under a cozy roof in the moonlight feels pleasure.", "reading": "YOO (ゆ): 'you' bring me pleasure."},
-  "k:抹": {"meanings": ["rub", "erase"], "asked": "on", "meaning": "A hand on the left of a tree with a line over it: the hand rubs a smudge off the tree to erase it.", "reading": "MAH-tsoo (まつ): the hand rubs the MAT-sue until clean."},
-  "k:遼": {"meanings": ["far away", "distant land"], "asked": "on", "meaning": "A road with a tiny sun on a roof of twins: the road keeps going toward a sun so far away.", "reading": "RYOH (りょう): 'REE-oh', it is far away."},
-  "k:栓": {"meanings": ["plug", "cork"], "asked": "on", "meaning": "A king-size piece of wood under a roof: a wooden plug stopping a bottle.", "reading": "SEN (せん): 'SEND the cork!'"},
-  "k:瑛": {"meanings": ["crystal", "sparkle"], "asked": "on", "meaning": "A king's jewel with grass and a big slash: a big crystal glitters like a king's jewel.", "reading": "EH-ee (えい): 'A!' you say, dazzled by the crystal."},
-  "k:旦": {"meanings": ["dawn", "daybreak"], "asked": "on", "meaning": "The sun rising over a line: the sun on the horizon is dawn.", "reading": "TAHN (たん): a TAN begins at dawn."},
-  "k:智": {"meanings": ["wisdom", "intellect"], "asked": "on", "meaning": "An arrow, a mouth and the sun: a wise person's words hit the target like an arrow, bright as the sun.", "reading": "CHEE (ち): 'cheese' is full of wisdom."},
-  "k:拍": {"meanings": ["clap", "beat"], "asked": "on", "meaning": "A hand on the left with a pearl: the hand claps a pearl in time with the music.", "reading": "HAH-koo (はく): a HOCK-oo claps along."},
-  "k:靖": {"meanings": ["peaceful", "calm country"], "asked": "on", "meaning": "Azure, standing and ground: the calm blue sky over a quiet country, standing peacefully.", "reading": "SEH-ee (せい): 'say, it is peaceful!'"},
-  "k:嘉": {"meanings": ["praise", "applaud"], "asked": "on", "meaning": "A samurai, power and a mouth: the samurai's mouth praises you for your strength.", "reading": "KAH (か): 'car', everyone applauds the car."}
+ "k:愉": {
+  "meanings": [
+   "pleasure",
+   "happy"
+  ],
+  "asked": "on",
+  "meaning": "A heart on the left with a roof and a knife-cut moon: a heart under a cozy roof in the moonlight feels pleasure.",
+  "reading": "YOO (ゆ): 'you' bring me pleasure."
+ },
+ "k:抹": {
+  "meanings": [
+   "erase",
+   "smear"
+  ],
+  "asked": "on",
+  "meaning": "A hand on the left of a tree with a line over it: the hand rubs a smudge off the tree to erase it.",
+  "reading": "MAH-tsoo (まつ): the hand rubs the MAT-sue until clean."
+ },
+ "k:遼": {
+  "meanings": [
+   "far away",
+   "distant land"
+  ],
+  "asked": "on",
+  "meaning": "A road with a tiny sun on a roof of twins: the road keeps going toward a sun so far away.",
+  "reading": "RYOH (りょう): 'REE-oh', it is far away."
+ },
+ "k:栓": {
+  "meanings": [
+   "plug",
+   "cork"
+  ],
+  "asked": "on",
+  "meaning": "A king-size piece of wood under a roof: a wooden plug stopping a bottle.",
+  "reading": "SEN (せん): 'SEND the cork!'"
+ },
+ "k:瑛": {
+  "meanings": [
+   "sparkle",
+   "gem luster"
+  ],
+  "asked": "on",
+  "meaning": "A king's jewel with grass and a big slash: a big crystal glitters like a king's jewel.",
+  "reading": "EH-ee (えい): 'A!' you say, dazzled by the crystal."
+ },
+ "k:旦": {
+  "meanings": [
+   "morning",
+   "once"
+  ],
+  "asked": "on",
+  "meaning": "The sun rising over a line: the sun on the horizon is dawn.",
+  "reading": "TAHN (たん): a TAN begins at dawn."
+ },
+ "k:智": {
+  "meanings": [
+   "wisdom",
+   "intellect",
+   "reason"
+  ],
+  "asked": "on",
+  "meaning": "An arrow, a mouth and the sun: a wise person's words hit the target like an arrow, bright as the sun.",
+  "reading": "CHEE (ち): 'cheese' is full of wisdom."
+ },
+ "k:拍": {
+  "meanings": [
+   "clap",
+   "beat"
+  ],
+  "asked": "on",
+  "meaning": "A hand on the left with a pearl: the hand claps a pearl in time with the music.",
+  "reading": "HAH-koo (はく): a HOCK-oo claps along."
+ },
+ "k:靖": {
+  "meanings": [
+   "pacify",
+   "calm country"
+  ],
+  "asked": "on",
+  "meaning": "Azure, standing and ground: the calm blue sky over a quiet country, standing peacefully.",
+  "reading": "SEH-ee (せい): 'say, it is peaceful!'"
+ },
+ "k:嘉": {
+  "meanings": [
+   "applaud",
+   "auspicious"
+  ],
+  "asked": "on",
+  "meaning": "A samurai, power and a mouth: the samurai's mouth praises you for your strength.",
+  "reading": "KAH (か): 'car', everyone applauds the car."
+ }
 }

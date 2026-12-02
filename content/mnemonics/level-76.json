@@ -1,14 +1,99 @@
 {
-  "r:麻": { "meanings": ["hemp"], "meaning": "A lean-to with two plants hung under it, drying like hemp." },
-
-  "k:減": { "meanings": ["decrease", "reduce"], "asked": "on", "meaning": "Splash, mouth, hook and halberd: cut the splash to decrease.", "reading": "GEN (げん): GEN decreases." },
-  "k:比": { "meanings": ["compare"], "asked": "on", "meaning": "Two spoons side by side compared.", "reading": "HEE (ひ): HE compares." },
-  "k:史": { "meanings": ["history"], "asked": "on", "meaning": "A mouth and a slash: history told.", "reading": "SHEE (し): SHE tells history." },
-  "k:歴": { "meanings": ["past record", "career"], "asked": "on", "meaning": "Hemp, a tree, a cliff and a stop sign: stop at each record.", "reading": "REH-KEE (れき): RECKing records." },
-  "k:暴": { "meanings": ["violence", "outburst"], "asked": "on", "meaning": "Sun, legs and water: a violent outburst.", "reading": "BOH (ぼう): BO outburst." },
-  "k:乱": { "meanings": ["disorder", "riot"], "asked": "on", "meaning": "A tongue and a twist: disorder.", "reading": "RAHN (らん): RAN riot." },
-  "k:順": { "meanings": ["order", "turn"], "asked": "on", "meaning": "A river and a page: turn by turn.", "reading": "JOON (じゅん): JUNE turn." },
-  "k:絡": { "meanings": ["entwine", "tangle"], "asked": "on", "meaning": "Thread, a dragging foot and a mouth: entwined.", "reading": "RAH-KOO (らく): ROCK-oo tangled." },
-  "k:混": { "meanings": ["mix", "blend"], "asked": "on", "meaning": "Splash, sun and compare: mix.", "reading": "KOHN (こん): CONE mix." },
-  "k:布": { "meanings": ["cloth", "linen"], "asked": "on", "meaning": "A slash and a line over cloth: cloth.", "reading": "FOO (ふ): FOO cloth." }
+ "r:麻": {
+  "meanings": [
+   "hemp"
+  ],
+  "meaning": "A lean-to with two plants hung under it, drying like hemp."
+ },
+ "k:減": {
+  "meanings": [
+   "decrease",
+   "reduce",
+   "decline"
+  ],
+  "asked": "on",
+  "meaning": "Splash, mouth, hook and halberd: cut the splash to decrease.",
+  "reading": "GEN (げん): GEN decreases."
+ },
+ "k:比": {
+  "meanings": [
+   "compare",
+   "ratio"
+  ],
+  "asked": "on",
+  "meaning": "Two spoons side by side compared.",
+  "reading": "HEE (ひ): HE compares."
+ },
+ "k:史": {
+  "meanings": [
+   "history"
+  ],
+  "asked": "on",
+  "meaning": "A mouth and a slash: history told.",
+  "reading": "SHEE (し): SHE tells history."
+ },
+ "k:歴": {
+  "meanings": [
+   "past record",
+   "career"
+  ],
+  "asked": "on",
+  "meaning": "Hemp, a tree, a cliff and a stop sign: stop at each record.",
+  "reading": "REH-KEE (れき): RECKing records."
+ },
+ "k:暴": {
+  "meanings": [
+   "violence",
+   "outburst"
+  ],
+  "asked": "on",
+  "meaning": "Sun, legs and water: a violent outburst.",
+  "reading": "BOH (ぼう): BO outburst."
+ },
+ "k:乱": {
+  "meanings": [
+   "disorder",
+   "riot"
+  ],
+  "asked": "on",
+  "meaning": "A tongue and a twist: disorder.",
+  "reading": "RAHN (らん): RAN riot."
+ },
+ "k:順": {
+  "meanings": [
+   "order",
+   "turn",
+   "obey"
+  ],
+  "asked": "on",
+  "meaning": "A river and a page: turn by turn.",
+  "reading": "JOON (じゅん): JUNE turn."
+ },
+ "k:絡": {
+  "meanings": [
+   "entwine",
+   "tangle"
+  ],
+  "asked": "on",
+  "meaning": "Thread, a dragging foot and a mouth: entwined.",
+  "reading": "RAH-KOO (らく): ROCK-oo tangled."
+ },
+ "k:混": {
+  "meanings": [
+   "mix",
+   "blend"
+  ],
+  "asked": "on",
+  "meaning": "Splash, sun and compare: mix.",
+  "reading": "KOHN (こん): CONE mix."
+ },
+ "k:布": {
+  "meanings": [
+   "cloth",
+   "linen"
+  ],
+  "asked": "on",
+  "meaning": "A slash and a line over cloth: cloth.",
+  "reading": "FOO (ふ): FOO cloth."
+ }
 }

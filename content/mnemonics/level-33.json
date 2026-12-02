@@ -1,16 +1,117 @@
 {
-  "r:戸": { "meanings": ["door"], "meaning": "A single swinging door hanging from a bar, with a latch." },
-  "r:殳": { "meanings": ["club"], "meaning": "A table-like shape with a claw holding a club, ready to strike." },
-  "r:几": { "meanings": ["desk"], "meaning": "A small low desk with two short legs." },
-  "r:釆": { "meanings": ["paw print"], "meaning": "A rice-like shape with a flat top, like the pad of an animal's paw print." },
-  "k:反": { "meanings": ["against", "anti-"], "asked": "on", "meaning": "A cliff and a claw: the claw pulls against the cliff, going against gravity.", "reading": "HAHN (はん): a ham sandwich stands against the wall, hahn." },
-  "k:所": { "meanings": ["place"], "asked": "kun", "meaning": "A door beside a hatchet: the place where the door gets chopped open.", "reading": "TOH-KOH-ROH (ところ): 'toe, cold row!' the place is a cold row of toes." },
-  "k:投": { "meanings": ["throw"], "asked": "on", "meaning": "A hand on the left and a club: you grab the club and throw it with your hand.", "reading": "TOH (とう): throw a toe!" },
-  "k:局": { "meanings": ["bureau", "office"], "asked": "on", "meaning": "A sprawled body with a mouth below: a sprawled clerk talks all day at the bureau.", "reading": "KYOH-KOO (きょく): a key-yo-koo office, KYOKU." },
-  "k:役": { "meanings": ["duty", "role"], "asked": "on", "meaning": "A step, a club and a desk: you step up to your desk and club your duties down.", "reading": "YAH-KOO (やく): a yak does its duty." },
-  "k:番": { "meanings": ["turn", "number in a series"], "asked": "on", "meaning": "A paw print over a field: the animal takes its turn walking across the field, leaving a numbered paw print.", "reading": "BAHN (ばん): a ban says whose turn it is." },
-  "k:助": { "meanings": ["help"], "asked": "on", "meaning": "An eye and power: you see someone struggling and use your power to help.", "reading": "JOH (じょ): 'Joe, help!'" },
-  "k:馬": { "meanings": ["horse"], "asked": "kun", "meaning": "A horse with a mane, four legs and a tail.", "reading": "OO-MAH (うま): 'Ooh, ma!' says the girl, pointing at the horse." },
-  "k:絵": { "meanings": ["picture"], "asked": "on", "meaning": "Thread, an elbow and a roof: painting a picture takes thread, an elbow and a roof.", "reading": "EH (え): 'Eh?' says the viewer, looking at the picture." },
-  "k:君": { "meanings": ["mister", "ruler"], "asked": "on", "meaning": "A line, a mouth and a slash: the ruler's mouth orders, and the mister obeys.", "reading": "KOON (くん): a boy named Kun, 'Kun-kun.'" }
+ "r:戸": {
+  "meanings": [
+   "door"
+  ],
+  "meaning": "A single swinging door hanging from a bar, with a latch."
+ },
+ "r:殳": {
+  "meanings": [
+   "club"
+  ],
+  "meaning": "A table-like shape with a claw holding a club, ready to strike."
+ },
+ "r:几": {
+  "meanings": [
+   "desk"
+  ],
+  "meaning": "A small low desk with two short legs."
+ },
+ "r:釆": {
+  "meanings": [
+   "paw print"
+  ],
+  "meaning": "A rice-like shape with a flat top, like the pad of an animal's paw print."
+ },
+ "k:反": {
+  "meanings": [
+   "against",
+   "anti-"
+  ],
+  "asked": "on",
+  "meaning": "A cliff and a claw: the claw pulls against the cliff, going against gravity.",
+  "reading": "HAHN (はん): a ham sandwich stands against the wall, hahn."
+ },
+ "k:所": {
+  "meanings": [
+   "location",
+   "spot",
+   "extent"
+  ],
+  "asked": "kun",
+  "meaning": "A door beside a hatchet: the place where the door gets chopped open.",
+  "reading": "TOH-KOH-ROH (ところ): 'toe, cold row!' the place is a cold row of toes."
+ },
+ "k:投": {
+  "meanings": [
+   "throw"
+  ],
+  "asked": "on",
+  "meaning": "A hand on the left and a club: you grab the club and throw it with your hand.",
+  "reading": "TOH (とう): throw a toe!"
+ },
+ "k:局": {
+  "meanings": [
+   "bureau",
+   "office"
+  ],
+  "asked": "on",
+  "meaning": "A sprawled body with a mouth below: a sprawled clerk talks all day at the bureau.",
+  "reading": "KYOH-KOO (きょく): a key-yo-koo office, KYOKU."
+ },
+ "k:役": {
+  "meanings": [
+   "duty",
+   "role"
+  ],
+  "asked": "on",
+  "meaning": "A step, a club and a desk: you step up to your desk and club your duties down.",
+  "reading": "YAH-KOO (やく): a yak does its duty."
+ },
+ "k:番": {
+  "meanings": [
+   "sequence number",
+   "number in a series",
+   "watch"
+  ],
+  "asked": "on",
+  "meaning": "A paw print over a field: the animal takes its turn walking across the field, leaving a numbered paw print.",
+  "reading": "BAHN (ばん): a ban says whose turn it is."
+ },
+ "k:助": {
+  "meanings": [
+   "help",
+   "assistance"
+  ],
+  "asked": "on",
+  "meaning": "An eye and power: you see someone struggling and use your power to help.",
+  "reading": "JOH (じょ): 'Joe, help!'"
+ },
+ "k:馬": {
+  "meanings": [
+   "horse"
+  ],
+  "asked": "kun",
+  "meaning": "A horse with a mane, four legs and a tail.",
+  "reading": "OO-MAH (うま): 'Ooh, ma!' says the girl, pointing at the horse."
+ },
+ "k:絵": {
+  "meanings": [
+   "drawing",
+   "painting",
+   "sketch"
+  ],
+  "asked": "on",
+  "meaning": "Thread, an elbow and a roof: painting a picture takes thread, an elbow and a roof.",
+  "reading": "EH (え): 'Eh?' says the viewer, looking at the picture."
+ },
+ "k:君": {
+  "meanings": [
+   "mister",
+   "ruler"
+  ],
+  "asked": "on",
+  "meaning": "A line, a mouth and a slash: the ruler's mouth orders, and the mister obeys.",
+  "reading": "KOON (くん): a boy named Kun, 'Kun-kun.'"
+ }
 }

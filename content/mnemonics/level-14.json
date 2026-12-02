@@ -1,18 +1,119 @@
 {
-  "r:礻": { "meanings": ["altar"], "meaning": "A shrine altar with offerings on a stand." },
-  "r:斤": { "meanings": ["hatchet"], "meaning": "A hatchet with a short head and a long handle." },
-  "r:辶": { "meanings": ["road"], "meaning": "A winding road with a person walking along it." },
-  "r:⺹": { "meanings": ["cane"], "meaning": "An old person bent over a cane." },
-  "r:穴": { "meanings": ["hole"], "meaning": "A cave opening with a roof and two legs at the entrance." },
-  "r:音": { "meanings": ["chime"], "meaning": "A standing bell with a sun-shaped clapper: it rings a chime." },
-
-  "k:社": { "meanings": ["company", "shrine", "society"], "asked": "on", "meaning": "An altar on the ground: a shrine, and from it comes the idea of a company gathering.", "reading": "SHA (しゃ): the company goes 'sha!' when it wins." },
-  "k:言": { "meanings": ["say", "word"], "asked": "on", "meaning": "The speech radical alone: say it out loud.", "reading": "GEN (げん): a GENtle word." },
-  "k:体": { "meanings": ["body"], "asked": "kun", "meaning": "A person next to a tree with a line: a person standing straight, a body.", "reading": "KAH-RAH-DAH (からだ): 'car, rah, dah!' my body." },
-  "k:作": { "meanings": ["make", "create"], "asked": "kun", "meaning": "A person with a slash, a pole and a line: someone building something.", "reading": "TSOO-KOO (つく): 'two cooks' make it." },
-  "k:多": { "meanings": ["many", "much"], "asked": "kun", "meaning": "Two evenings stacked: many nights.", "reading": "OH (おお): 'oh!' so many." },
-  "k:近": { "meanings": ["near", "close"], "asked": "kun", "meaning": "A hatchet beside a road: the lumberjack lives near the road.", "reading": "CHEE-KAH (ちか): 'cheek' close to cheek, so near." },
-  "k:考": { "meanings": ["think", "consider"], "asked": "kun", "meaning": "An old person with a cane and a wrap: thinking it over.", "reading": "KAHN-GAH (かんが): 'can, gah!' I can think." },
-  "k:空": { "meanings": ["sky", "empty"], "asked": "kun", "meaning": "A hole with a girder through it: the empty sky.", "reading": "SOH-RAH (そら): 'so, rah!' look at the sky." },
-  "k:音": { "meanings": ["sound", "noise"], "asked": "kun", "meaning": "The chime radical alone: it rings with a sound.", "reading": "OH-TOH (おと): 'oh, toe!' the sound of tapping." }
+ "r:礻": {
+  "meanings": [
+   "altar"
+  ],
+  "meaning": "A shrine altar with offerings on a stand."
+ },
+ "r:斤": {
+  "meanings": [
+   "hatchet"
+  ],
+  "meaning": "A hatchet with a short head and a long handle."
+ },
+ "r:辶": {
+  "meanings": [
+   "road"
+  ],
+  "meaning": "A winding road with a person walking along it."
+ },
+ "r:⺹": {
+  "meanings": [
+   "cane"
+  ],
+  "meaning": "An old person bent over a cane."
+ },
+ "r:穴": {
+  "meanings": [
+   "hole"
+  ],
+  "meaning": "A cave opening with a roof and two legs at the entrance."
+ },
+ "r:音": {
+  "meanings": [
+   "chime"
+  ],
+  "meaning": "A standing bell with a sun-shaped clapper: it rings a chime."
+ },
+ "k:社": {
+  "meanings": [
+   "company",
+   "shrine",
+   "society"
+  ],
+  "asked": "on",
+  "meaning": "An altar on the ground: a shrine, and from it comes the idea of a company gathering.",
+  "reading": "SHA (しゃ): the company goes 'sha!' when it wins."
+ },
+ "k:言": {
+  "meanings": [
+   "say",
+   "word"
+  ],
+  "asked": "on",
+  "meaning": "The speech radical alone: say it out loud.",
+  "reading": "GEN (げん): a GENtle word."
+ },
+ "k:体": {
+  "meanings": [
+   "body"
+  ],
+  "asked": "kun",
+  "meaning": "A person next to a tree with a line: a person standing straight, a body.",
+  "reading": "KAH-RAH-DAH (からだ): 'car, rah, dah!' my body."
+ },
+ "k:作": {
+  "meanings": [
+   "make",
+   "create"
+  ],
+  "asked": "kun",
+  "meaning": "A person with a slash, a pole and a line: someone building something.",
+  "reading": "TSOO-KOO (つく): 'two cooks' make it."
+ },
+ "k:多": {
+  "meanings": [
+   "many",
+   "much"
+  ],
+  "asked": "kun",
+  "meaning": "Two evenings stacked: many nights.",
+  "reading": "OH (おお): 'oh!' so many."
+ },
+ "k:近": {
+  "meanings": [
+   "near",
+   "close"
+  ],
+  "asked": "kun",
+  "meaning": "A hatchet beside a road: the lumberjack lives near the road.",
+  "reading": "CHEE-KAH (ちか): 'cheek' close to cheek, so near."
+ },
+ "k:考": {
+  "meanings": [
+   "think",
+   "consider"
+  ],
+  "asked": "kun",
+  "meaning": "An old person with a cane and a wrap: thinking it over.",
+  "reading": "KAHN-GAH (かんが): 'can, gah!' I can think."
+ },
+ "k:空": {
+  "meanings": [
+   "sky",
+   "empty"
+  ],
+  "asked": "kun",
+  "meaning": "A hole with a girder through it: the empty sky.",
+  "reading": "SOH-RAH (そら): 'so, rah!' look at the sky."
+ },
+ "k:音": {
+  "meanings": [
+   "sound",
+   "noise"
+  ],
+  "asked": "kun",
+  "meaning": "The chime radical alone: it rings with a sound.",
+  "reading": "OH-TOH (おと): 'oh, toe!' the sound of tapping."
+ }
 }

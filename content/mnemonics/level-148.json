@@ -20,6 +20,7 @@
  "k:岳": {
   "meanings": [
    "peak",
+   "mountain",
    "mountain peak"
   ],
   "asked": "on",
@@ -56,7 +57,8 @@
  "k:沼": {
   "meanings": [
    "marsh",
-   "swamp"
+   "bog",
+   "pond"
   ],
   "asked": "on",
   "meaning": "Splashing water, a mouth and a sword: in the swamp, a mouth full of sword-like teeth waits under the splash.",
@@ -64,8 +66,9 @@
  },
  "k:擦": {
   "meanings": [
-   "rub",
-   "scrape"
+   "scrape",
+   "scratch",
+   "scour"
   ],
   "asked": "on",
   "meaning": "A hand on the left scrapes an altar under a canopy, with a tiny slash and footsteps left behind. You rub the altar until it shines.",

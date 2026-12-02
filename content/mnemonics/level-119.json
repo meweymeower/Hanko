@@ -1,12 +1,94 @@
 {
-  "k:請": { "meanings": ["request", "invite"], "asked": "on", "meaning": "Speech beside azure: you speak to the sky, politely making a request or invitation.", "reading": "SAY (せい): 'say please' when you make a request." },
-  "k:督": { "meanings": ["coach", "command"], "asked": "on", "meaning": "A tiny signpost, a claw and an eye: the coach keeps a tiny eye on the claw-fisted players and commands them.", "reading": "TOH-KOO (とく): the coach shouts 'toe cool!' (とく) at the team." },
-  "k:催": { "meanings": ["host an event", "sponsor"], "asked": "on", "meaning": "A leaning person on a mountain with a short-tailed bird: someone climbs the mountain to host an event for the birds.", "reading": "SIGH (さい): everyone sighs at the end of the event." },
-  "k:雄": { "meanings": ["male", "hero"], "asked": "on", "meaning": "An elbow, a line and a short-tailed bird: a proud male bird flexing his elbow like a hero.", "reading": "YOU (ゆう): 'YOU are the male hero!'" },
-  "k:緊": { "meanings": ["tense", "tight"], "asked": "on", "meaning": "A retainer's claw clutching string: pulled so tight it makes everyone tense.", "reading": "KEEN (きん): the tense king is KEEN (きん) to win." },
-  "k:江": { "meanings": ["creek", "bay"], "asked": "on", "meaning": "A splash beside a girder: a creek with a girder bridge over it.", "reading": "KOH (こう): a COKE (こう) floats down the creek." },
-  "k:僚": { "meanings": ["colleague", "coworker"], "asked": "on", "meaning": "A leaning person, something tiny and a sun: the colleague next to you at your desk from sunrise.", "reading": "RYOH (りょう): my colleague lives in a RYOKAN (りょう)." },
-  "k:壊": { "meanings": ["destroy", "break"], "asked": "on", "meaning": "Ground, a net and a garment: a net full of broken ground hides under the garment, smashed to bits.", "reading": "KAI (かい): the KITE (かい) falls and breaks." },
-  "k:街": { "meanings": ["street", "town"], "asked": "on", "meaning": "Crossroads with ground and a step: pound the ground along the crossroads and you reach the town street.", "reading": "GUY (がい): a GUY walks down the street." },
-  "k:宗": { "meanings": ["religion", "sect"], "asked": "on", "meaning": "An altar under a canopy: a small shrine roof for worship, the heart of religion.", "reading": "SHOO (しゅう): 'shoo!' the priest tells the crowd under the canopy." }
+ "k:請": {
+  "meanings": [
+   "solicit",
+   "appeal",
+   "invite"
+  ],
+  "asked": "on",
+  "meaning": "Speech beside azure: you speak to the sky, politely making a request or invitation.",
+  "reading": "SAY (せい): 'say please' when you make a request."
+ },
+ "k:督": {
+  "meanings": [
+   "coach",
+   "command"
+  ],
+  "asked": "on",
+  "meaning": "A tiny signpost, a claw and an eye: the coach keeps a tiny eye on the claw-fisted players and commands them.",
+  "reading": "TOH-KOO (とく): the coach shouts 'toe cool!' (とく) at the team."
+ },
+ "k:催": {
+  "meanings": [
+   "host an event",
+   "sponsor"
+  ],
+  "asked": "on",
+  "meaning": "A leaning person on a mountain with a short-tailed bird: someone climbs the mountain to host an event for the birds.",
+  "reading": "SIGH (さい): everyone sighs at the end of the event."
+ },
+ "k:雄": {
+  "meanings": [
+   "male",
+   "hero"
+  ],
+  "asked": "on",
+  "meaning": "An elbow, a line and a short-tailed bird: a proud male bird flexing his elbow like a hero.",
+  "reading": "YOU (ゆう): 'YOU are the male hero!'"
+ },
+ "k:緊": {
+  "meanings": [
+   "tense",
+   "tight"
+  ],
+  "asked": "on",
+  "meaning": "A retainer's claw clutching string: pulled so tight it makes everyone tense.",
+  "reading": "KEEN (きん): the tense king is KEEN (きん) to win."
+ },
+ "k:江": {
+  "meanings": [
+   "creek",
+   "bay"
+  ],
+  "asked": "on",
+  "meaning": "A splash beside a girder: a creek with a girder bridge over it.",
+  "reading": "KOH (こう): a COKE (こう) floats down the creek."
+ },
+ "k:僚": {
+  "meanings": [
+   "colleague",
+   "coworker"
+  ],
+  "asked": "on",
+  "meaning": "A leaning person, something tiny and a sun: the colleague next to you at your desk from sunrise.",
+  "reading": "RYOH (りょう): my colleague lives in a RYOKAN (りょう)."
+ },
+ "k:壊": {
+  "meanings": [
+   "destroy",
+   "break",
+   "demolish"
+  ],
+  "asked": "on",
+  "meaning": "Ground, a net and a garment: a net full of broken ground hides under the garment, smashed to bits.",
+  "reading": "KAI (かい): the KITE (かい) falls and breaks."
+ },
+ "k:街": {
+  "meanings": [
+   "town",
+   "boulevard"
+  ],
+  "asked": "on",
+  "meaning": "Crossroads with ground and a step: pound the ground along the crossroads and you reach the town street.",
+  "reading": "GUY (がい): a GUY walks down the street."
+ },
+ "k:宗": {
+  "meanings": [
+   "religion",
+   "sect"
+  ],
+  "asked": "on",
+  "meaning": "An altar under a canopy: a small shrine roof for worship, the heart of religion.",
+  "reading": "SHOO (しゅう): 'shoo!' the priest tells the crowd under the canopy."
+ }
 }

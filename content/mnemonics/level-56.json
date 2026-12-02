@@ -1,12 +1,90 @@
 {
-  "k:構": {"meanings": ["posture", "build"], "asked": "on", "meaning": "A tree with a frame, a line and a cross: build a wooden frame and hold your posture.", "reading": "KOH (こう): KO to a stance."},
-  "k:限": {"meanings": ["limit"], "asked": "on", "meaning": "A mound with a stubborn man: the stubborn man stands on a mound at his limit.", "reading": "GEN (げん): GEN stops at his limit."},
-  "k:景": {"meanings": ["scenery", "view"], "asked": "on", "meaning": "A sun over a lid with a mouth and tiny legs: a sun above the roof shows the scenery.", "reading": "KAY (けい): KAY enjoys the scenery."},
-  "k:渡": {"meanings": ["cross", "ferry"], "asked": "on", "meaning": "Splash and a lean-to with a claw: a claw grips a lean-to boat to cross the water.", "reading": "TOH (と): your TOE dips as you cross."},
-  "k:候": {"meanings": ["weather", "season"], "asked": "on", "meaning": "A leaning person with a pole and an arrow: a person watches an arrow in the air to read the weather.", "reading": "KOH (こう): KOH tells the weather."},
-  "k:満": {"meanings": ["full"], "asked": "on", "meaning": "A splash, a pole, a frame and a mountain: water rises up the mountain until it is full.", "reading": "MAHN (まん): a MAN is full."},
-  "k:捕": {"meanings": ["catch", "capture"], "asked": "on", "meaning": "Hand on the left with a bucket and a dot: a hand dips the bucket to catch a fish.", "reading": "HOH (ほ): HO, catch it."},
-  "k:抜": {"meanings": ["pull out", "slip out"], "asked": "on", "meaning": "A hand with a dragging foot, a lid and a claw: a hand pulls out a dragging foot.", "reading": "BAH-tsu (ばつ): BAT-soo pulls out the nail."},
-  "k:居": {"meanings": ["reside", "live"], "asked": "on", "meaning": "A sprawl with a mouth and a cross: a sprawling person with a mouth lives in the house.", "reading": "KYO (きょ): KYO resides here."},
-  "k:掛": {"meanings": ["hang"], "asked": "kun", "meaning": "A hand, the ground and a signpost: a hand hangs a sign on the ground post.", "reading": "KAH-keh-roo (か): a CAR hangs from the hook."}
+ "k:構": {
+  "meanings": [
+   "posture",
+   "build"
+  ],
+  "asked": "on",
+  "meaning": "A tree with a frame, a line and a cross: build a wooden frame and hold your posture.",
+  "reading": "KOH (こう): KO to a stance."
+ },
+ "k:限": {
+  "meanings": [
+   "limit"
+  ],
+  "asked": "on",
+  "meaning": "A mound with a stubborn man: the stubborn man stands on a mound at his limit.",
+  "reading": "GEN (げん): GEN stops at his limit."
+ },
+ "k:景": {
+  "meanings": [
+   "scenery",
+   "view"
+  ],
+  "asked": "on",
+  "meaning": "A sun over a lid with a mouth and tiny legs: a sun above the roof shows the scenery.",
+  "reading": "KAY (けい): KAY enjoys the scenery."
+ },
+ "k:渡": {
+  "meanings": [
+   "cross",
+   "ferry"
+  ],
+  "asked": "on",
+  "meaning": "Splash and a lean-to with a claw: a claw grips a lean-to boat to cross the water.",
+  "reading": "TOH (と): your TOE dips as you cross."
+ },
+ "k:候": {
+  "meanings": [
+   "weather",
+   "season"
+  ],
+  "asked": "on",
+  "meaning": "A leaning person with a pole and an arrow: a person watches an arrow in the air to read the weather.",
+  "reading": "KOH (こう): KOH tells the weather."
+ },
+ "k:満": {
+  "meanings": [
+   "full"
+  ],
+  "asked": "on",
+  "meaning": "A splash, a pole, a frame and a mountain: water rises up the mountain until it is full.",
+  "reading": "MAHN (まん): a MAN is full."
+ },
+ "k:捕": {
+  "meanings": [
+   "catch",
+   "capture"
+  ],
+  "asked": "on",
+  "meaning": "Hand on the left with a bucket and a dot: a hand dips the bucket to catch a fish.",
+  "reading": "HOH (ほ): HO, catch it."
+ },
+ "k:抜": {
+  "meanings": [
+   "pull out",
+   "slip out"
+  ],
+  "asked": "on",
+  "meaning": "A hand with a dragging foot, a lid and a claw: a hand pulls out a dragging foot.",
+  "reading": "BAH-tsu (ばつ): BAT-soo pulls out the nail."
+ },
+ "k:居": {
+  "meanings": [
+   "reside",
+   "live"
+  ],
+  "asked": "on",
+  "meaning": "A sprawl with a mouth and a cross: a sprawling person with a mouth lives in the house.",
+  "reading": "KYO (きょ): KYO resides here."
+ },
+ "k:掛": {
+  "meanings": [
+   "hang",
+   "pour"
+  ],
+  "asked": "kun",
+  "meaning": "A hand, the ground and a signpost: a hand hangs a sign on the ground post.",
+  "reading": "KAH-keh-roo (か): a CAR hangs from the hook."
+ }
 }

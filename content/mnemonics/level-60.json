@@ -1,14 +1,98 @@
 {
-  "r:皿": { "meanings": ["dish"], "meaning": "A shallow dish on a foot, seen from the side like a small plate on a stand." },
-
-  "k:押": { "meanings": ["push"], "asked": "on", "meaning": "A hand on the left pushes a pole through the sun and field: you push the door.", "reading": "OH (おう): 'OH!' you cry as you push." },
-  "k:更": { "meanings": ["late night", "grow late"], "asked": "on", "meaning": "A slash and a line over the sun: the sun is gone and the night has grown late.", "reading": "KOH (こう): KO the lights, it's late." },
-  "k:越": { "meanings": ["cross over", "exceed"], "asked": "on", "meaning": "A runner on the ground with a halberd leaps to cross over the wall.", "reading": "EH-TSOO (えつ): 'EH, TSU!' you shout, crossing over." },
-  "k:遊": { "meanings": ["play"], "asked": "on", "meaning": "A child runs down the road with a compass-spinning toy to play.", "reading": "YOO (ゆう): 'YOO play!'" },
-  "k:盗": { "meanings": ["steal", "rob"], "asked": "on", "meaning": "A yawn over ice and a dish: the thief steals while the cook yawns.", "reading": "TOH (とう): TOE-stubbing thief steals." },
-  "k:貧": { "meanings": ["poor", "poverty"], "asked": "on", "meaning": "Shells divided by a sword and eyes full of legs: little money left, poor.", "reading": "HEEN (ひん): the poor man HEENs for help." },
-  "k:除": { "meanings": ["remove", "exclude"], "asked": "on", "meaning": "A grain pile beside a mound under a roof: remove it from the hill.", "reading": "JOH (じょ): JOE removes the rubbish." },
-  "k:富": { "meanings": ["wealth", "abundant"], "asked": "on", "meaning": "A mouth, a field and a canopy: a home with fields to feed everyone, wealth.", "reading": "FOO (ふ): the rich man says 'FOO, so much!'" },
-  "k:散": { "meanings": ["scatter", "disperse"], "asked": "on", "meaning": "A pole and a moon with a whip: the whip makes the flesh fly everywhere, scattering.", "reading": "SAHN (さん): the SUN scatters its rays." },
-  "k:似": { "meanings": ["resemble", "imitate"], "asked": "on", "meaning": "A leaning person beside a person with a dot: two people who resemble each other.", "reading": "JEE (じ): GEE, you look just like me." }
+ "r:皿": {
+  "meanings": [
+   "dish"
+  ],
+  "meaning": "A shallow dish on a foot, seen from the side like a small plate on a stand."
+ },
+ "k:押": {
+  "meanings": [
+   "push"
+  ],
+  "asked": "on",
+  "meaning": "A hand on the left pushes a pole through the sun and field: you push the door.",
+  "reading": "OH (おう): 'OH!' you cry as you push."
+ },
+ "k:更": {
+  "meanings": [
+   "late night",
+   "grow late"
+  ],
+  "asked": "on",
+  "meaning": "A slash and a line over the sun: the sun is gone and the night has grown late.",
+  "reading": "KOH (こう): KO the lights, it's late."
+ },
+ "k:越": {
+  "meanings": [
+   "cross over",
+   "exceed"
+  ],
+  "asked": "on",
+  "meaning": "A runner on the ground with a halberd leaps to cross over the wall.",
+  "reading": "EH-TSOO (えつ): 'EH, TSU!' you shout, crossing over."
+ },
+ "k:遊": {
+  "meanings": [
+   "play"
+  ],
+  "asked": "on",
+  "meaning": "A child runs down the road with a compass-spinning toy to play.",
+  "reading": "YOO (ゆう): 'YOO play!'"
+ },
+ "k:盗": {
+  "meanings": [
+   "steal",
+   "rob"
+  ],
+  "asked": "on",
+  "meaning": "A yawn over ice and a dish: the thief steals while the cook yawns.",
+  "reading": "TOH (とう): TOE-stubbing thief steals."
+ },
+ "k:貧": {
+  "meanings": [
+   "poor",
+   "poverty"
+  ],
+  "asked": "on",
+  "meaning": "Shells divided by a sword and eyes full of legs: little money left, poor.",
+  "reading": "HEEN (ひん): the poor man HEENs for help."
+ },
+ "k:除": {
+  "meanings": [
+   "remove",
+   "exclude",
+   "cancel"
+  ],
+  "asked": "on",
+  "meaning": "A grain pile beside a mound under a roof: remove it from the hill.",
+  "reading": "JOH (じょ): JOE removes the rubbish."
+ },
+ "k:富": {
+  "meanings": [
+   "riches",
+   "abundant",
+   "enrich"
+  ],
+  "asked": "on",
+  "meaning": "A mouth, a field and a canopy: a home with fields to feed everyone, wealth.",
+  "reading": "FOO (ふ): the rich man says 'FOO, so much!'"
+ },
+ "k:散": {
+  "meanings": [
+   "scatter",
+   "disperse"
+  ],
+  "asked": "on",
+  "meaning": "A pole and a moon with a whip: the whip makes the flesh fly everywhere, scattering.",
+  "reading": "SAHN (さん): the SUN scatters its rays."
+ },
+ "k:似": {
+  "meanings": [
+   "resemble",
+   "imitate"
+  ],
+  "asked": "on",
+  "meaning": "A leaning person beside a person with a dot: two people who resemble each other.",
+  "reading": "JEE (じ): GEE, you look just like me."
+ }
 }

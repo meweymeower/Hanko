@@ -1,11 +1,82 @@
 {
-"k:迪": {"meanings": ["edify", "path"], "asked": "on", "meaning": "A road with a pole, sun and field: the road through the sunny field edifies you.", "reading": "TEH-KEE (てき): 'tecky' edify."},
-"k:遵": {"meanings": ["obey", "abide by"], "asked": "on", "meaning": "A road, an inch, a sake jar and twins: obey the road's rules, even after a drink.", "reading": "JOON (じゅん): 'June' obey."},
-"k:采": {"meanings": ["dice", "appearance"], "asked": "on", "meaning": "Talons over a tree: talons pick from the tree and roll dice.", "reading": "SAH-EE (さい): 'sigh' dice."},
-"k:銑": {"meanings": ["pig iron"], "asked": "on", "meaning": "Gold with a slash, ground and stilts: crude gold-colored metal, pig iron.", "reading": "SEN (せん): 'sen' iron."},
-"k:錘": {"meanings": ["weight", "plumb bob"], "asked": "on", "meaning": "Gold with a pole, slash and line: a gold weight hanging on a pole.", "reading": "SOO-EE (すい): 'sway' the weight."},
-"k:鞠": {"meanings": ["ball"], "asked": "kun", "meaning": "Leather with rice and wrap: a leather ball wrapped around rice.", "reading": "MAH-REE (まり): 'Mary' bounces the ball."},
-"k:頌": {"meanings": ["eulogy", "praise"], "asked": "on", "meaning": "A shell, an eye, legs, a page and elbow: a page of praise with eyes on the shell wealth.", "reading": "SHOH (しょう): praise 'show'."},
-"k:麟": {"meanings": ["unicorn", "genius"], "asked": "on", "meaning": "A deer with rice, evening and a lean-to: the unicorn deer of rice and evening.", "reading": "REEN (りん): 'ring' unicorn."},
-"k:麿": {"meanings": ["I (archaic)", "me"], "asked": "kun", "meaning": "A lean-to with hemp, a mouth and a tree: the noble says 'I' from his hemp-roofed home.", "reading": "MAH-ROH (まろ): 'Mario' says I."}
+ "k:迪": {
+  "meanings": [
+   "edify",
+   "path"
+  ],
+  "asked": "on",
+  "meaning": "A road with a pole, sun and field: the road through the sunny field edifies you.",
+  "reading": "TEH-KEE (てき): 'tecky' edify."
+ },
+ "k:遵": {
+  "meanings": [
+   "abide by",
+   "observe"
+  ],
+  "asked": "on",
+  "meaning": "A road, an inch, a sake jar and twins: obey the road's rules, even after a drink.",
+  "reading": "JOON (じゅん): 'June' obey."
+ },
+ "k:采": {
+  "meanings": [
+   "dice",
+   "appearance"
+  ],
+  "asked": "on",
+  "meaning": "Talons over a tree: talons pick from the tree and roll dice.",
+  "reading": "SAH-EE (さい): 'sigh' dice."
+ },
+ "k:銑": {
+  "meanings": [
+   "pig iron"
+  ],
+  "asked": "on",
+  "meaning": "Gold with a slash, ground and stilts: crude gold-colored metal, pig iron.",
+  "reading": "SEN (せん): 'sen' iron."
+ },
+ "k:錘": {
+  "meanings": [
+   "weight",
+   "plumb bob"
+  ],
+  "asked": "on",
+  "meaning": "Gold with a pole, slash and line: a gold weight hanging on a pole.",
+  "reading": "SOO-EE (すい): 'sway' the weight."
+ },
+ "k:鞠": {
+  "meanings": [
+   "kemari ball",
+   "temari"
+  ],
+  "asked": "kun",
+  "meaning": "Leather with rice and wrap: a leather ball wrapped around rice.",
+  "reading": "MAH-REE (まり): 'Mary' bounces the ball."
+ },
+ "k:頌": {
+  "meanings": [
+   "eulogy",
+   "praise"
+  ],
+  "asked": "on",
+  "meaning": "A shell, an eye, legs, a page and elbow: a page of praise with eyes on the shell wealth.",
+  "reading": "SHOH (しょう): praise 'show'."
+ },
+ "k:麟": {
+  "meanings": [
+   "unicorn",
+   "genius"
+  ],
+  "asked": "on",
+  "meaning": "A deer with rice, evening and a lean-to: the unicorn deer of rice and evening.",
+  "reading": "REEN (りん): 'ring' unicorn."
+ },
+ "k:麿": {
+  "meanings": [
+   "I (archaic)",
+   "me"
+  ],
+  "asked": "kun",
+  "meaning": "A lean-to with hemp, a mouth and a tree: the noble says 'I' from his hemp-roofed home.",
+  "reading": "MAH-ROH (まろ): 'Mario' says I."
+ }
 }

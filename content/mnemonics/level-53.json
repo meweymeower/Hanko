@@ -1,12 +1,93 @@
 {
-  "k:認": {"meanings": ["recognize", "acknowledge"], "asked": "on", "meaning": "Speech from the heart with a sword and a dot: a sharp word that you finally say aloud is the moment you acknowledge it.", "reading": "NIN (にん): a ninja recognizes you."},
-  "k:件": {"meanings": ["matter", "case"], "asked": "on", "meaning": "A leaning person next to a cow: a person stuck with a cow has a strange matter to settle.", "reading": "KEN (けん): KEN opens the case."},
-  "k:任": {"meanings": ["responsibility", "entrust"], "asked": "on", "meaning": "A leaning person and a king-samurai combination: a person entrusts you with a king's duty.", "reading": "NIN (にん): the ninja leaves it to you, his responsibility."},
-  "k:増": {"meanings": ["increase"], "asked": "on", "meaning": "Ground with a field, a sun and twins: a field of sun and ground keeps increasing its twins.", "reading": "ZOH (ぞう): the ZOO increases in size."},
-  "k:断": {"meanings": ["refuse", "decline"], "asked": "on", "meaning": "A hatchet cuts the rice thread and the pole: chop the string, refuse the deal.", "reading": "DAHN (だん): you refuse and DAHN, the door slams."},
-  "k:責": {"meanings": ["blame"], "asked": "on", "meaning": "A shell and an eye on ground under a lid: the shell-eyed man standing on the ground is the one to blame.", "reading": "SEH-kee (せき): the SECKY bag gets the blame."},
-  "k:示": {"meanings": ["show", "indicate"], "asked": "on", "meaning": "An altar with a pair of horns and tiny legs: a little shrine shows you the way.", "reading": "JEE (じ): JEE, look what the shrine shows."},
-  "k:置": {"meanings": ["put", "place"], "asked": "on", "meaning": "A net, a cross, an eye and a line: put the net across the eye and set it down.", "reading": "CHEE (ち): CHEE-se is put on the table."},
-  "k:過": {"meanings": ["exceed", "go past"], "asked": "on", "meaning": "A road with a frame and a mouth: you walk the road, speak too much, and go past the line.", "reading": "KAH (か): KAH, you exceeded the speed limit."},
-  "k:状": {"meanings": ["situation", "condition"], "asked": "on", "meaning": "A bed and a dog: the dog on the bed describes the situation at home.", "reading": "JOH (じょう): JOE reports the situation."}
+ "k:認": {
+  "meanings": [
+   "recognize",
+   "acknowledge"
+  ],
+  "asked": "on",
+  "meaning": "Speech from the heart with a sword and a dot: a sharp word that you finally say aloud is the moment you acknowledge it.",
+  "reading": "NIN (にん): a ninja recognizes you."
+ },
+ "k:件": {
+  "meanings": [
+   "case",
+   "affair",
+   "item"
+  ],
+  "asked": "on",
+  "meaning": "A leaning person next to a cow: a person stuck with a cow has a strange matter to settle.",
+  "reading": "KEN (けん): KEN opens the case."
+ },
+ "k:任": {
+  "meanings": [
+   "responsibility",
+   "entrust"
+  ],
+  "asked": "on",
+  "meaning": "A leaning person and a king-samurai combination: a person entrusts you with a king's duty.",
+  "reading": "NIN (にん): the ninja leaves it to you, his responsibility."
+ },
+ "k:増": {
+  "meanings": [
+   "increase"
+  ],
+  "asked": "on",
+  "meaning": "Ground with a field, a sun and twins: a field of sun and ground keeps increasing its twins.",
+  "reading": "ZOH (ぞう): the ZOO increases in size."
+ },
+ "k:断": {
+  "meanings": [
+   "refuse",
+   "decline",
+   "cut off"
+  ],
+  "asked": "on",
+  "meaning": "A hatchet cuts the rice thread and the pole: chop the string, refuse the deal.",
+  "reading": "DAHN (だん): you refuse and DAHN, the door slams."
+ },
+ "k:責": {
+  "meanings": [
+   "blame"
+  ],
+  "asked": "on",
+  "meaning": "A shell and an eye on ground under a lid: the shell-eyed man standing on the ground is the one to blame.",
+  "reading": "SEH-kee (せき): the SECKY bag gets the blame."
+ },
+ "k:示": {
+  "meanings": [
+   "show",
+   "indicate"
+  ],
+  "asked": "on",
+  "meaning": "An altar with a pair of horns and tiny legs: a little shrine shows you the way.",
+  "reading": "JEE (じ): JEE, look what the shrine shows."
+ },
+ "k:置": {
+  "meanings": [
+   "put",
+   "place"
+  ],
+  "asked": "on",
+  "meaning": "A net, a cross, an eye and a line: put the net across the eye and set it down.",
+  "reading": "CHEE (ち): CHEE-se is put on the table."
+ },
+ "k:過": {
+  "meanings": [
+   "exceed",
+   "go past"
+  ],
+  "asked": "on",
+  "meaning": "A road with a frame and a mouth: you walk the road, speak too much, and go past the line.",
+  "reading": "KAH (か): KAH, you exceeded the speed limit."
+ },
+ "k:状": {
+  "meanings": [
+   "situation",
+   "form",
+   "appearance"
+  ],
+  "asked": "on",
+  "meaning": "A bed and a dog: the dog on the bed describes the situation at home.",
+  "reading": "JOH (じょう): JOE reports the situation."
+ }
 }

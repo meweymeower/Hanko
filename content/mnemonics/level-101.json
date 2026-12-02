@@ -1,11 +1,83 @@
 {
-  "k:耕": { "meanings": ["plow", "cultivate"], "asked": "on", "meaning": "A plow over a well-shaped field: you plow the field in a grid to cultivate it.", "reading": "KOH (こう): a COAT-wearing farmer plows." },
-  "k:隅": { "meanings": ["corner", "nook"], "asked": "on", "meaning": "A hill with an animal and a field in a frame: the creature hides in the hill's corner.", "reading": "GOO (ぐう): a GOO puddle in the corner." },
-  "k:膚": { "meanings": ["skin"], "asked": "on", "meaning": "A tiger-cliff over a field and the moon-body: the skin of a tiger.", "reading": "FOO (ふ): FOO, your skin is dry." },
-  "k:濯": { "meanings": ["laundry", "rinse"], "asked": "on", "meaning": "A splash and a comb with a bird: a bird flaps splashes over the laundry to rinse it.", "reading": "TAH-koo (たく): TACK-oo the laundry up to dry." },
-  "k:沸": { "meanings": ["boil"], "asked": "on", "meaning": "Splash with a bow and a pole: water bubbles up like a pole that boils.", "reading": "FOO-tsoo (ふつ): FOO! it's boiling." },
-  "k:枯": { "meanings": ["wither"], "asked": "on", "meaning": "A tree and an old mouth with a cross: an old tree that dies and withers.", "reading": "KOH (こ): KO-ala watches the tree wither." },
-  "k:肯": { "meanings": ["agree", "consent"], "asked": "on", "meaning": "A stop sign over the moon: stop doubting and consent.", "reading": "KOH (こう): COKE, yes, I agree." },
-  "k:燥": { "meanings": ["parched", "dry up"], "asked": "on", "meaning": "Flame and three mouths on a tree: a fire dries the tree until it is parched.", "reading": "SOH (そう): SOW seeds in parched soil." },
-  "k:挟": { "meanings": ["pinch", "sandwich"], "asked": "on", "meaning": "Hand on left and a person big between twins: a hand pinches the big person between two others.", "reading": "KYOH (きょう): KEY-OH! it pinches." }
+ "k:耕": {
+  "meanings": [
+   "plow",
+   "cultivate"
+  ],
+  "asked": "on",
+  "meaning": "A plow over a well-shaped field: you plow the field in a grid to cultivate it.",
+  "reading": "KOH (こう): a COAT-wearing farmer plows."
+ },
+ "k:隅": {
+  "meanings": [
+   "nook",
+   "recess"
+  ],
+  "asked": "on",
+  "meaning": "A hill with an animal and a field in a frame: the creature hides in the hill's corner.",
+  "reading": "GOO (ぐう): a GOO puddle in the corner."
+ },
+ "k:膚": {
+  "meanings": [
+   "body surface",
+   "body",
+   "disposition"
+  ],
+  "asked": "on",
+  "meaning": "A tiger-cliff over a field and the moon-body: the skin of a tiger.",
+  "reading": "FOO (ふ): FOO, your skin is dry."
+ },
+ "k:濯": {
+  "meanings": [
+   "laundry",
+   "rinse"
+  ],
+  "asked": "on",
+  "meaning": "A splash and a comb with a bird: a bird flaps splashes over the laundry to rinse it.",
+  "reading": "TAH-koo (たく): TACK-oo the laundry up to dry."
+ },
+ "k:沸": {
+  "meanings": [
+   "boil",
+   "seethe"
+  ],
+  "asked": "on",
+  "meaning": "Splash with a bow and a pole: water bubbles up like a pole that boils.",
+  "reading": "FOO-tsoo (ふつ): FOO! it's boiling."
+ },
+ "k:枯": {
+  "meanings": [
+   "wither"
+  ],
+  "asked": "on",
+  "meaning": "A tree and an old mouth with a cross: an old tree that dies and withers.",
+  "reading": "KOH (こ): KO-ala watches the tree wither."
+ },
+ "k:肯": {
+  "meanings": [
+   "agree",
+   "consent"
+  ],
+  "asked": "on",
+  "meaning": "A stop sign over the moon: stop doubting and consent.",
+  "reading": "KOH (こう): COKE, yes, I agree."
+ },
+ "k:燥": {
+  "meanings": [
+   "parched",
+   "dry up"
+  ],
+  "asked": "on",
+  "meaning": "Flame and three mouths on a tree: a fire dries the tree until it is parched.",
+  "reading": "SOH (そう): SOW seeds in parched soil."
+ },
+ "k:挟": {
+  "meanings": [
+   "pinch",
+   "sandwich"
+  ],
+  "asked": "on",
+  "meaning": "Hand on left and a person big between twins: a hand pinches the big person between two others.",
+  "reading": "KYOH (きょう): KEY-OH! it pinches."
+ }
 }

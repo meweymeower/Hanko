@@ -1,14 +1,100 @@
 {
-  "r:革": { "meanings": ["leather"], "meaning": "A hide pegged out flat on a drying frame, with a ladder-like grid of stitching." },
-
-  "k:怒": { "meanings": ["angry", "be offended"], "asked": "on", "meaning": "A woman grabs a claw-handed grip on her heart and storms off: she is angry.", "reading": "DOH (ど): angry Homer shouts 'D'oh!'" },
-  "k:腹": { "meanings": ["stomach", "belly"], "asked": "on", "meaning": "Under the sun, the moon-flesh of your body drags a foot toward lunch: the stomach is rumbling.", "reading": "FOO-KOO (ふく): the belly is FOO-d fuL-KOO, stuffed full." },
-  "k:眠": { "meanings": ["sleep", "sleepy"], "asked": "on", "meaning": "A mouth in a clan of drooping eyes: the whole family nods off and goes to sleep.", "reading": "MEEN (みん): a MEAN grump wakes up after sleep." },
-  "k:靴": { "meanings": ["shoes"], "asked": "on", "meaning": "A leaning person wears leather with a spoon to ease it on: shoes.", "reading": "KAH (か): your shoes go 'KAH-thunk' on the floor." },
-  "k:程": { "meanings": ["extent", "degree"], "asked": "on", "meaning": "A king shouts out of his mouth how much grain he wants: to what extent?", "reading": "TEH-EE (てい): 'TAY, how far?' the king asks, setting the degree." },
-  "k:処": { "meanings": ["deal with", "dispose"], "asked": "on", "meaning": "A desk with a dragging foot and a whip: you drag the mess off and deal with it.", "reading": "SHOH (しょ): put on a SHOW to deal with the problem." },
-  "k:冷": { "meanings": ["cool", "chill"], "asked": "on", "meaning": "Ice under a roof, sealed with a line: a cold cellar keeps drinks chilled.", "reading": "RAY (れい): a RAY of cool light in the cold room." },
-  "k:婦": { "meanings": ["lady", "wife"], "asked": "on", "meaning": "A woman with a comb and a cloth under her canopy: the lady of the house.", "reading": "FOO (ふ): the lady says 'FOO!' and blows out the candle." },
-  "k:精": { "meanings": ["spirit", "energy", "refined"], "asked": "on", "meaning": "Rice refined to a pure azure shine gives you energy, like a spirit of the paddy.", "reading": "SAY (せい): the spirit can only SAY 'hey' in a fairy voice." },
-  "k:絶": { "meanings": ["sever", "cut off"], "asked": "on", "meaning": "A tiny string is cut by a hue-colored blade: severed for good.", "reading": "ZEH-TSOO (ぜつ): 'ZEH-TSOO!' you scream as the rope is cut." }
+ "r:革": {
+  "meanings": [
+   "leather"
+  ],
+  "meaning": "A hide pegged out flat on a drying frame, with a ladder-like grid of stitching."
+ },
+ "k:怒": {
+  "meanings": [
+   "angry",
+   "be offended"
+  ],
+  "asked": "on",
+  "meaning": "A woman grabs a claw-handed grip on her heart and storms off: she is angry.",
+  "reading": "DOH (ど): angry Homer shouts 'D'oh!'"
+ },
+ "k:腹": {
+  "meanings": [
+   "belly",
+   "abdomen"
+  ],
+  "asked": "on",
+  "meaning": "Under the sun, the moon-flesh of your body drags a foot toward lunch: the stomach is rumbling.",
+  "reading": "FOO-KOO (ふく): the belly is FOO-d fuL-KOO, stuffed full."
+ },
+ "k:眠": {
+  "meanings": [
+   "slumber",
+   "sleepy",
+   "doze"
+  ],
+  "asked": "on",
+  "meaning": "A mouth in a clan of drooping eyes: the whole family nods off and goes to sleep.",
+  "reading": "MEEN (みん): a MEAN grump wakes up after sleep."
+ },
+ "k:靴": {
+  "meanings": [
+   "shoes"
+  ],
+  "asked": "on",
+  "meaning": "A leaning person wears leather with a spoon to ease it on: shoes.",
+  "reading": "KAH (か): your shoes go 'KAH-thunk' on the floor."
+ },
+ "k:程": {
+  "meanings": [
+   "extent",
+   "degree"
+  ],
+  "asked": "on",
+  "meaning": "A king shouts out of his mouth how much grain he wants: to what extent?",
+  "reading": "TEH-EE (てい): 'TAY, how far?' the king asks, setting the degree."
+ },
+ "k:処": {
+  "meanings": [
+   "deal with",
+   "dispose"
+  ],
+  "asked": "on",
+  "meaning": "A desk with a dragging foot and a whip: you drag the mess off and deal with it.",
+  "reading": "SHOH (しょ): put on a SHOW to deal with the problem."
+ },
+ "k:冷": {
+  "meanings": [
+   "cool",
+   "chill",
+   "cold"
+  ],
+  "asked": "on",
+  "meaning": "Ice under a roof, sealed with a line: a cold cellar keeps drinks chilled.",
+  "reading": "RAY (れい): a RAY of cool light in the cold room."
+ },
+ "k:婦": {
+  "meanings": [
+   "lady",
+   "wife"
+  ],
+  "asked": "on",
+  "meaning": "A woman with a comb and a cloth under her canopy: the lady of the house.",
+  "reading": "FOO (ふ): the lady says 'FOO!' and blows out the candle."
+ },
+ "k:精": {
+  "meanings": [
+   "essence",
+   "vitality",
+   "fairy"
+  ],
+  "asked": "on",
+  "meaning": "Rice refined to a pure azure shine gives you energy, like a spirit of the paddy.",
+  "reading": "SAY (せい): the spirit can only SAY 'hey' in a fairy voice."
+ },
+ "k:絶": {
+  "meanings": [
+   "sever",
+   "cut off"
+  ],
+  "asked": "on",
+  "meaning": "A tiny string is cut by a hue-colored blade: severed for good.",
+  "reading": "ZEH-TSOO (ぜつ): 'ZEH-TSOO!' you scream as the rope is cut."
+ }
 }

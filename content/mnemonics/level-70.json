@@ -1,12 +1,90 @@
 {
-  "k:温": { "meanings": ["warm"], "asked": "on", "meaning": "A dish with splash and sun: a dish of splashing water heated by the sun is warm.", "reading": "OHN (おん): the stove is ON, so it's warm." },
-  "k:章": { "meanings": ["chapter", "badge"], "asked": "on", "meaning": "A chime, a cross, a sun and a standing figure: a chapter ends when the chime sounds and the standing reader marks the cross.", "reading": "SHOH (しょう): the SHOW's next chapter begins." },
-  "k:泉": { "meanings": ["spring", "fountain"], "asked": "on", "meaning": "A pearl above water drops: a spring is where clear pearl water bubbles up.", "reading": "SEN (せん): a SENd of fresh water from the spring." },
-  "k:祭": { "meanings": ["festival"], "asked": "kun", "meaning": "An altar, a pair, tiny things, a roof and footsteps: people walk up to the altar with offerings for the festival.", "reading": "MAH-TSOO-REE (まつり): 'MAH, TSOORprise!' it's the festival." },
-  "k:童": { "meanings": ["child", "juvenile"], "asked": "on", "meaning": "A standing figure over a village: a child standing in the village.", "reading": "DOH (どう): DOH! the child dropped his ice cream." },
-  "k:湯": { "meanings": ["hot water", "bath"], "asked": "kun", "meaning": "Splash, sun and streamers rising: hot water with steam streamers from the sun.", "reading": "YOO (ゆ): YOU relax in the hot bath." },
-  "k:賞": { "meanings": ["prize", "award"], "asked": "on", "meaning": "Sparkle over a cover, a mouth and a shell: shells and a sparkling cover, the prize announced aloud.", "reading": "SHOH (しょう): the SHOW gives out the prize." },
-  "k:課": { "meanings": ["lesson", "section"], "asked": "on", "meaning": "Speech, a field and a tree: the lesson grows from speech in the field under a tree.", "reading": "KAH (か): KAH! the lesson ends." },
-  "k:橋": { "meanings": ["bridge"], "asked": "kun", "meaning": "A tree, a slash, a mouth and a frame: a tree built into a frame spanning the water is a bridge.", "reading": "HAH-SHEE (はし): HAH, SHE crossed the bridge." },
-  "k:輪": { "meanings": ["wheel", "ring"], "asked": "kun", "meaning": "A cart with a roof and a bound book: the cart's round wheel, a ring under the roof.", "reading": "WAH (わ): WAH, the wheel is huge." }
+ "k:温": {
+  "meanings": [
+   "warm"
+  ],
+  "asked": "on",
+  "meaning": "A dish with splash and sun: a dish of splashing water heated by the sun is warm.",
+  "reading": "OHN (おん): the stove is ON, so it's warm."
+ },
+ "k:章": {
+  "meanings": [
+   "chapter",
+   "badge"
+  ],
+  "asked": "on",
+  "meaning": "A chime, a cross, a sun and a standing figure: a chapter ends when the chime sounds and the standing reader marks the cross.",
+  "reading": "SHOH (しょう): the SHOW's next chapter begins."
+ },
+ "k:泉": {
+  "meanings": [
+   "fountain",
+   "water spring"
+  ],
+  "asked": "on",
+  "meaning": "A pearl above water drops: a spring is where clear pearl water bubbles up.",
+  "reading": "SEN (せん): a SENd of fresh water from the spring."
+ },
+ "k:祭": {
+  "meanings": [
+   "festival"
+  ],
+  "asked": "kun",
+  "meaning": "An altar, a pair, tiny things, a roof and footsteps: people walk up to the altar with offerings for the festival.",
+  "reading": "MAH-TSOO-REE (まつり): 'MAH, TSOORprise!' it's the festival."
+ },
+ "k:童": {
+  "meanings": [
+   "juvenile",
+   "kid",
+   "young child"
+  ],
+  "asked": "on",
+  "meaning": "A standing figure over a village: a child standing in the village.",
+  "reading": "DOH (どう): DOH! the child dropped his ice cream."
+ },
+ "k:湯": {
+  "meanings": [
+   "hot water",
+   "bath"
+  ],
+  "asked": "kun",
+  "meaning": "Splash, sun and streamers rising: hot water with steam streamers from the sun.",
+  "reading": "YOO (ゆ): YOU relax in the hot bath."
+ },
+ "k:賞": {
+  "meanings": [
+   "prize",
+   "award"
+  ],
+  "asked": "on",
+  "meaning": "Sparkle over a cover, a mouth and a shell: shells and a sparkling cover, the prize announced aloud.",
+  "reading": "SHOH (しょう): the SHOW gives out the prize."
+ },
+ "k:課": {
+  "meanings": [
+   "lesson",
+   "section"
+  ],
+  "asked": "on",
+  "meaning": "Speech, a field and a tree: the lesson grows from speech in the field under a tree.",
+  "reading": "KAH (か): KAH! the lesson ends."
+ },
+ "k:橋": {
+  "meanings": [
+   "bridge"
+  ],
+  "asked": "kun",
+  "meaning": "A tree, a slash, a mouth and a frame: a tree built into a frame spanning the water is a bridge.",
+  "reading": "HAH-SHEE (はし): HAH, SHE crossed the bridge."
+ },
+ "k:輪": {
+  "meanings": [
+   "wheel",
+   "ring"
+  ],
+  "asked": "kun",
+  "meaning": "A cart with a roof and a bound book: the cart's round wheel, a ring under the roof.",
+  "reading": "WAH (わ): WAH, the wheel is huge."
+ }
 }

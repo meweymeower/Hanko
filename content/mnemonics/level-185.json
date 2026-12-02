@@ -1,12 +1,91 @@
 {
-  "k:飽": {"meanings": ["sated", "bored of", "satiate"], "asked": "on", "meaning": "A meal wrapped around your own coiled self: you wrap yourself around the meal until you are stuffed and sated.", "reading": "HOH (ほう): 'ho!' I am full."},
-  "k:紳": {"meanings": ["gentleman", "sire"], "asked": "on", "meaning": "A string, a sun and a field with a pole: a gentleman wears a neat belt of thread.", "reading": "SHEEN (しん): the gentleman's SHIN is polished."},
-  "k:碑": {"meanings": ["monument", "tombstone"], "asked": "on", "meaning": "A stone with a mouth and a cross, over a field: a stone monument with writing on it standing in a field.", "reading": "HEE (ひ): 'he' is buried here."},
-  "k:猶": {"meanings": ["still", "yet"], "asked": "on", "meaning": "A dog on the left with a liquor jar and twins: the dog is still drinking and not done yet.", "reading": "YOO (ゆう): 'you' are still here."},
-  "k:尉": {"meanings": ["officer", "jailer"], "asked": "on", "meaning": "An altar with a pair, a tiny inch and a sprawl: the officer sprawls at the altar.", "reading": "EE (い): 'ee, officer!'"},
-  "k:蝶": {"meanings": ["butterfly"], "asked": "on", "meaning": "A bug, a mat and a tree: a bug with mat-like wings on a tree is a butterfly.", "reading": "CHOH (ちょう): 'CHO!' the butterfly flutters."},
-  "k:庸": {"meanings": ["common", "employment"], "asked": "on", "meaning": "A lean-to with a comb, a bucket and a brush: a common shed holding ordinary tools for hire.", "reading": "YOH (よう): 'yo!' hired."},
-  "k:搾": {"meanings": ["squeeze", "press"], "asked": "on", "meaning": "A hand on the left, a hole and stilts: the hand squeezes juice out of a hole.", "reading": "SAH-koo (さく): 'sock, ooh!' squeeze."},
-  "k:遥": {"meanings": ["far off", "remote"], "asked": "on", "meaning": "A road with a shield and a claw over a pit: the road runs far off beyond the pit.", "reading": "YOH (よう): 'yo!' it is far."},
-  "k:盲": {"meanings": ["blind"], "asked": "on", "meaning": "A deceased eye under a lid: an eye that has died is blind.", "reading": "MOH (もう): 'moh!' he cannot see."}
+ "k:飽": {
+  "meanings": [
+   "sated",
+   "bored of",
+   "satiate"
+  ],
+  "asked": "on",
+  "meaning": "A meal wrapped around your own coiled self: you wrap yourself around the meal until you are stuffed and sated.",
+  "reading": "HOH (ほう): 'ho!' I am full."
+ },
+ "k:紳": {
+  "meanings": [
+   "gentleman",
+   "sire"
+  ],
+  "asked": "on",
+  "meaning": "A string, a sun and a field with a pole: a gentleman wears a neat belt of thread.",
+  "reading": "SHEEN (しん): the gentleman's SHIN is polished."
+ },
+ "k:碑": {
+  "meanings": [
+   "monument",
+   "tombstone"
+  ],
+  "asked": "on",
+  "meaning": "A stone with a mouth and a cross, over a field: a stone monument with writing on it standing in a field.",
+  "reading": "HEE (ひ): 'he' is buried here."
+ },
+ "k:猶": {
+  "meanings": [
+   "still",
+   "yet"
+  ],
+  "asked": "on",
+  "meaning": "A dog on the left with a liquor jar and twins: the dog is still drinking and not done yet.",
+  "reading": "YOO (ゆう): 'you' are still here."
+ },
+ "k:尉": {
+  "meanings": [
+   "officer",
+   "jailer"
+  ],
+  "asked": "on",
+  "meaning": "An altar with a pair, a tiny inch and a sprawl: the officer sprawls at the altar.",
+  "reading": "EE (い): 'ee, officer!'"
+ },
+ "k:蝶": {
+  "meanings": [
+   "butterfly"
+  ],
+  "asked": "on",
+  "meaning": "A bug, a mat and a tree: a bug with mat-like wings on a tree is a butterfly.",
+  "reading": "CHOH (ちょう): 'CHO!' the butterfly flutters."
+ },
+ "k:庸": {
+  "meanings": [
+   "common",
+   "employment"
+  ],
+  "asked": "on",
+  "meaning": "A lean-to with a comb, a bucket and a brush: a common shed holding ordinary tools for hire.",
+  "reading": "YOH (よう): 'yo!' hired."
+ },
+ "k:搾": {
+  "meanings": [
+   "squeeze",
+   "press"
+  ],
+  "asked": "on",
+  "meaning": "A hand on the left, a hole and stilts: the hand squeezes juice out of a hole.",
+  "reading": "SAH-koo (さく): 'sock, ooh!' squeeze."
+ },
+ "k:遥": {
+  "meanings": [
+   "far off",
+   "remote"
+  ],
+  "asked": "on",
+  "meaning": "A road with a shield and a claw over a pit: the road runs far off beyond the pit.",
+  "reading": "YOH (よう): 'yo!' it is far."
+ },
+ "k:盲": {
+  "meanings": [
+   "blind"
+  ],
+  "asked": "on",
+  "meaning": "A deceased eye under a lid: an eye that has died is blind.",
+  "reading": "MOH (もう): 'moh!' he cannot see."
+ }
 }

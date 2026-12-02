@@ -1,20 +1,133 @@
 {
-  "r:犬": { "meanings": ["dog"], "meaning": "A big dog with one ear flopped and a tail wagging." },
-  "r:方": { "meanings": ["compass"], "meaning": "A lid, a bar and a hook: a compass pointing one way." },
-  "r:用": { "meanings": ["bucket"], "meaning": "A bucket with two bars across it, ready for use." },
-  "r:厶": { "meanings": ["elbow"], "meaning": "A pointy bent elbow." },
-  "r:心": { "meanings": ["heart"], "meaning": "A heart with three drops of blood splashing around it." },
-  "r:元": { "meanings": ["start"], "meaning": "Two lines on stilts: where every race starts." },
-  "r:广": { "meanings": ["lean-to"], "meaning": "A lean-to shelter with a roof and one wall." },
-
-  "k:犬": { "meanings": ["dog"], "asked": "kun", "meaning": "A big dog with a dot for its flopped ear.", "reading": "EE-NOO (いぬ): 'ee, new!' the dog sees a new bone." },
-  "k:方": { "meanings": ["direction", "way", "person"], "asked": "on", "meaning": "The compass radical: pointing a direction.", "reading": "HOE (ほう): hoe the row in that direction." },
-  "k:用": { "meanings": ["use", "business"], "asked": "on", "meaning": "A bucket put to use.", "reading": "YO (よう): 'yo, use this!'" },
-  "k:公": { "meanings": ["public", "official"], "asked": "on", "meaning": "Two legs and an elbow: standing open for the public to see.", "reading": "KOH (こう): a KO-hawk flies over the public square." },
-  "k:心": { "meanings": ["heart", "mind"], "asked": "kun", "meaning": "The heart radical: drops of feeling.", "reading": "KOH-KOH-ROH (こころ): the heart goes 'ko-ko-ro'." },
-  "k:元": { "meanings": ["origin", "beginning"], "asked": "on", "meaning": "The start radical: the origin point.", "reading": "GEN (げん): the GENerator is the origin of power." },
-  "k:台": { "meanings": ["stand", "pedestal", "counter for machines"], "asked": "on", "meaning": "An elbow over a mouth: a stand to rest your elbow while you speak.", "reading": "DIE (だい): a die sits on its stand." },
-  "k:広": { "meanings": ["wide", "spacious"], "asked": "kun", "meaning": "A lean-to with an elbow poking out: widening the space.", "reading": "HEE-ROH (ひろ): a HERO fills the wide hall." },
-  "k:少": { "meanings": ["few", "a little"], "asked": "kun", "meaning": "A tiny sprout with a slash through it: only a little left.", "reading": "SKOSH (すこ): just a SKOSH." },
-  "k:止": { "meanings": ["stop"], "asked": "on", "meaning": "The stop sign radical alone.", "reading": "SHE (し): SHE says stop." }
+ "r:犬": {
+  "meanings": [
+   "dog"
+  ],
+  "meaning": "A big dog with one ear flopped and a tail wagging."
+ },
+ "r:方": {
+  "meanings": [
+   "compass"
+  ],
+  "meaning": "A lid, a bar and a hook: a compass pointing one way."
+ },
+ "r:用": {
+  "meanings": [
+   "bucket"
+  ],
+  "meaning": "A bucket with two bars across it, ready for use."
+ },
+ "r:厶": {
+  "meanings": [
+   "elbow"
+  ],
+  "meaning": "A pointy bent elbow."
+ },
+ "r:心": {
+  "meanings": [
+   "heart"
+  ],
+  "meaning": "A heart with three drops of blood splashing around it."
+ },
+ "r:元": {
+  "meanings": [
+   "start"
+  ],
+  "meaning": "Two lines on stilts: where every race starts."
+ },
+ "r:广": {
+  "meanings": [
+   "lean-to"
+  ],
+  "meaning": "A lean-to shelter with a roof and one wall."
+ },
+ "k:犬": {
+  "meanings": [
+   "dog"
+  ],
+  "asked": "kun",
+  "meaning": "A big dog with a dot for its flopped ear.",
+  "reading": "EE-NOO (いぬ): 'ee, new!' the dog sees a new bone."
+ },
+ "k:方": {
+  "meanings": [
+   "direction",
+   "way",
+   "person"
+  ],
+  "asked": "on",
+  "meaning": "The compass radical: pointing a direction.",
+  "reading": "HOE (ほう): hoe the row in that direction."
+ },
+ "k:用": {
+  "meanings": [
+   "use",
+   "business"
+  ],
+  "asked": "on",
+  "meaning": "A bucket put to use.",
+  "reading": "YO (よう): 'yo, use this!'"
+ },
+ "k:公": {
+  "meanings": [
+   "public",
+   "official"
+  ],
+  "asked": "on",
+  "meaning": "Two legs and an elbow: standing open for the public to see.",
+  "reading": "KOH (こう): a KO-hawk flies over the public square."
+ },
+ "k:心": {
+  "meanings": [
+   "heart",
+   "mind"
+  ],
+  "asked": "kun",
+  "meaning": "The heart radical: drops of feeling.",
+  "reading": "KOH-KOH-ROH (こころ): the heart goes 'ko-ko-ro'."
+ },
+ "k:元": {
+  "meanings": [
+   "origin",
+   "beginning"
+  ],
+  "asked": "on",
+  "meaning": "The start radical: the origin point.",
+  "reading": "GEN (げん): the GENerator is the origin of power."
+ },
+ "k:台": {
+  "meanings": [
+   "pedestal",
+   "counter for machines"
+  ],
+  "asked": "on",
+  "meaning": "An elbow over a mouth: a stand to rest your elbow while you speak.",
+  "reading": "DIE (だい): a die sits on its stand."
+ },
+ "k:広": {
+  "meanings": [
+   "wide",
+   "spacious"
+  ],
+  "asked": "kun",
+  "meaning": "A lean-to with an elbow poking out: widening the space.",
+  "reading": "HEE-ROH (ひろ): a HERO fills the wide hall."
+ },
+ "k:少": {
+  "meanings": [
+   "few",
+   "a little"
+  ],
+  "asked": "kun",
+  "meaning": "A tiny sprout with a slash through it: only a little left.",
+  "reading": "SKOSH (すこ): just a SKOSH."
+ },
+ "k:止": {
+  "meanings": [
+   "stop"
+  ],
+  "asked": "on",
+  "meaning": "The stop sign radical alone.",
+  "reading": "SHE (し): SHE says stop."
+ }
 }

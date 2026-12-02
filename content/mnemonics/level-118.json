@@ -1,13 +1,99 @@
 {
-  "r:鹿": { "meanings": ["deer"], "meaning": "A deer with antlers on top and four legs below, standing under a roof of branches." },
-  "k:微": { "meanings": ["delicate", "slight"], "asked": "on", "meaning": "A mountain, a step and a whip: a delicate, slight touch is all you need to coax a mountain climber along one step at a time.", "reading": "BEE (び): a bee is delicate and slight." },
-  "k:妙": { "meanings": ["exquisite", "mysterious"], "asked": "on", "meaning": "A woman with a slash of tiny stitches: her exquisite needlework looks almost mysterious.", "reading": "MYOH (みょう): 'me-oh!' the cat says, with an exquisite purr." },
-  "k:奇": { "meanings": ["odd", "strange"], "asked": "on", "meaning": "A big person with a hook and a mouth on one line: one big mouth hooked on a line is an odd sight.", "reading": "KEE (き): the odd KEY floats in the sky." },
-  "k:稚": { "meanings": ["immature", "childish"], "asked": "on", "meaning": "Grain and a short-tailed bird: a chick pecking at grain is still immature.", "reading": "CHEE (ち): a young chick goes 'chee!' (ち)." },
-  "k:潔": { "meanings": ["pure", "clean"], "asked": "on", "meaning": "A splash of water on string, tiny ground and a sword: scrub the thread and the ground with a splash until it is spotless and pure.", "reading": "KET-SOO (けつ): a pure white kettle sooo clean." },
-  "k:傘": { "meanings": ["umbrella"], "asked": "on", "meaning": "A roof with four people tucked under it, and a cross for the handle: an umbrella.", "reading": "SAHN (さん): the umbrella keeps off the SUN (さん)." },
-  "k:麗": { "meanings": ["lovely", "graceful"], "asked": "on", "meaning": "A pair of deer under a line and a lean-to: two graceful deer standing in a lovely meadow.", "reading": "RAY (れい): a ray of light on the lovely deer." },
-  "k:綺": { "meanings": ["fine silk", "beautiful"], "asked": "on", "meaning": "A string, a big person and a hook: a big spool of silk string woven into fine, beautiful cloth.", "reading": "KEE (き): a golden KEY hangs on the silk." },
-  "k:監": { "meanings": ["oversee", "supervise"], "asked": "on", "meaning": "A retainer stands over a dish with a pair of eyes: he oversees the feast and supervises every serving.", "reading": "KAHN (かん): the overseer says 'can' (かん) I check that?" },
-  "k:閣": { "meanings": ["tower", "palace"], "asked": "on", "meaning": "A gate, a dragging foot and a mouth: after the long trek through the gate, you shout at a tall palace tower.", "reading": "KAH-KOO (かく): a cuckoo calls from the tower." }
+ "r:鹿": {
+  "meanings": [
+   "deer"
+  ],
+  "meaning": "A deer with antlers on top and four legs below, standing under a roof of branches."
+ },
+ "k:微": {
+  "meanings": [
+   "delicate",
+   "slight"
+  ],
+  "asked": "on",
+  "meaning": "A mountain, a step and a whip: a delicate, slight touch is all you need to coax a mountain climber along one step at a time.",
+  "reading": "BEE (び): a bee is delicate and slight."
+ },
+ "k:妙": {
+  "meanings": [
+   "exquisite",
+   "mysterious"
+  ],
+  "asked": "on",
+  "meaning": "A woman with a slash of tiny stitches: her exquisite needlework looks almost mysterious.",
+  "reading": "MYOH (みょう): 'me-oh!' the cat says, with an exquisite purr."
+ },
+ "k:奇": {
+  "meanings": [
+   "odd",
+   "strange"
+  ],
+  "asked": "on",
+  "meaning": "A big person with a hook and a mouth on one line: one big mouth hooked on a line is an odd sight.",
+  "reading": "KEE (き): the odd KEY floats in the sky."
+ },
+ "k:稚": {
+  "meanings": [
+   "immature",
+   "childish"
+  ],
+  "asked": "on",
+  "meaning": "Grain and a short-tailed bird: a chick pecking at grain is still immature.",
+  "reading": "CHEE (ち): a young chick goes 'chee!' (ち)."
+ },
+ "k:潔": {
+  "meanings": [
+   "clean",
+   "righteous",
+   "undefiled"
+  ],
+  "asked": "on",
+  "meaning": "A splash of water on string, tiny ground and a sword: scrub the thread and the ground with a splash until it is spotless and pure.",
+  "reading": "KET-SOO (けつ): a pure white kettle sooo clean."
+ },
+ "k:傘": {
+  "meanings": [
+   "umbrella"
+  ],
+  "asked": "on",
+  "meaning": "A roof with four people tucked under it, and a cross for the handle: an umbrella.",
+  "reading": "SAHN (さん): the umbrella keeps off the SUN (さん)."
+ },
+ "k:麗": {
+  "meanings": [
+   "lovely",
+   "graceful"
+  ],
+  "asked": "on",
+  "meaning": "A pair of deer under a line and a lean-to: two graceful deer standing in a lovely meadow.",
+  "reading": "RAY (れい): a ray of light on the lovely deer."
+ },
+ "k:綺": {
+  "meanings": [
+   "fine silk",
+   "beautiful"
+  ],
+  "asked": "on",
+  "meaning": "A string, a big person and a hook: a big spool of silk string woven into fine, beautiful cloth.",
+  "reading": "KEE (き): a golden KEY hangs on the silk."
+ },
+ "k:監": {
+  "meanings": [
+   "oversee",
+   "supervise"
+  ],
+  "asked": "on",
+  "meaning": "A retainer stands over a dish with a pair of eyes: he oversees the feast and supervises every serving.",
+  "reading": "KAHN (かん): the overseer says 'can' (かん) I check that?"
+ },
+ "k:閣": {
+  "meanings": [
+   "cabinet",
+   "palace",
+   "tall building"
+  ],
+  "asked": "on",
+  "meaning": "A gate, a dragging foot and a mouth: after the long trek through the gate, you shout at a tall palace tower.",
+  "reading": "KAH-KOO (かく): a cuckoo calls from the tower."
+ }
 }

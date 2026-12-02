@@ -1,12 +1,90 @@
 {
-  "k:騎": { "meanings": ["horseback riding", "equestrian"], "asked": "on", "meaning": "A horse with a big person on top, a mouth shouting and a hook for the reins: you ride the horse, yelling.", "reading": "KEE (き): you ride the horse with a KEY in the ignition." },
-  "k:蛇": { "meanings": ["snake", "serpent"], "asked": "on", "meaning": "A bug, a spoon and a canopy: a long bug that slithers under a canopy and scoops up food is a snake.", "reading": "JAH (じゃ): 'JAH!' hisses the snake." },
-  "k:餓": { "meanings": ["starve", "famine"], "asked": "on", "meaning": "A meal, a hook and a spear in the hand: you need a hook and a spear to get any meal when you starve.", "reading": "GAH (が): GAH, I'm starving!" },
-  "k:辱": { "meanings": ["humiliate", "shame"], "asked": "on", "meaning": "A garment, a cliff and an inch: your garment slips an inch at the cliff edge and you are humiliated.", "reading": "JOH-koo (じょく): a cruel JOKE humiliates me." },
-  "k:迅": { "meanings": ["swift", "fast"], "asked": "on", "meaning": "A road and a cross: a swift runner crosses the road in a flash.", "reading": "JEEN (じん): swift JEANs sprint down the road." },
-  "k:鉢": { "meanings": ["bowl", "pot"], "asked": "on", "meaning": "Gold, a tree and a line: a gold bowl balanced on a wooden stand.", "reading": "HAH-chee (はち): a bowl of HATCHing eggs." },
-  "k:蚊": { "meanings": ["mosquito"], "asked": "on", "meaning": "A bug and a tattoo: the bug with stripy tattoos is a mosquito.", "reading": "BOON (ぶん): the mosquito goes BOON, BOON." },
-  "k:霜": { "meanings": ["frost"], "asked": "on", "meaning": "Rain, a tree and an eye: rain freezes on the tree and your eye sees frost.", "reading": "SOH (そう): the frost spoiled the SEW-ing." },
-  "k:礎": { "meanings": ["cornerstone", "foundation"], "asked": "on", "meaning": "A stone, a mouth and a roll of cloth under a tree: the stone under the tree, with a ceremony speech, is the cornerstone.", "reading": "SOH (そ): SO, here is the cornerstone." },
-  "k:唯": { "meanings": ["only", "solely"], "asked": "on", "meaning": "A mouth and a short-tailed bird: only one bird gets to speak.", "reading": "YOO-ee (ゆい): YOU-EE, only you." }
+ "k:騎": {
+  "meanings": [
+   "horseback riding",
+   "equestrian"
+  ],
+  "asked": "on",
+  "meaning": "A horse with a big person on top, a mouth shouting and a hook for the reins: you ride the horse, yelling.",
+  "reading": "KEE (き): you ride the horse with a KEY in the ignition."
+ },
+ "k:蛇": {
+  "meanings": [
+   "snake",
+   "serpent"
+  ],
+  "asked": "on",
+  "meaning": "A bug, a spoon and a canopy: a long bug that slithers under a canopy and scoops up food is a snake.",
+  "reading": "JAH (じゃ): 'JAH!' hisses the snake."
+ },
+ "k:餓": {
+  "meanings": [
+   "starve",
+   "famine"
+  ],
+  "asked": "on",
+  "meaning": "A meal, a hook and a spear in the hand: you need a hook and a spear to get any meal when you starve.",
+  "reading": "GAH (が): GAH, I'm starving!"
+ },
+ "k:辱": {
+  "meanings": [
+   "humiliate",
+   "shame"
+  ],
+  "asked": "on",
+  "meaning": "A garment, a cliff and an inch: your garment slips an inch at the cliff edge and you are humiliated.",
+  "reading": "JOH-koo (じょく): a cruel JOKE humiliates me."
+ },
+ "k:迅": {
+  "meanings": [
+   "swift",
+   "fast"
+  ],
+  "asked": "on",
+  "meaning": "A road and a cross: a swift runner crosses the road in a flash.",
+  "reading": "JEEN (じん): swift JEANs sprint down the road."
+ },
+ "k:鉢": {
+  "meanings": [
+   "bowl",
+   "pot"
+  ],
+  "asked": "on",
+  "meaning": "Gold, a tree and a line: a gold bowl balanced on a wooden stand.",
+  "reading": "HAH-chee (はち): a bowl of HATCHing eggs."
+ },
+ "k:蚊": {
+  "meanings": [
+   "mosquito"
+  ],
+  "asked": "on",
+  "meaning": "A bug and a tattoo: the bug with stripy tattoos is a mosquito.",
+  "reading": "BOON (ぶん): the mosquito goes BOON, BOON."
+ },
+ "k:霜": {
+  "meanings": [
+   "frost"
+  ],
+  "asked": "on",
+  "meaning": "Rain, a tree and an eye: rain freezes on the tree and your eye sees frost.",
+  "reading": "SOH (そう): the frost spoiled the SEW-ing."
+ },
+ "k:礎": {
+  "meanings": [
+   "cornerstone",
+   "foundation"
+  ],
+  "asked": "on",
+  "meaning": "A stone, a mouth and a roll of cloth under a tree: the stone under the tree, with a ceremony speech, is the cornerstone.",
+  "reading": "SOH (そ): SO, here is the cornerstone."
+ },
+ "k:唯": {
+  "meanings": [
+   "only",
+   "solely"
+  ],
+  "asked": "on",
+  "meaning": "A mouth and a short-tailed bird: only one bird gets to speak.",
+  "reading": "YOO-ee (ゆい): YOU-EE, only you."
+ }
 }

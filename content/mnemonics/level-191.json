@@ -1,7 +1,7 @@
 {
  "k:嘱": {
   "meanings": [
-   "entrust",
+   "commission",
    "request"
   ],
   "asked": "on",
@@ -10,8 +10,8 @@
  },
  "k:迭": {
   "meanings": [
-   "transfer",
-   "replace"
+   "replace",
+   "alternate"
   ],
   "asked": "on",
   "meaning": "A road, a lost arrow and a big person: a person marching off down the road is replaced by another.",
@@ -19,8 +19,8 @@
  },
  "k:椎": {
   "meanings": [
-   "spine",
-   "vertebra"
+   "vertebra",
+   "mallet"
   ],
   "asked": "on",
   "meaning": "A tree and a short-tailed bird: a bird perched on a tree-like column, your spine.",
@@ -80,8 +80,8 @@
  },
  "k:暁": {
   "meanings": [
-   "dawn",
-   "daybreak"
+   "daybreak",
+   "in the event"
   ],
   "asked": "on",
   "meaning": "The sun above a tall man standing on a base: the sun rises behind a figure at dawn.",

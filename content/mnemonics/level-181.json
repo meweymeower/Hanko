@@ -1,12 +1,91 @@
 {
-  "k:癒": {"meanings": ["healing", "cure"], "asked": "on", "meaning": "A knife, the moon and a heart under a roof in the sickbed: a gentle heart under a moonlit roof heals the patient without even using the knife.", "reading": "YOO (ゆ): 'you' will be healed."},
-  "k:郭": {"meanings": ["enclosure", "quarters"], "asked": "on", "meaning": "A mouth, a hook and a lid, a child and a mound: a walled-in town where the children are kept inside the enclosure.", "reading": "KAH-koo (かく): the enclosure's guard says 'KAH-koo, keep out!'"},
-  "k:尿": {"meanings": ["urine"], "asked": "on", "meaning": "A sprawled body with water coming out: that is urine.", "reading": "NYOH (にょう): 'NYO!' the sprawled man hurries to the toilet."},
-  "k:賓": {"meanings": ["guest", "VIP"], "asked": "on", "meaning": "A shell for money, an eye, legs and a tiny canopy: a guest of honor arrives with money under the canopy, with every eye on him.", "reading": "HEEN (ひん): the guest of honor wears a fancy PIN."},
-  "k:虜": {"meanings": ["captive", "prisoner"], "asked": "on", "meaning": "A tiger-stripe, a field and power: a captive is dragged off by force, kept in a field like a beast.", "reading": "RYOH (りょ): the captive begs 'REE-oh, let me out!'"},
-  "k:憾": {"meanings": ["regret", "remorse"], "asked": "on", "meaning": "A heart on the left with a mouth, a slash and a halberd: you feel remorse after your mouth cuts someone like a weapon.", "reading": "KAHN (かん): the regretful can, 'CAN you forgive me?'"},
-  "k:弥": {"meanings": ["increasingly", "all the more"], "asked": "on", "meaning": "A bow, a slash and a tiny hook: you pull the bow back a tiny bit more, then more, increasingly tight.", "reading": "MEE (み): 'me! me!' you shout, wanting it all the more."},
-  "k:粗": {"meanings": ["coarse", "rough"], "asked": "on", "meaning": "Rice with an eye over a line: coarse rice with husks so rough you can see them.", "reading": "SOH (そ): 'so, so' rough rice."},
-  "k:循": {"meanings": ["follow", "sequence"], "asked": "on", "meaning": "A step, a cross and an eye under a cliff: you follow the steps in order, one after another, keeping your eye on each.", "reading": "JOON (じゅん): 'June, July' follow in sequence."},
-  "k:凝": {"meanings": ["congeal", "be absorbed"], "asked": "on", "meaning": "Ice, an arrow and a spoon: stir with a spoon, an arrow stops in the ice and everything congeals.", "reading": "GYOH (ぎょう): 'GEE-oh!' you gasp as it freezes solid."}
+ "k:癒": {
+  "meanings": [
+   "healing",
+   "cure"
+  ],
+  "asked": "on",
+  "meaning": "A knife, the moon and a heart under a roof in the sickbed: a gentle heart under a moonlit roof heals the patient without even using the knife.",
+  "reading": "YOO (ゆ): 'you' will be healed."
+ },
+ "k:郭": {
+  "meanings": [
+   "enclosure",
+   "quarters"
+  ],
+  "asked": "on",
+  "meaning": "A mouth, a hook and a lid, a child and a mound: a walled-in town where the children are kept inside the enclosure.",
+  "reading": "KAH-koo (かく): the enclosure's guard says 'KAH-koo, keep out!'"
+ },
+ "k:尿": {
+  "meanings": [
+   "urine"
+  ],
+  "asked": "on",
+  "meaning": "A sprawled body with water coming out: that is urine.",
+  "reading": "NYOH (にょう): 'NYO!' the sprawled man hurries to the toilet."
+ },
+ "k:賓": {
+  "meanings": [
+   "VIP",
+   "honored guest"
+  ],
+  "asked": "on",
+  "meaning": "A shell for money, an eye, legs and a tiny canopy: a guest of honor arrives with money under the canopy, with every eye on him.",
+  "reading": "HEEN (ひん): the guest of honor wears a fancy PIN."
+ },
+ "k:虜": {
+  "meanings": [
+   "captive",
+   "prisoner"
+  ],
+  "asked": "on",
+  "meaning": "A tiger-stripe, a field and power: a captive is dragged off by force, kept in a field like a beast.",
+  "reading": "RYOH (りょ): the captive begs 'REE-oh, let me out!'"
+ },
+ "k:憾": {
+  "meanings": [
+   "remorse",
+   "be sorry"
+  ],
+  "asked": "on",
+  "meaning": "A heart on the left with a mouth, a slash and a halberd: you feel remorse after your mouth cuts someone like a weapon.",
+  "reading": "KAHN (かん): the regretful can, 'CAN you forgive me?'"
+ },
+ "k:弥": {
+  "meanings": [
+   "increasingly",
+   "all the more"
+  ],
+  "asked": "on",
+  "meaning": "A bow, a slash and a tiny hook: you pull the bow back a tiny bit more, then more, increasingly tight.",
+  "reading": "MEE (み): 'me! me!' you shout, wanting it all the more."
+ },
+ "k:粗": {
+  "meanings": [
+   "coarse",
+   "rough"
+  ],
+  "asked": "on",
+  "meaning": "Rice with an eye over a line: coarse rice with husks so rough you can see them.",
+  "reading": "SOH (そ): 'so, so' rough rice."
+ },
+ "k:循": {
+  "meanings": [
+   "circulate",
+   "sequence"
+  ],
+  "asked": "on",
+  "meaning": "A step, a cross and an eye under a cliff: you follow the steps in order, one after another, keeping your eye on each.",
+  "reading": "JOON (じゅん): 'June, July' follow in sequence."
+ },
+ "k:凝": {
+  "meanings": [
+   "congeal",
+   "be absorbed"
+  ],
+  "asked": "on",
+  "meaning": "Ice, an arrow and a spoon: stir with a spoon, an arrow stops in the ice and everything congeals.",
+  "reading": "GYOH (ぎょう): 'GEE-oh!' you gasp as it freezes solid."
+ }
 }

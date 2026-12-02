@@ -1,8 +1,8 @@
 {
  "k:忌": {
   "meanings": [
-   "mourning",
-   "abhor"
+   "abhor",
+   "death anniversary"
   ],
   "asked": "on",
   "meaning": "A snake-curled self over a heart: a heart curled up in mourning, abhorring death.",
@@ -10,7 +10,8 @@
  },
  "k:沙": {
   "meanings": [
-   "sand"
+   "fine sand",
+   "grit"
   ],
   "asked": "on",
   "meaning": "Water beside a small drop: tiny drops of water in the sand.",
@@ -45,8 +46,9 @@
  },
  "k:篤": {
   "meanings": [
-   "kind",
-   "fervent"
+   "fervent",
+   "earnest",
+   "serious"
   ],
   "asked": "on",
   "meaning": "Bamboo, a fire and a horse: a fervent rider, bamboo whip over a galloping horse.",
@@ -71,8 +73,8 @@
  },
  "k:堪": {
   "meanings": [
-   "endure",
-   "withstand"
+   "withstand",
+   "support"
   ],
   "asked": "on",
   "meaning": "Soil, a person and a box with sweetness: you stand on the ground and withstand the sweet box falling.",

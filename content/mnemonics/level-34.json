@@ -1,15 +1,109 @@
 {
-  "r:⻏": { "meanings": ["town on right"], "meaning": "A little flag-shaped town gate drawn small on the right side." },
-  "r:衣": { "meanings": ["garment"], "meaning": "A robe with a collar at the top and sleeves flowing down on either side." },
-  "r:爪": { "meanings": ["talons"], "meaning": "Three curved talons hanging down like a bird's claw." },
-  "k:部": { "meanings": ["section", "department"], "asked": "on", "meaning": "Standing, a mouth and a town on the right: each section of the town has one speaker standing up.", "reading": "BOO (ぶ): the section boos." },
-  "k:相": { "meanings": ["mutual", "together"], "asked": "on", "meaning": "A tree and an eye: two people look at each other across a tree, a mutual stare.", "reading": "SOH (そう): 'So?' they both say." },
-  "k:定": { "meanings": ["determine", "fix"], "asked": "on", "meaning": "A canopy over a roll of cloth: you determine where the cloth goes under the canopy.", "reading": "TAY (てい): 'Tay' determines the rules." },
-  "k:実": { "meanings": ["reality", "fruit"], "asked": "on", "meaning": "A canopy, a samurai and a big person: the reality under the canopy is a fruit-bearing seed.", "reading": "JEE-TSOO (じつ): 'Gee, two!' the reality is two seeds." },
-  "k:表": { "meanings": ["surface", "chart"], "asked": "on", "meaning": "A samurai in a garment: the surface of the garment shows his chart.", "reading": "HYOH (ひょう): a hyo chart." },
-  "k:要": { "meanings": ["need", "essence"], "asked": "on", "meaning": "A basket over a woman: the woman needs the basket, the essence of her day.", "reading": "YOH (よう): 'Yo!' I need that." },
-  "k:和": { "meanings": ["harmony", "peace"], "asked": "on", "meaning": "Grain and a mouth: a mouth eating grain in harmony.", "reading": "WAH (わ): 'Wah!' says everyone, delighted with the harmony." },
-  "k:受": { "meanings": ["accept", "receive"], "asked": "kun", "meaning": "Talons over a cover and a claw: talons reach down under a cover to accept a gift.", "reading": "OO (う): 'Oo!' you say as you accept it." },
-  "k:予": { "meanings": ["beforehand"], "asked": "on", "meaning": "A kink with a line and a hook: you hook the line beforehand to prepare.", "reading": "YOH (よ): 'Yo!' you say beforehand." },
-  "k:勝": { "meanings": ["victory", "win"], "asked": "on", "meaning": "The moon, a big pair of twins and power: the winner uses power under the moon for victory.", "reading": "SHOH (しょう): the show ends in victory." }
+ "r:⻏": {
+  "meanings": [
+   "town on right"
+  ],
+  "meaning": "A little flag-shaped town gate drawn small on the right side."
+ },
+ "r:衣": {
+  "meanings": [
+   "garment"
+  ],
+  "meaning": "A robe with a collar at the top and sleeves flowing down on either side."
+ },
+ "r:爪": {
+  "meanings": [
+   "talons"
+  ],
+  "meaning": "Three curved talons hanging down like a bird's claw."
+ },
+ "k:部": {
+  "meanings": [
+   "section",
+   "department"
+  ],
+  "asked": "on",
+  "meaning": "Standing, a mouth and a town on the right: each section of the town has one speaker standing up.",
+  "reading": "BOO (ぶ): the section boos."
+ },
+ "k:相": {
+  "meanings": [
+   "mutual",
+   "together"
+  ],
+  "asked": "on",
+  "meaning": "A tree and an eye: two people look at each other across a tree, a mutual stare.",
+  "reading": "SOH (そう): 'So?' they both say."
+ },
+ "k:定": {
+  "meanings": [
+   "determine",
+   "fix"
+  ],
+  "asked": "on",
+  "meaning": "A canopy over a roll of cloth: you determine where the cloth goes under the canopy.",
+  "reading": "TAY (てい): 'Tay' determines the rules."
+ },
+ "k:実": {
+  "meanings": [
+   "reality",
+   "fruit"
+  ],
+  "asked": "on",
+  "meaning": "A canopy, a samurai and a big person: the reality under the canopy is a fruit-bearing seed.",
+  "reading": "JEE-TSOO (じつ): 'Gee, two!' the reality is two seeds."
+ },
+ "k:表": {
+  "meanings": [
+   "surface",
+   "chart"
+  ],
+  "asked": "on",
+  "meaning": "A samurai in a garment: the surface of the garment shows his chart.",
+  "reading": "HYOH (ひょう): a hyo chart."
+ },
+ "k:要": {
+  "meanings": [
+   "need",
+   "essence"
+  ],
+  "asked": "on",
+  "meaning": "A basket over a woman: the woman needs the basket, the essence of her day.",
+  "reading": "YOH (よう): 'Yo!' I need that."
+ },
+ "k:和": {
+  "meanings": [
+   "harmony",
+   "peace"
+  ],
+  "asked": "on",
+  "meaning": "Grain and a mouth: a mouth eating grain in harmony.",
+  "reading": "WAH (わ): 'Wah!' says everyone, delighted with the harmony."
+ },
+ "k:受": {
+  "meanings": [
+   "accept",
+   "receive"
+  ],
+  "asked": "kun",
+  "meaning": "Talons over a cover and a claw: talons reach down under a cover to accept a gift.",
+  "reading": "OO (う): 'Oo!' you say as you accept it."
+ },
+ "k:予": {
+  "meanings": [
+   "beforehand"
+  ],
+  "asked": "on",
+  "meaning": "A kink with a line and a hook: you hook the line beforehand to prepare.",
+  "reading": "YOH (よ): 'Yo!' you say beforehand."
+ },
+ "k:勝": {
+  "meanings": [
+   "victory",
+   "win"
+  ],
+  "asked": "on",
+  "meaning": "The moon, a big pair of twins and power: the winner uses power under the moon for victory.",
+  "reading": "SHOH (しょう): the show ends in victory."
+ }
 }

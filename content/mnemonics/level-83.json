@@ -1,12 +1,93 @@
 {
-  "k:復": { "meanings": ["restore", "return"], "asked": "on", "meaning": "A step, a dragging foot and a sun: you step and drag your foot back toward the sun, restoring your old path.", "reading": "FOO-koo (ふく): put on your FOO-koo clothes again, restored." },
-  "k:針": { "meanings": ["needle", "pin"], "asked": "on", "meaning": "Gold and a cross: a thin cross of gold is a sewing pin.", "reading": "SHIN (しん): the needle goes in your SHIN (しん)." },
-  "k:接": { "meanings": ["contact", "adjoin"], "asked": "on", "meaning": "A hand on left, a standing person and a woman: a hand on left reaches to touch a woman standing there, making contact.", "reading": "SET-soo (せつ): contact, then SET the 'sue' at the table." },
-  "k:河": { "meanings": ["river", "stream"], "asked": "on", "meaning": "A splash, a mouth and a hook: a splash flows from a mouth along the hook of a big river.", "reading": "KAH (か): the river runs by the CAR (か)." },
-  "k:印": { "meanings": ["stamp", "seal"], "asked": "on", "meaning": "A pole and a seal: bring the pole of the stamp down on the seal.", "reading": "EEN (いん): the stamp leaves an INN (いん) mark." },
-  "k:占": { "meanings": ["fortune-telling", "divining"], "asked": "on", "meaning": "A signpost and a mouth: the fortune-teller reads the signpost and tells the future with her mouth.", "reading": "SEN (せん): the fortune-teller sees the SEN-ding future." },
-  "k:郵": { "meanings": ["mail", "post"], "asked": "on", "meaning": "A pole, a slash, a line and a village on the right: the mailman rides a pole to each village with the mail.", "reading": "YOO (ゆう): 'YOU've got mail!'" },
-  "k:刺": { "meanings": ["thorn", "pierce"], "asked": "on", "meaning": "A pole, cloth, legs, a tree and a knife: a thorn is a tree's knife that pierces the cloth.", "reading": "SHEE (し): the thorn pierces, 'she!'" },
-  "k:貯": { "meanings": ["savings", "store"], "asked": "on", "meaning": "A shell and a canopy, with a hook: you hook your shells under the canopy as savings.", "reading": "CHOH (ちょ): 'CHO!' the piggy bank takes your savings." },
-  "k:筆": { "meanings": ["writing brush", "handwriting"], "asked": "on", "meaning": "Bamboo and a brush: a writing brush has a bamboo handle.", "reading": "HEE-tsoo (ひつ): the writing brush goes 'HEAT-sue'." }
+ "k:復": {
+  "meanings": [
+   "restore",
+   "return"
+  ],
+  "asked": "on",
+  "meaning": "A step, a dragging foot and a sun: you step and drag your foot back toward the sun, restoring your old path.",
+  "reading": "FOO-koo (ふく): put on your FOO-koo clothes again, restored."
+ },
+ "k:針": {
+  "meanings": [
+   "needle",
+   "pin"
+  ],
+  "asked": "on",
+  "meaning": "Gold and a cross: a thin cross of gold is a sewing pin.",
+  "reading": "SHIN (しん): the needle goes in your SHIN (しん)."
+ },
+ "k:接": {
+  "meanings": [
+   "contact",
+   "adjoin"
+  ],
+  "asked": "on",
+  "meaning": "A hand on left, a standing person and a woman: a hand on left reaches to touch a woman standing there, making contact.",
+  "reading": "SET-soo (せつ): contact, then SET the 'sue' at the table."
+ },
+ "k:河": {
+  "meanings": [
+   "large river",
+   "Yellow River"
+  ],
+  "asked": "on",
+  "meaning": "A splash, a mouth and a hook: a splash flows from a mouth along the hook of a big river.",
+  "reading": "KAH (か): the river runs by the CAR (か)."
+ },
+ "k:印": {
+  "meanings": [
+   "stamp",
+   "mark",
+   "imprint"
+  ],
+  "asked": "on",
+  "meaning": "A pole and a seal: bring the pole of the stamp down on the seal.",
+  "reading": "EEN (いん): the stamp leaves an INN (いん) mark."
+ },
+ "k:占": {
+  "meanings": [
+   "fortune-telling",
+   "divining"
+  ],
+  "asked": "on",
+  "meaning": "A signpost and a mouth: the fortune-teller reads the signpost and tells the future with her mouth.",
+  "reading": "SEN (せん): the fortune-teller sees the SEN-ding future."
+ },
+ "k:郵": {
+  "meanings": [
+   "mail",
+   "post"
+  ],
+  "asked": "on",
+  "meaning": "A pole, a slash, a line and a village on the right: the mailman rides a pole to each village with the mail.",
+  "reading": "YOO (ゆう): 'YOU've got mail!'"
+ },
+ "k:刺": {
+  "meanings": [
+   "thorn",
+   "pierce"
+  ],
+  "asked": "on",
+  "meaning": "A pole, cloth, legs, a tree and a knife: a thorn is a tree's knife that pierces the cloth.",
+  "reading": "SHEE (し): the thorn pierces, 'she!'"
+ },
+ "k:貯": {
+  "meanings": [
+   "savings",
+   "store"
+  ],
+  "asked": "on",
+  "meaning": "A shell and a canopy, with a hook: you hook your shells under the canopy as savings.",
+  "reading": "CHOH (ちょ): 'CHO!' the piggy bank takes your savings."
+ },
+ "k:筆": {
+  "meanings": [
+   "writing brush",
+   "handwriting"
+  ],
+  "asked": "on",
+  "meaning": "Bamboo and a brush: a writing brush has a bamboo handle.",
+  "reading": "HEE-tsoo (ひつ): the writing brush goes 'HEAT-sue'."
+ }
 }

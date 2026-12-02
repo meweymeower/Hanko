@@ -1,19 +1,120 @@
 {
-  "r:虫": { "meanings": ["bug"], "meaning": "A little bug with a body and a tail." },
-  "r:豕": { "meanings": ["pig"], "meaning": "A pig with a lid on its back and bristles down the side." },
-  "r:風": { "meanings": ["gust"], "meaning": "A sail catching a gust of wind with a bug inside." },
-  "r:氏": { "meanings": ["clan"], "meaning": "A banner flapping on a pole, the flag of a clan." },
-  "r:糸": { "meanings": ["string"], "meaning": "Twisted string with little loose ends." },
-  "r:黒": { "meanings": ["soot"], "meaning": "A village covered in black soot from the fires beneath it." },
-  "r:灬": { "meanings": ["embers"], "meaning": "Four little embers glowing along the bottom." },
-
-  "k:強": { "meanings": ["strong"], "asked": "on", "meaning": "A bow, an elbow and a bug: even a bug can be strong with a bow.", "reading": "KYO (きょう): 'KYO!' the strong one shouts." },
-  "k:以": { "meanings": ["by means of", "from"], "asked": "on", "meaning": "A pole, a person and a dot: by means of a person's step.", "reading": "EE (い): 'eee', I did it myself." },
-  "k:家": { "meanings": ["house", "home", "family"], "asked": "kun", "meaning": "A pig under a canopy: house and home, as in ancient farms.", "reading": "EE-EH (いえ): 'ee, eh!' this is my house." },
-  "k:教": { "meanings": ["teach"], "asked": "kun", "meaning": "A child, a cane and a whip: the old teacher teaches the child.", "reading": "OH-SHEE (おし): 'oh, she' teaches." },
-  "k:週": { "meanings": ["week"], "asked": "on", "meaning": "A road around a frame, with ground and a mouth: the week goes around the calendar.", "reading": "SHOE (しゅう): a new pair of SHOES each week." },
-  "k:風": { "meanings": ["wind", "style"], "asked": "kun", "meaning": "The gust radical: a sail with a bug swept in the wind.", "reading": "KAH-ZEH (かぜ): 'car's eh!' the wind blew." },
-  "k:紙": { "meanings": ["paper"], "asked": "kun", "meaning": "String, a clan flag and a tiny sprout: paper is made from fibers and tied in the clan's flag.", "reading": "KAH-MEE (かみ): 'comb me' with the paper." },
-  "k:黒": { "meanings": ["black"], "asked": "kun", "meaning": "The soot radical alone: everything turns black.", "reading": "KOO-ROH (くろ): 'crow' is black." },
-  "k:夏": { "meanings": ["summer"], "asked": "kun", "meaning": "A line, a nose and a dragging foot: dragging your nose through the sticky summer.", "reading": "NAH-TSOO (なつ): 'not sue!' it's summer." }
+ "r:虫": {
+  "meanings": [
+   "bug"
+  ],
+  "meaning": "A little bug with a body and a tail."
+ },
+ "r:豕": {
+  "meanings": [
+   "pig"
+  ],
+  "meaning": "A pig with a lid on its back and bristles down the side."
+ },
+ "r:風": {
+  "meanings": [
+   "gust"
+  ],
+  "meaning": "A sail catching a gust of wind with a bug inside."
+ },
+ "r:氏": {
+  "meanings": [
+   "clan"
+  ],
+  "meaning": "A banner flapping on a pole, the flag of a clan."
+ },
+ "r:糸": {
+  "meanings": [
+   "string"
+  ],
+  "meaning": "Twisted string with little loose ends."
+ },
+ "r:黒": {
+  "meanings": [
+   "soot"
+  ],
+  "meaning": "A village covered in black soot from the fires beneath it."
+ },
+ "r:灬": {
+  "meanings": [
+   "embers"
+  ],
+  "meaning": "Four little embers glowing along the bottom."
+ },
+ "k:強": {
+  "meanings": [
+   "strong"
+  ],
+  "asked": "on",
+  "meaning": "A bow, an elbow and a bug: even a bug can be strong with a bow.",
+  "reading": "KYO (きょう): 'KYO!' the strong one shouts."
+ },
+ "k:以": {
+  "meanings": [
+   "by means of",
+   "from"
+  ],
+  "asked": "on",
+  "meaning": "A pole, a person and a dot: by means of a person's step.",
+  "reading": "EE (い): 'eee', I did it myself."
+ },
+ "k:家": {
+  "meanings": [
+   "house",
+   "home",
+   "family"
+  ],
+  "asked": "kun",
+  "meaning": "A pig under a canopy: house and home, as in ancient farms.",
+  "reading": "EE-EH (いえ): 'ee, eh!' this is my house."
+ },
+ "k:教": {
+  "meanings": [
+   "teach"
+  ],
+  "asked": "kun",
+  "meaning": "A child, a cane and a whip: the old teacher teaches the child.",
+  "reading": "OH-SHEE (おし): 'oh, she' teaches."
+ },
+ "k:週": {
+  "meanings": [
+   "week"
+  ],
+  "asked": "on",
+  "meaning": "A road around a frame, with ground and a mouth: the week goes around the calendar.",
+  "reading": "SHOE (しゅう): a new pair of SHOES each week."
+ },
+ "k:風": {
+  "meanings": [
+   "wind",
+   "style"
+  ],
+  "asked": "kun",
+  "meaning": "The gust radical: a sail with a bug swept in the wind.",
+  "reading": "KAH-ZEH (かぜ): 'car's eh!' the wind blew."
+ },
+ "k:紙": {
+  "meanings": [
+   "paper"
+  ],
+  "asked": "kun",
+  "meaning": "String, a clan flag and a tiny sprout: paper is made from fibers and tied in the clan's flag.",
+  "reading": "KAH-MEE (かみ): 'comb me' with the paper."
+ },
+ "k:黒": {
+  "meanings": [
+   "black"
+  ],
+  "asked": "kun",
+  "meaning": "The soot radical alone: everything turns black.",
+  "reading": "KOO-ROH (くろ): 'crow' is black."
+ },
+ "k:夏": {
+  "meanings": [
+   "summer"
+  ],
+  "asked": "kun",
+  "meaning": "A line, a nose and a dragging foot: dragging your nose through the sticky summer.",
+  "reading": "NAH-TSOO (なつ): 'not sue!' it's summer."
+ }
 }

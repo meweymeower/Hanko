@@ -1,12 +1,89 @@
 {
-  "k:駐": { "meanings": ["park"], "asked": "on", "meaning": "A king's horse with a dot: the king's horse is parked and stays put.", "reading": "CHOO (ちゅう): CHEW the grass while parked." },
-  "k:薄": { "meanings": ["thin"], "asked": "kun", "meaning": "Grass, splash, a cross, a field, an inch and a dot: thin tea with grass floating in a splash over a field.", "reading": "OO-SOO (うす): 'OOH, SO thin!'" },
-  "k:柱": { "meanings": ["pillar"], "asked": "on", "meaning": "A tree with a dot and a king: the king's tree-trunk is the pillar.", "reading": "CHOO (ちゅう): CHEW at the base of the pillar." },
-  "k:殿": { "meanings": ["mansion", "hall"], "asked": "on", "meaning": "A sprawl with a pole, legs, a club and a desk: the lord sprawls in his mansion, with a club and a desk by the door.", "reading": "DEN (でん): the mansion is a DEN." },
-  "k:鋭": { "meanings": ["sharp"], "asked": "on", "meaning": "Gold, a mouth and stilts with legs: a golden blade on stilts is very sharp.", "reading": "AY (えい): AY! it's sharp." },
-  "k:包": { "meanings": ["wrap"], "asked": "on", "meaning": "A wrap around a coiled self: wrap yourself up like a coil.", "reading": "HOH (ほう): HO-HO, wrapped gifts." },
-  "k:衣": { "meanings": ["clothes"], "asked": "on", "meaning": "A lid on a garment: a coat with a lid is your clothes.", "reading": "EE (い): 'EE! my clothes!'" },
-  "k:炭": { "meanings": ["charcoal"], "asked": "on", "meaning": "A flame under a mountain on a cliff: burned wood from the mountain's cliff becomes charcoal.", "reading": "TAHN (たん): TAN charcoal." },
-  "k:鉱": { "meanings": ["ore"], "asked": "on", "meaning": "Gold, an elbow and a lean-to: miners find the gold ore in a lean-to dug into rock.", "reading": "KOH (こう): COKE can made from ore." },
-  "k:伺": { "meanings": ["visit", "inquire"], "asked": "on", "meaning": "A leaning person, a hook and a mouth: a person leans in at the door and asks to visit.", "reading": "SHEE (し): SHE comes to inquire." }
+ "k:駐": {
+  "meanings": [
+   "stationed",
+   "parking",
+   "resident"
+  ],
+  "asked": "on",
+  "meaning": "A king's horse with a dot: the king's horse is parked and stays put.",
+  "reading": "CHOO (ちゅう): CHEW the grass while parked."
+ },
+ "k:薄": {
+  "meanings": [
+   "dilute",
+   "weak",
+   "faint"
+  ],
+  "asked": "kun",
+  "meaning": "Grass, splash, a cross, a field, an inch and a dot: thin tea with grass floating in a splash over a field.",
+  "reading": "OO-SOO (うす): 'OOH, SO thin!'"
+ },
+ "k:柱": {
+  "meanings": [
+   "pillar"
+  ],
+  "asked": "on",
+  "meaning": "A tree with a dot and a king: the king's tree-trunk is the pillar.",
+  "reading": "CHOO (ちゅう): CHEW at the base of the pillar."
+ },
+ "k:殿": {
+  "meanings": [
+   "mansion",
+   "hall"
+  ],
+  "asked": "on",
+  "meaning": "A sprawl with a pole, legs, a club and a desk: the lord sprawls in his mansion, with a club and a desk by the door.",
+  "reading": "DEN (でん): the mansion is a DEN."
+ },
+ "k:鋭": {
+  "meanings": [
+   "sharp"
+  ],
+  "asked": "on",
+  "meaning": "Gold, a mouth and stilts with legs: a golden blade on stilts is very sharp.",
+  "reading": "AY (えい): AY! it's sharp."
+ },
+ "k:包": {
+  "meanings": [
+   "wrap"
+  ],
+  "asked": "on",
+  "meaning": "A wrap around a coiled self: wrap yourself up like a coil.",
+  "reading": "HOH (ほう): HO-HO, wrapped gifts."
+ },
+ "k:衣": {
+  "meanings": [
+   "garment",
+   "clothing"
+  ],
+  "asked": "on",
+  "meaning": "A lid on a garment: a coat with a lid is your clothes.",
+  "reading": "EE (い): 'EE! my clothes!'"
+ },
+ "k:炭": {
+  "meanings": [
+   "charcoal"
+  ],
+  "asked": "on",
+  "meaning": "A flame under a mountain on a cliff: burned wood from the mountain's cliff becomes charcoal.",
+  "reading": "TAHN (たん): TAN charcoal."
+ },
+ "k:鉱": {
+  "meanings": [
+   "ore"
+  ],
+  "asked": "on",
+  "meaning": "Gold, an elbow and a lean-to: miners find the gold ore in a lean-to dug into rock.",
+  "reading": "KOH (こう): COKE can made from ore."
+ },
+ "k:伺": {
+  "meanings": [
+   "inquire",
+   "pay respects"
+  ],
+  "asked": "on",
+  "meaning": "A leaning person, a hook and a mouth: a person leans in at the door and asks to visit.",
+  "reading": "SHEE (し): SHE comes to inquire."
+ }
 }

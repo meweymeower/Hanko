@@ -1,12 +1,93 @@
 {
-  "k:若": {"meanings": ["young"], "asked": "on", "meaning": "Grass with a slash, a line and a mouth: a young sprout, still green, chattering away.", "reading": "JAH-koo (じゃく): a JACK-oo tries to look young."},
-  "k:財": {"meanings": ["wealth", "assets"], "asked": "on", "meaning": "A shell with a hook and a line and a slash: money shells hooked onto a string make wealth.", "reading": "ZAI (ざい): a ZIGHT zipper holds your wealth."},
-  "k:易": {"meanings": ["easy"], "asked": "on", "meaning": "A sun above streamers that are wrapped up: a sunny day spent tying streamers is easy.", "reading": "EH-key (えき): EKE out an easy win."},
-  "k:徒": {"meanings": ["on foot", "follower"], "asked": "on", "meaning": "A step, the ground and a runner: you run along the ground, taking steps on foot.", "reading": "TOH (と): you go on foot with a TOE sticking out of your shoe."},
-  "k:忙": {"meanings": ["busy"], "asked": "on", "meaning": "A heart on the left with a lid on a dead man: a heart that is dying is a busy heart.", "reading": "BOH (ぼう): you are busy bossing a BOH staff."},
-  "k:議": {"meanings": ["deliberation", "debate"], "asked": "on", "meaning": "Speech, a king and a sheep with a hook and a weapon in hand: a debate where speeches are fierce enough to need weapons.", "reading": "GEE (ぎ): 'GEE,' says everyone during the debate."},
-  "k:経": {"meanings": ["pass through", "sutra"], "asked": "on", "meaning": "String on the ground with a claw: you pass through, following the string like a thread of scripture.", "reading": "KAY (けい): you pass through the KAY-bar gate."},
-  "k:機": {"meanings": ["machine", "loom"], "asked": "on", "meaning": "A tree with thread and a weapon and a dot: a wooden loom, a machine with thread and spikes.", "reading": "KEY (き): the machine starts when you turn the KEY."},
-  "k:産": {"meanings": ["give birth", "products"], "asked": "on", "meaning": "A standing figure under a lid beside a cliff and a sprout: a new life sprouts at the cliff as a mother gives birth.", "reading": "SAHN (さん): the SUN comes out as she gives birth."},
-  "k:在": {"meanings": ["exist"], "asked": "on", "meaning": "A pole with a slash and a line on the ground: a pole stuck in the ground shows that someone exists here.", "reading": "ZAI (ざい): a ZIGHT zipper exists."}
+ "k:若": {
+  "meanings": [
+   "young"
+  ],
+  "asked": "on",
+  "meaning": "Grass with a slash, a line and a mouth: a young sprout, still green, chattering away.",
+  "reading": "JAH-koo (じゃく): a JACK-oo tries to look young."
+ },
+ "k:財": {
+  "meanings": [
+   "wealth",
+   "assets",
+   "property"
+  ],
+  "asked": "on",
+  "meaning": "A shell with a hook and a line and a slash: money shells hooked onto a string make wealth.",
+  "reading": "ZAI (ざい): a ZIGHT zipper holds your wealth."
+ },
+ "k:易": {
+  "meanings": [
+   "easy"
+  ],
+  "asked": "on",
+  "meaning": "A sun above streamers that are wrapped up: a sunny day spent tying streamers is easy.",
+  "reading": "EH-key (えき): EKE out an easy win."
+ },
+ "k:徒": {
+  "meanings": [
+   "on foot",
+   "follower"
+  ],
+  "asked": "on",
+  "meaning": "A step, the ground and a runner: you run along the ground, taking steps on foot.",
+  "reading": "TOH (と): you go on foot with a TOE sticking out of your shoe."
+ },
+ "k:忙": {
+  "meanings": [
+   "busy"
+  ],
+  "asked": "on",
+  "meaning": "A heart on the left with a lid on a dead man: a heart that is dying is a busy heart.",
+  "reading": "BOH (ぼう): you are busy bossing a BOH staff."
+ },
+ "k:議": {
+  "meanings": [
+   "deliberation",
+   "debate"
+  ],
+  "asked": "on",
+  "meaning": "Speech, a king and a sheep with a hook and a weapon in hand: a debate where speeches are fierce enough to need weapons.",
+  "reading": "GEE (ぎ): 'GEE,' says everyone during the debate."
+ },
+ "k:経": {
+  "meanings": [
+   "elapse",
+   "sutra",
+   "longitude"
+  ],
+  "asked": "on",
+  "meaning": "String on the ground with a claw: you pass through, following the string like a thread of scripture.",
+  "reading": "KAY (けい): you pass through the KAY-bar gate."
+ },
+ "k:機": {
+  "meanings": [
+   "machine",
+   "loom",
+   "mechanism"
+  ],
+  "asked": "on",
+  "meaning": "A tree with thread and a weapon and a dot: a wooden loom, a machine with thread and spikes.",
+  "reading": "KEY (き): the machine starts when you turn the KEY."
+ },
+ "k:産": {
+  "meanings": [
+   "give birth",
+   "products"
+  ],
+  "asked": "on",
+  "meaning": "A standing figure under a lid beside a cliff and a sprout: a new life sprouts at the cliff as a mother gives birth.",
+  "reading": "SAHN (さん): the SUN comes out as she gives birth."
+ },
+ "k:在": {
+  "meanings": [
+   "be located",
+   "presence",
+   "outskirts"
+  ],
+  "asked": "on",
+  "meaning": "A pole with a slash and a line on the ground: a pole stuck in the ground shows that someone exists here.",
+  "reading": "ZAI (ざい): a ZIGHT zipper exists."
+ }
 }

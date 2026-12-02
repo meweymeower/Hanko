@@ -1,13 +1,96 @@
 {
-  "r:谷": {"meanings": ["valley"], "meaning": "A pair of slopes opening down into a gap with a mouth at the bottom: a valley between hills."},
-  "k:静": {"meanings": ["quiet", "calm"], "asked": "on", "meaning": "Azure moonlit sky over a hook and a lid on the ground: under the blue night moon everything goes quiet.", "reading": "SAY (せい): you say 'shh' to keep it quiet."},
-  "k:等": {"meanings": ["etcetera", "class"], "asked": "on", "meaning": "Bamboo over the ground and an inch: a list written on bamboo slips, ending with 'and so on'.", "reading": "TOH (とう): a TOE is the last item, 'and so on'."},
-  "k:忘": {"meanings": ["forget"], "asked": "on", "meaning": "A heart beneath a lid with something dead: the thing that dies in your heart is the memory you forget.", "reading": "BOH (ぼう): you forget the BOH staff you left at home."},
-  "k:洗": {"meanings": ["wash"], "asked": "on", "meaning": "Splash, a slash and the ground over stilts: you stand on stilts in the splash and wash off.", "reading": "SEN (せん): a SEN-sor tells you the wash cycle is done."},
-  "k:煙": {"meanings": ["smoke"], "asked": "on", "meaning": "Flame over a basket of ground: when a flame hits the basket of soil, smoke rises.", "reading": "EN (えん): smoke rises until the END (えん)."},
-  "k:連": {"meanings": ["take along", "connect"], "asked": "on", "meaning": "A road with a cart: you take friends along by connecting carts into a train on the road.", "reading": "REN (れん): a WREN rides along with you."},
-  "k:加": {"meanings": ["add", "increase"], "asked": "on", "meaning": "Power and a mouth: add more power by shouting along.", "reading": "KAH (か): a KAH from a crow adds to the noise."},
-  "k:続": {"meanings": ["continue"], "asked": "on", "meaning": "String and a samurai selling a tiny strip on stilts under a cover: the strings keep going, so the story continues.", "reading": "ZOH-koo (ぞく): a ZOH-ing cock continues to crow."},
-  "k:得": {"meanings": ["gain", "get"], "asked": "on", "meaning": "A step, a sun, a line and an inch: step by step in the sun you gain a small amount each inch.", "reading": "TOH-koo (とく): a TOKE-oh coupon helps you gain a bargain."},
-  "k:容": {"meanings": ["contain", "form"], "asked": "on", "meaning": "A canopy over a valley with a hole and a mouth: a house roof sits above a valley, and it contains everything inside.", "reading": "YOH (よう): a YO-YO is contained inside."}
+ "r:谷": {
+  "meanings": [
+   "valley"
+  ],
+  "meaning": "A pair of slopes opening down into a gap with a mouth at the bottom: a valley between hills."
+ },
+ "k:静": {
+  "meanings": [
+   "quiet",
+   "calm"
+  ],
+  "asked": "on",
+  "meaning": "Azure moonlit sky over a hook and a lid on the ground: under the blue night moon everything goes quiet.",
+  "reading": "SAY (せい): you say 'shh' to keep it quiet."
+ },
+ "k:等": {
+  "meanings": [
+   "etcetera",
+   "class"
+  ],
+  "asked": "on",
+  "meaning": "Bamboo over the ground and an inch: a list written on bamboo slips, ending with 'and so on'.",
+  "reading": "TOH (とう): a TOE is the last item, 'and so on'."
+ },
+ "k:忘": {
+  "meanings": [
+   "forget"
+  ],
+  "asked": "on",
+  "meaning": "A heart beneath a lid with something dead: the thing that dies in your heart is the memory you forget.",
+  "reading": "BOH (ぼう): you forget the BOH staff you left at home."
+ },
+ "k:洗": {
+  "meanings": [
+   "wash",
+   "probe"
+  ],
+  "asked": "on",
+  "meaning": "Splash, a slash and the ground over stilts: you stand on stilts in the splash and wash off.",
+  "reading": "SEN (せん): a SEN-sor tells you the wash cycle is done."
+ },
+ "k:煙": {
+  "meanings": [
+   "smoke"
+  ],
+  "asked": "on",
+  "meaning": "Flame over a basket of ground: when a flame hits the basket of soil, smoke rises.",
+  "reading": "EN (えん): smoke rises until the END (えん)."
+ },
+ "k:連": {
+  "meanings": [
+   "take along",
+   "connect"
+  ],
+  "asked": "on",
+  "meaning": "A road with a cart: you take friends along by connecting carts into a train on the road.",
+  "reading": "REN (れん): a WREN rides along with you."
+ },
+ "k:加": {
+  "meanings": [
+   "add",
+   "increase"
+  ],
+  "asked": "on",
+  "meaning": "Power and a mouth: add more power by shouting along.",
+  "reading": "KAH (か): a KAH from a crow adds to the noise."
+ },
+ "k:続": {
+  "meanings": [
+   "continue"
+  ],
+  "asked": "on",
+  "meaning": "String and a samurai selling a tiny strip on stilts under a cover: the strings keep going, so the story continues.",
+  "reading": "ZOH-koo (ぞく): a ZOH-ing cock continues to crow."
+ },
+ "k:得": {
+  "meanings": [
+   "gain",
+   "get"
+  ],
+  "asked": "on",
+  "meaning": "A step, a sun, a line and an inch: step by step in the sun you gain a small amount each inch.",
+  "reading": "TOH-koo (とく): a TOKE-oh coupon helps you gain a bargain."
+ },
+ "k:容": {
+  "meanings": [
+   "contain",
+   "form",
+   "looks"
+  ],
+  "asked": "on",
+  "meaning": "A canopy over a valley with a hole and a mouth: a house roof sits above a valley, and it contains everything inside.",
+  "reading": "YOH (よう): a YO-YO is contained inside."
+ }
 }

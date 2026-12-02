@@ -1,14 +1,94 @@
 {
-  "r:骨": { "meanings": ["bone"], "meaning": "A skull-topped frame with a moon of flesh below, like a bare bone with a bit of meat left." },
-
-  "k:囲": { "meanings": ["surround", "enclose"], "asked": "kun", "meaning": "A well inside a cage: the cage walls surround the well on all sides.", "reading": "KAH-KOH (かこ): the KAH-KOH-phony of birds surrounds the well." },
-  "k:卒": { "meanings": ["graduate"], "asked": "on", "meaning": "A cross above a person under a lid: a graduate stands under the lid of the cross-shaped hat.", "reading": "SO-TSOO (そつ): SO, TSOO-late, you've graduated." },
-  "k:季": { "meanings": ["season"], "asked": "on", "meaning": "Grain above a child: each season, the grain grows a new child.", "reading": "KEE (き): the KEY to each season." },
-  "k:希": { "meanings": ["hope", "rare"], "asked": "on", "meaning": "A slash and a line over a cloth: hope hangs on a thin cloth.", "reading": "KEE (き): hope is the KEY." },
-  "k:骨": { "meanings": ["bone"], "asked": "on", "meaning": "A bone frame topped by a moon of flesh, a cover and a frame.", "reading": "KOH-TSOO (こつ): the COAT is full of bones." },
-  "k:区": { "meanings": ["ward", "district"], "asked": "on", "meaning": "A box with a dot and a slash: a ward is a small box on the map.", "reading": "KOO (く): COOl ward." },
-  "k:軍": { "meanings": ["army"], "asked": "on", "meaning": "A cart under a cover: the army's carts under covers.", "reading": "GOON (ぐん): the army GOONs." },
-  "k:岩": { "meanings": ["boulder", "rock"], "asked": "kun", "meaning": "A mountain on a stone with a mouth: a boulder talks as it rolls.", "reading": "EE-WAH (いわ): EE-WAH, a boulder!" },
-  "k:仏": { "meanings": ["Buddha"], "asked": "on", "meaning": "A leaning person with an elbow: Buddha sits leaning on his elbow.", "reading": "BOO-TSOO (ぶつ): BOO, TSOO Buddha." },
-  "k:築": { "meanings": ["build", "construct"], "asked": "on", "meaning": "A girder, bamboo, a tree and a desk: build with bamboo scaffolding and trees.", "reading": "CHEE-KOO (ちく): CHEEK-OO, build." }
+ "r:骨": {
+  "meanings": [
+   "bone"
+  ],
+  "meaning": "A skull-topped frame with a moon of flesh below, like a bare bone with a bit of meat left."
+ },
+ "k:囲": {
+  "meanings": [
+   "surround",
+   "enclose"
+  ],
+  "asked": "kun",
+  "meaning": "A well inside a cage: the cage walls surround the well on all sides.",
+  "reading": "KAH-KOH (かこ): the KAH-KOH-phony of birds surrounds the well."
+ },
+ "k:卒": {
+  "meanings": [
+   "graduate"
+  ],
+  "asked": "on",
+  "meaning": "A cross above a person under a lid: a graduate stands under the lid of the cross-shaped hat.",
+  "reading": "SO-TSOO (そつ): SO, TSOO-late, you've graduated."
+ },
+ "k:季": {
+  "meanings": [
+   "season"
+  ],
+  "asked": "on",
+  "meaning": "Grain above a child: each season, the grain grows a new child.",
+  "reading": "KEE (き): the KEY to each season."
+ },
+ "k:希": {
+  "meanings": [
+   "rare",
+   "beg",
+   "pray"
+  ],
+  "asked": "on",
+  "meaning": "A slash and a line over a cloth: hope hangs on a thin cloth.",
+  "reading": "KEE (き): hope is the KEY."
+ },
+ "k:骨": {
+  "meanings": [
+   "bone"
+  ],
+  "asked": "on",
+  "meaning": "A bone frame topped by a moon of flesh, a cover and a frame.",
+  "reading": "KOH-TSOO (こつ): the COAT is full of bones."
+ },
+ "k:区": {
+  "meanings": [
+   "ward",
+   "district"
+  ],
+  "asked": "on",
+  "meaning": "A box with a dot and a slash: a ward is a small box on the map.",
+  "reading": "KOO (く): COOl ward."
+ },
+ "k:軍": {
+  "meanings": [
+   "army"
+  ],
+  "asked": "on",
+  "meaning": "A cart under a cover: the army's carts under covers.",
+  "reading": "GOON (ぐん): the army GOONs."
+ },
+ "k:岩": {
+  "meanings": [
+   "boulder",
+   "rock"
+  ],
+  "asked": "kun",
+  "meaning": "A mountain on a stone with a mouth: a boulder talks as it rolls.",
+  "reading": "EE-WAH (いわ): EE-WAH, a boulder!"
+ },
+ "k:仏": {
+  "meanings": [
+   "Buddha"
+  ],
+  "asked": "on",
+  "meaning": "A leaning person with an elbow: Buddha sits leaning on his elbow.",
+  "reading": "BOO-TSOO (ぶつ): BOO, TSOO Buddha."
+ },
+ "k:築": {
+  "meanings": [
+   "construct",
+   "fabricate"
+  ],
+  "asked": "on",
+  "meaning": "A girder, bamboo, a tree and a desk: build with bamboo scaffolding and trees.",
+  "reading": "CHEE-KOO (ちく): CHEEK-OO, build."
+ }
 }

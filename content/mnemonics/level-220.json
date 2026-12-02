@@ -1,11 +1,84 @@
 {
-"k:洵": {"meanings": ["truth", "alike"], "asked": "on", "meaning": "Splash, sun and wrap: water wrapped around the sun reveals the truth, a perfect likeness.", "reading": "JOON (じゅん): the 'June' truth."},
-"k:滉": {"meanings": ["deep water", "broad water"], "asked": "on", "meaning": "Splash, sparkle, sun and stilts: sparkling sun on a vast, deep expanse of water.", "reading": "KOH (こう): a 'coach' on deep broad water."},
-"k:澪": {"meanings": ["water route", "channel"], "asked": "on", "meaning": "Rain and a splash under a roof and a seal: the rain runs into the marked channel for boats.", "reading": "RAY (れい): the boat's 'ray' of light follows the channel."},
-"k:濫": {"meanings": ["overflow", "excessive"], "asked": "on", "meaning": "Splash, a retainer and a dish: the water overflows the dish excessively.", "reading": "RAHN (らん): the water overflows and 'runs'."},
-"k:熙": {"meanings": ["bright", "prosperous"], "asked": "on", "meaning": "Embers beside a coiled self and a box with a mouth: a bright, merry fire glows in the prosperous house.", "reading": "KEE (き): a bright 'key'."},
-"k:燎": {"meanings": ["bonfire", "burn"], "asked": "on", "meaning": "A flame with twins, a lid, the sun and something tiny: a bonfire where tiny sparks burn up to the sun.", "reading": "RYOH (りょう): the bonfire 'Ryo' burns."},
-"k:燦": {"meanings": ["brilliant", "dazzling"], "asked": "on", "meaning": "A flame with rice, a claw and evening: a brilliant flame lights the night as rice grains sparkle.", "reading": "SAHN (さん): the brilliant 'sun'."},
-"k:燿": {"meanings": ["shine", "glitter"], "asked": "on", "meaning": "A flame, a comb and a short-tailed bird: a bird with fire feathers makes the sky shine.", "reading": "YOH (よう): 'yo!' it shines."},
-"k:爵": {"meanings": ["baron", "peerage"], "asked": "on", "meaning": "Talons and a net over a stubborn inch: a stubborn noble who grabs his title is a baron.", "reading": "SHAH-KOO (しゃく): the baron's 'shack, oo'."}
+ "k:洵": {
+  "meanings": [
+   "truth",
+   "alike"
+  ],
+  "asked": "on",
+  "meaning": "Splash, sun and wrap: water wrapped around the sun reveals the truth, a perfect likeness.",
+  "reading": "JOON (じゅん): the 'June' truth."
+ },
+ "k:滉": {
+  "meanings": [
+   "deep water",
+   "broad water"
+  ],
+  "asked": "on",
+  "meaning": "Splash, sparkle, sun and stilts: sparkling sun on a vast, deep expanse of water.",
+  "reading": "KOH (こう): a 'coach' on deep broad water."
+ },
+ "k:澪": {
+  "meanings": [
+   "water route",
+   "channel"
+  ],
+  "asked": "on",
+  "meaning": "Rain and a splash under a roof and a seal: the rain runs into the marked channel for boats.",
+  "reading": "RAY (れい): the boat's 'ray' of light follows the channel."
+ },
+ "k:濫": {
+  "meanings": [
+   "overflow",
+   "excessive"
+  ],
+  "asked": "on",
+  "meaning": "Splash, a retainer and a dish: the water overflows the dish excessively.",
+  "reading": "RAHN (らん): the water overflows and 'runs'."
+ },
+ "k:熙": {
+  "meanings": [
+   "prosperous",
+   "sunny",
+   "merry"
+  ],
+  "asked": "on",
+  "meaning": "Embers beside a coiled self and a box with a mouth: a bright, merry fire glows in the prosperous house.",
+  "reading": "KEE (き): a bright 'key'."
+ },
+ "k:燎": {
+  "meanings": [
+   "bonfire",
+   "burn"
+  ],
+  "asked": "on",
+  "meaning": "A flame with twins, a lid, the sun and something tiny: a bonfire where tiny sparks burn up to the sun.",
+  "reading": "RYOH (りょう): the bonfire 'Ryo' burns."
+ },
+ "k:燦": {
+  "meanings": [
+   "brilliant",
+   "dazzling"
+  ],
+  "asked": "on",
+  "meaning": "A flame with rice, a claw and evening: a brilliant flame lights the night as rice grains sparkle.",
+  "reading": "SAHN (さん): the brilliant 'sun'."
+ },
+ "k:燿": {
+  "meanings": [
+   "shine",
+   "glitter"
+  ],
+  "asked": "on",
+  "meaning": "A flame, a comb and a short-tailed bird: a bird with fire feathers makes the sky shine.",
+  "reading": "YOH (よう): 'yo!' it shines."
+ },
+ "k:爵": {
+  "meanings": [
+   "baron",
+   "peerage"
+  ],
+  "asked": "on",
+  "meaning": "Talons and a net over a stubborn inch: a stubborn noble who grabs his title is a baron.",
+  "reading": "SHAH-KOO (しゃく): the baron's 'shack, oo'."
+ }
 }

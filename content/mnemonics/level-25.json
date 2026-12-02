@@ -1,16 +1,106 @@
 {
-  "r:免": { "meanings": ["pardon"], "meaning": "A rabbit-like figure on stilts that has been let off: pardoned." },
-  "r:疋": { "meanings": ["roll of cloth"], "meaning": "A roll of cloth with a foot-shaped tag." },
-  "r:頁": { "meanings": ["page"], "meaning": "A head on a body: the face of a page." },
-  "r:艮": { "meanings": ["stubborn"], "meaning": "An eye over a dragging hook: stubborn and stuck." },
-
-  "k:族": { "meanings": ["tribe", "family"], "asked": "on", "meaning": "A flag and an arrow: a tribe gathers under its banner.", "reading": "ZOH-KOO (ぞく): 'so, cool!' a tribe." },
-  "k:悪": { "meanings": ["bad", "evil"], "asked": "on", "meaning": "A pole, a line and a mouth over a heart: a bad heart.", "reading": "AH-KOO (あく): 'ack!' that's evil." },
-  "k:旅": { "meanings": ["trip", "travel"], "asked": "kun", "meaning": "A flag with a person: a traveler following the flag.", "reading": "TAH-BEE (たび): 'tabby' cat travels." },
-  "k:勉": { "meanings": ["effort", "diligence"], "asked": "on", "meaning": "Pardon and power: use your power without being pardoned: work hard.", "reading": "BEN (べん): BEN studies hard." },
-  "k:問": { "meanings": ["question", "ask"], "asked": "on", "meaning": "A mouth at a gate: asking a question at the door.", "reading": "MOHN (もん): 'moan', a hard question." },
-  "k:題": { "meanings": ["topic", "subject"], "asked": "on", "meaning": "A sun over a head and a shell: the topic at the head of the page.", "reading": "DIE (だい): 'die' for this topic." },
-  "k:料": { "meanings": ["fee", "materials"], "asked": "on", "meaning": "Rice and a dipper: measuring out the ingredients, and paying a fee.", "reading": "RYOH (りょう): 'rio' for a fee." },
-  "k:銀": { "meanings": ["silver"], "asked": "on", "meaning": "Gold and stubbornness: silver is the stubborn second to gold.", "reading": "GEEN (ぎん): 'gin' in a silver cup." },
-  "k:映": { "meanings": ["reflect", "project"], "asked": "on", "meaning": "A sun and a big slash: the sun's reflection on a screen.", "reading": "AY (えい): 'A!' on the screen." }
+ "r:免": {
+  "meanings": [
+   "pardon"
+  ],
+  "meaning": "A rabbit-like figure on stilts that has been let off: pardoned."
+ },
+ "r:疋": {
+  "meanings": [
+   "roll of cloth"
+  ],
+  "meaning": "A roll of cloth with a foot-shaped tag."
+ },
+ "r:頁": {
+  "meanings": [
+   "page"
+  ],
+  "meaning": "A head on a body: the face of a page."
+ },
+ "r:艮": {
+  "meanings": [
+   "stubborn"
+  ],
+  "meaning": "An eye over a dragging hook: stubborn and stuck."
+ },
+ "k:族": {
+  "meanings": [
+   "tribe",
+   "family"
+  ],
+  "asked": "on",
+  "meaning": "A flag and an arrow: a tribe gathers under its banner.",
+  "reading": "ZOH-KOO (ぞく): 'so, cool!' a tribe."
+ },
+ "k:悪": {
+  "meanings": [
+   "bad",
+   "evil"
+  ],
+  "asked": "on",
+  "meaning": "A pole, a line and a mouth over a heart: a bad heart.",
+  "reading": "AH-KOO (あく): 'ack!' that's evil."
+ },
+ "k:旅": {
+  "meanings": [
+   "trip",
+   "travel"
+  ],
+  "asked": "kun",
+  "meaning": "A flag with a person: a traveler following the flag.",
+  "reading": "TAH-BEE (たび): 'tabby' cat travels."
+ },
+ "k:勉": {
+  "meanings": [
+   "effort",
+   "diligence"
+  ],
+  "asked": "on",
+  "meaning": "Pardon and power: use your power without being pardoned: work hard.",
+  "reading": "BEN (べん): BEN studies hard."
+ },
+ "k:問": {
+  "meanings": [
+   "question",
+   "ask"
+  ],
+  "asked": "on",
+  "meaning": "A mouth at a gate: asking a question at the door.",
+  "reading": "MOHN (もん): 'moan', a hard question."
+ },
+ "k:題": {
+  "meanings": [
+   "topic",
+   "subject"
+  ],
+  "asked": "on",
+  "meaning": "A sun over a head and a shell: the topic at the head of the page.",
+  "reading": "DIE (だい): 'die' for this topic."
+ },
+ "k:料": {
+  "meanings": [
+   "fee",
+   "materials"
+  ],
+  "asked": "on",
+  "meaning": "Rice and a dipper: measuring out the ingredients, and paying a fee.",
+  "reading": "RYOH (りょう): 'rio' for a fee."
+ },
+ "k:銀": {
+  "meanings": [
+   "silver"
+  ],
+  "asked": "on",
+  "meaning": "Gold and stubbornness: silver is the stubborn second to gold.",
+  "reading": "GEEN (ぎん): 'gin' in a silver cup."
+ },
+ "k:映": {
+  "meanings": [
+   "reflect",
+   "project"
+  ],
+  "asked": "on",
+  "meaning": "A sun and a big slash: the sun's reflection on a screen.",
+  "reading": "AY (えい): 'A!' on the screen."
+ }
 }

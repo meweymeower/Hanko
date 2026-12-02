@@ -62,7 +62,8 @@ describe('real content', () => {
     expect(validateLevels(levels)).toEqual([]);
   });
   it('has the expected shape', () => {
-    expect(levels.map((l) => l.level)).toEqual([1, 2]);
+    expect(levels.map((l) => l.level)).toEqual(levels.map((_, i) => i + 1));
+    expect(levels.length).toBeGreaterThanOrEqual(2);
     for (const l of levels) {
       expect(l.kanji.length).toBeGreaterThanOrEqual(8);
       expect(l.kanji.length).toBeLessThanOrEqual(10);

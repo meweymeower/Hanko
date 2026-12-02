@@ -1,0 +1,20 @@
+{
+  "r:月": { "meanings": ["moon"], "meaning": "A crescent moon with two bars of light across it." },
+  "r:五": { "meanings": ["stool"], "meaning": "A little stool: flat seat on top, a brace in the middle, and a leg on the side." },
+  "r:儿": { "meanings": ["stilts"], "meaning": "Two long legs on stilts, one straight and one bending out." },
+  "r:囗": { "meanings": ["cage"], "meaning": "A square cage that locks whatever is inside." },
+  "r:冂": { "meanings": ["frame"], "meaning": "A doorframe with no floor: open at the bottom." },
+  "r:亠": { "meanings": ["lid"], "meaning": "A lid with a tiny knob on top of a pot." },
+  "r:子": { "meanings": ["child"], "meaning": "A child with a big head, arms out wide, legs together." },
+  "r:小": { "meanings": ["tiny"], "meaning": "A tiny sprout with a drip of water on each side." },
+
+  "k:出": { "meanings": ["exit", "leave", "go out"], "asked": "on", "meaning": "A pole pushes up through the peak of a mountain and sticks out the top.", "reading": "A SHOOT (しゅつ) comes out of the ground." },
+  "k:月": { "meanings": ["month", "moon"], "asked": "on", "meaning": "The moon radical alone: one trip around the sky is a month.", "reading": "GET (げつ) to the moon once a month." },
+  "k:五": { "meanings": ["five"], "asked": "on", "meaning": "The stool stands for five: five fingers to count on.", "reading": "GO (ご): count to five, then go." },
+  "k:四": { "meanings": ["four"], "asked": "on", "meaning": "Stilts inside a cage: four prisoners walking around on stilts.", "reading": "SHE (し) keeps four pets in a cage." },
+  "k:円": { "meanings": ["yen", "circle", "round"], "asked": "on", "meaning": "A frame with a lid and a pole through it: a round coin with a hole in the middle.", "reading": "A yen coin ENDS (えん) up in the fountain." },
+  "k:子": { "meanings": ["child"], "asked": "kun", "meaning": "A child with arms out wide.", "reading": "CO-CO (こ) the child waves hello." },
+  "k:六": { "meanings": ["six"], "asked": "on", "meaning": "Legs under a lid: a six-legged bug hiding under a lid.", "reading": "Six ROCKS (ろく) in a row." },
+  "k:小": { "meanings": ["small", "little"], "asked": "on", "meaning": "A tiny sprout with a drip on each side: small.", "reading": "A SHOW (しょう) starring one tiny puppy." },
+  "k:千": { "meanings": ["thousand"], "asked": "on", "meaning": "A slash across a cross: slash a thousand times.", "reading": "A thousand SENtries (せん) guard the gate." }
+}

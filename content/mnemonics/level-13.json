@@ -1,0 +1,18 @@
+{
+  "r:勹": { "meanings": ["wrap"], "meaning": "An arm curling around something to wrap it up." },
+  "r:宀": { "meanings": ["canopy"], "meaning": "A canopy over a doorway, with a little peak on top." },
+  "r:⺾": { "meanings": ["grass"], "meaning": "Two blades of grass sprouting side by side." },
+  "r:赤": { "meanings": ["blush"], "meaning": "Ground with fire flaring up under it: a hot red blush." },
+  "r:自": { "meanings": ["nose"], "meaning": "A nose with nostrils: when you point at yourself, you point here." },
+
+  "k:早": { "meanings": ["early", "fast"], "asked": "kun", "meaning": "The sun above a cross: it is early, the sun has barely risen.", "reading": "HAH-YAH (はや): 'ha, ya!' hurry, it's early." },
+  "k:仕": { "meanings": ["serve", "do"], "asked": "on", "meaning": "A leaning person beside a samurai: someone in service.", "reading": "SHE (し): SHE serves the samurai." },
+  "k:去": { "meanings": ["gone", "past"], "asked": "on", "meaning": "Ground and an elbow: the one who left, gone from the ground.", "reading": "KYO (きょ): KYOto is in the past." },
+  "k:写": { "meanings": ["copy", "photograph"], "asked": "on", "meaning": "A line under a cover, wrapped: a photo is a copy wrapped in a frame.", "reading": "SHA (しゃ): a camera goes 'sha-click'." },
+  "k:字": { "meanings": ["character", "letter"], "asked": "on", "meaning": "A child under a canopy: a little character under a roof.", "reading": "JEE (じ): 'gee' what a pretty character." },
+  "k:花": { "meanings": ["flower"], "asked": "kun", "meaning": "Grass over a changing person: a flower is grass in a new outfit.", "reading": "HAH-NAH (はな): 'ha, nah, a flower!'" },
+  "k:赤": { "meanings": ["red"], "asked": "kun", "meaning": "The blush radical alone: red from the heat.", "reading": "AH-KAH (あか): 'ah, car!' a red car." },
+  "k:会": { "meanings": ["meeting", "meet"], "asked": "on", "meaning": "A roof, a two-line table and an elbow: people meet under a roof around a table.", "reading": "KAI (かい): 'Hi' at the meeting." },
+  "k:同": { "meanings": ["same"], "asked": "on", "meaning": "A mouth and a line in a frame: everyone in the frame says the same thing.", "reading": "DOH (どう): 'doh!' we wore the same shirt." },
+  "k:自": { "meanings": ["oneself", "self"], "asked": "on", "meaning": "The nose radical: point at your nose and say 'myself'.", "reading": "JEE (じ): 'gee, it's me'." }
+}

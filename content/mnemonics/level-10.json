@@ -1,0 +1,17 @@
+{
+  "r:立": { "meanings": ["standing"], "meaning": "A person standing tall on the ground with a hat on top." },
+  "r:手": { "meanings": ["hand"], "meaning": "A hand with fingers spread and a long wrist." },
+  "r:止": { "meanings": ["stop sign"], "meaning": "A sign on a post with a footprint: stop right here." },
+  "r:文": { "meanings": ["tattoo"], "meaning": "A lid over crossing strokes, like a pattern inked on skin." },
+
+  "k:力": { "meanings": ["power", "strength"], "asked": "kun", "meaning": "The power radical: a flexed arm.", "reading": "CHEE-KAH-RAH (ちから): 'cheer, car, rah!' the power of the crowd." },
+  "k:口": { "meanings": ["mouth"], "asked": "kun", "meaning": "An open square mouth.", "reading": "COO-CHEE (くち): a COOL CHEEk on the mouth." },
+  "k:工": { "meanings": ["craft", "construction"], "asked": "on", "meaning": "The girder: builders craft with beams.", "reading": "KOH (こう): the builder says 'ko' and hammers." },
+  "k:立": { "meanings": ["stand"], "asked": "on", "meaning": "The standing radical: a person on the ground, upright.", "reading": "LEAT-SU (りつ): a LITTLE SUit stands up straight." },
+  "k:手": { "meanings": ["hand"], "asked": "kun", "meaning": "The hand radical: fingers and wrist.", "reading": "TEH (て): TEA in my hand." },
+  "k:目": { "meanings": ["eye"], "asked": "kun", "meaning": "The eye radical: an eye on its side.", "reading": "MEH (め): 'meh', says the eye, unimpressed." },
+  "k:田": { "meanings": ["rice field"], "asked": "on", "meaning": "A field divided into four plots.", "reading": "DEN (でん): a farmer's DEN beside the paddy." },
+  "k:正": { "meanings": ["correct", "right"], "asked": "on", "meaning": "One line on top of a stop sign: stop and get it right.", "reading": "SAY (せい): say the correct answer." },
+  "k:文": { "meanings": ["sentence", "writing"], "asked": "on", "meaning": "The tattoo radical: marks inked in rows, like a sentence.", "reading": "BOON (ぶん): a BOON is a sentence worth reading." },
+  "k:夕": { "meanings": ["evening"], "asked": "kun", "meaning": "A crescent moon rising: evening is here.", "reading": "YOU (ゆう): see YOU this evening." }
+}

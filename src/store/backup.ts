@@ -34,10 +34,16 @@ export function parseBackup(text: string): Progress[] {
     if (!(p.nextReview === null || isNum(p.nextReview))) throw new Error(`${p.id} has a bad review time.`);
     if (!(p.passedAt === null || isNum(p.passedAt))) throw new Error(`${p.id} has a bad passed time.`);
     if (!isNum(p.startedAt)) throw new Error(`${p.id} has a bad start time.`);
+    for (const f of ['reviews', 'lapses'] as const) {
+      if (p[f] !== undefined && !(Number.isInteger(p[f]) && (p[f] as number) >= 0)) throw new Error(`${p.id} has a bad ${f} count.`);
+    }
     if (p.nextReview === null && p.stage !== 9) throw new Error(`${p.id} has no review time but is not burned.`);
-    return {
+    const out: Progress = {
       id: p.id, stage: p.stage as number, nextReview: p.nextReview as number | null,
       passedAt: p.passedAt as number | null, startedAt: p.startedAt,
     };
+    if (p.reviews !== undefined) out.reviews = p.reviews as number;
+    if (p.lapses !== undefined) out.lapses = p.lapses as number;
+    return out;
   });
 }

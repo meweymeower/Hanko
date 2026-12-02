@@ -1,5 +1,5 @@
 import { stageInfo } from '../srs/scheduler';
-import { dueItems, levelBreakdown, upcomingByDay, upcomingByHour } from '../srs/stats';
+import { dueItems, levelBreakdown, stageTotals, upcomingByDay, upcomingByHour } from '../srs/stats';
 import { availableLessons, levelProgress, unlockedLevels } from '../srs/unlock';
 import { parseBackup, serializeBackup } from '../store/backup';
 import { h, mount } from './dom';
@@ -19,6 +19,7 @@ export function renderDashboard(root: HTMLElement, ctx: Ctx) {
     h('a', { class: `big ${due ? '' : 'disabled'}`, href: due ? '#/reviews' : null, 'aria-disabled': due ? null : 'true' },
       h('span', { class: 'count', id: 'review-count' }, String(due)), 'Reviews'));
 
+  const totals = stageTotals(ctx.progress);
   const hourly = upcomingByHour(ctx.progress, now);
   const daily = upcomingByDay(ctx.progress, now);
   const fmtHour = (i: number) => new Date(now + i * 3600_000).toLocaleTimeString([], { hour: 'numeric' });
@@ -68,6 +69,7 @@ export function renderDashboard(root: HTMLElement, ctx: Ctx) {
   mount(
     root,
     actions,
+    h('section', null, h('h2', null, 'Progress'), h('div', { class: 'totals' }, ...(['apprentice', 'guru', 'master', 'enlightened', 'burned'] as const).map((g) => h('div', { class: `total ${g}` }, h('b', null, String(totals[g])), GROUP_LABEL[g])))),
     h('section', null, h('h2', null, 'Next 24 hours'), ...rows(hourly, fmtHour)),
     h('section', null, h('h2', null, 'Next 7 days'), ...rows(daily, fmtDay)),
     h('section', null, h('h2', null, 'Levels'), ...levels),

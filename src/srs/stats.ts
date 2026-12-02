@@ -41,3 +41,17 @@ export function levelBreakdown(items: Item[], progress: ProgressMap, level: numb
   }
   return b;
 }
+
+/** Overall counts per stage group, like the dashboard totals. */
+export function stageTotals(progress: ProgressMap): Record<StageGroup, number> {
+  const t: Record<StageGroup, number> = { apprentice: 0, guru: 0, master: 0, enlightened: 0, burned: 0 };
+  for (const p of progress.values()) t[stageInfo(p.stage).group]++;
+  return t;
+}
+
+/** Items you keep getting wrong: enough reviews and a high lapse ratio, worst first. */
+export function troubleItems(progress: ProgressMap, minReviews = 4, minRatio = 0.4): Progress[] {
+  return [...progress.values()]
+    .filter((p) => (p.reviews ?? 0) >= minReviews && (p.lapses ?? 0) / (p.reviews ?? 1) >= minRatio && p.stage < 9)
+    .sort((a, b) => (b.lapses ?? 0) / (b.reviews ?? 1) - (a.lapses ?? 0) / (a.reviews ?? 1) || (b.reviews ?? 0) - (a.reviews ?? 0));
+}

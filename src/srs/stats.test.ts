@@ -53,3 +53,16 @@ describe('levelBreakdown', () => {
     expect(levelBreakdown(items, m, 2).master).toBe(1);
   });
 });
+
+import { stageTotals, troubleItems } from './stats';
+
+describe('stageTotals / troubleItems', () => {
+  const q = (id: string, stage: number, reviews?: number, lapses?: number): Progress => ({ id, stage, nextReview: 0, passedAt: null, startedAt: 0, reviews, lapses });
+  it('totals by group', () => {
+    expect(stageTotals(map(q('a', 1), q('b', 5), q('c', 9)))).toEqual({ apprentice: 1, guru: 1, master: 0, enlightened: 0, burned: 1 });
+  });
+  it('lists items with many reviews and a high lapse ratio, worst first, skipping burned and old data', () => {
+    const m = map(q('ok', 3, 10, 1), q('bad', 3, 10, 6), q('worse', 3, 5, 5), q('few', 2, 2, 2), q('old', 3), q('burned', 9, 10, 9));
+    expect(troubleItems(m).map((x) => x.id)).toEqual(['worse', 'bad']);
+  });
+});

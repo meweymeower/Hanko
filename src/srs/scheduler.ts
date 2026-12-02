@@ -41,7 +41,7 @@ export function intervalMs(stage: number): number | null {
 
 /** Called when an item passes its lesson quiz: enters SRS at Apprentice 1. */
 export function startSrs(id: string, now: number): Progress {
-  return { id, stage: 1, nextReview: now + INTERVALS_MS[1], passedAt: null, startedAt: now };
+  return { id, stage: 1, nextReview: now + INTERVALS_MS[1], passedAt: null, startedAt: now, reviews: 0, lapses: 0 };
 }
 
 /**
@@ -66,6 +66,8 @@ export function applyReview(p: Progress, incorrectCount: number, now: number): P
     stage,
     nextReview: iv === null ? null : now + iv,
     passedAt: p.passedAt ?? (stage >= GURU_STAGE ? now : null),
+    reviews: (p.reviews ?? 0) + 1,
+    lapses: (p.lapses ?? 0) + (incorrectCount > 0 ? 1 : 0),
   };
 }
 

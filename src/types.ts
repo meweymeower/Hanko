@@ -56,6 +56,9 @@ export interface Progress {
   /** Epoch ms when the item first reached Guru; null before that. */
   passedAt: number | null;
   startedAt: number;
+  /** Finished reviews, and how many of them had at least one wrong answer. Absent in old backups. */
+  reviews?: number;
+  lapses?: number;
 }
 
 // ---- source / authored content shapes (see content/) ----

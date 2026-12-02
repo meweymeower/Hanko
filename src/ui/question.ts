@@ -2,6 +2,7 @@ import { romajiToKana } from '../lib/romaji';
 import { nextRaw } from '../lib/readingInput';
 import type { Feedback, Question, Session } from '../srs/session';
 import type { Item } from '../types';
+import { canSpeak, speak } from './audio';
 import { h, mount } from './dom';
 
 export const itemText = (it: Item) => (it.type === 'vocab' ? it.word : it.char);
@@ -21,7 +22,8 @@ function hint(q: Question): string | null {
 export function runSession(
   root: HTMLElement,
   session: Session,
-  hooks: { onFinished: (id: string, incorrectCount: number) => Promise<void> | void; onDone: () => void },
+  hooks: {
+    autoAudio?: boolean; onFinished: (id: string, incorrectCount: number) => Promise<void> | void; onDone: () => void },
 ) {
   const render = () => {
     const q = session.current();
@@ -53,6 +55,11 @@ export function runSession(
       input.readOnly = true;
       input.classList.add(fb.result);
       button.textContent = 'Next';
+      const say = q.item.type === 'vocab' ? q.item.readings[0] : q.item.type === 'kanji' && q.kind === 'reading' ? q.item.readings[q.item.asked][0] : null;
+      if (say && canSpeak()) {
+        info.after(h('button', { type: 'button', onclick: () => speak(say) }, '🔊 Play'));
+        if (hooks.autoAudio && q.item.type === 'vocab' && q.kind === 'reading') speak(say);
+      }
       if (fb.result === 'correct') {
         message.textContent = fb.typo ? `Correct (small typo: ${fb.accepted[0]})` : 'Correct';
       } else {

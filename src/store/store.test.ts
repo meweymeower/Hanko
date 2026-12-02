@@ -54,6 +54,12 @@ describe('backup', () => {
     expect(() => parseBackup('{"app":"hanko","version":9,"progress":[]}')).toThrow(/version/);
     expect(() => parseBackup('{"app":"hanko","version":1}')).toThrow(/no progress/);
   });
+  it('keeps optional review counters and rejects bad ones', () => {
+    const withCounts = [p('k:a', 3, { reviews: 5, lapses: 2 })];
+    expect(parseBackup(serializeBackup(withCounts, 0))).toEqual(withCounts);
+    const wrap = (e: unknown) => JSON.stringify({ app: 'hanko', version: 1, progress: [e] });
+    expect(() => parseBackup(wrap({ ...p('k:a'), lapses: -1 }))).toThrow(/bad lapses/);
+  });
   it('rejects bad entries', () => {
     const wrap = (e: unknown) => JSON.stringify({ app: 'hanko', version: 1, progress: [e] });
     const ok = p('k:a');

@@ -58,6 +58,7 @@ async function boot(seed: Progress[] = []) {
   await store.putMany(seed);
   root = document.createElement('div');
   document.body.replaceChildren(root);
+  localStorage.clear();
   location.hash = '';
   clock = 1_000_000_000_000;
   return startApp(root, { items, store, now: () => clock, rng: () => 0.3 });
@@ -174,5 +175,40 @@ describe('app', () => {
     expect(root.textContent).toContain('No lessons available');
     await go(app, '#/about');
     expect(root.textContent).toContain('Electronic Dictionary Research and Development Group');
+  });
+
+  it('browse: search finds items, item pages show details and links', async () => {
+    const app = await boot();
+    await go(app, '#/browse');
+    const search = q<HTMLInputElement>('input[type=search]')!;
+    search.value = 'mountain';
+    search.dispatchEvent(new Event('input'));
+    expect(root.querySelectorAll('.tiles .tile').length).toBeGreaterThanOrEqual(2);
+    expect(root.textContent).toContain('山');
+    await go(app, `#/item/${encodeURIComponent('k:山')}`);
+    expect(root.textContent).toContain('mountain');
+    expect(root.textContent).toContain('Not started yet');
+    expect(root.textContent).toContain('Radicals');
+    await go(app, '#/item/nope');
+    expect(root.textContent).toContain('Item not found');
+  });
+
+  it('settings change the lesson batch size and persist', async () => {
+    const app = await boot();
+    await go(app, '#/settings');
+    const sel = q<HTMLSelectElement>('#lessonBatch')!;
+    sel.value = '3';
+    sel.dispatchEvent(new Event('change'));
+    expect(JSON.parse(localStorage.getItem('hanko.settings')!).lessonBatch).toBe(3);
+    await go(app, '#/lessons');
+    expect(q('.progress')!.textContent).toBe('Lesson 1 of 3');
+  });
+
+  it('review batch setting limits a session', async () => {
+    const seed: Progress[] = items.slice(0, 6).map((i) => ({ id: i.id, stage: 1, nextReview: 0, passedAt: null, startedAt: 0 }));
+    const app = await boot(seed);
+    app.ctx.settings.reviewBatch = 2;
+    await go(app, '#/reviews');
+    expect(q('.progress')!.textContent).toBe('2 items left');
   });
 });

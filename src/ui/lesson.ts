@@ -4,9 +4,9 @@ import { availableLessons } from '../srs/unlock';
 import type { Item, Kanji } from '../types';
 import { h, mount } from './dom';
 import type { Ctx } from './context';
+import { canSpeak, speak } from './audio';
+import { speakText } from './item';
 import { itemText, runSession } from './question';
-
-export const LESSON_BATCH = 5;
 
 function lessonPage(it: Item, byId: Map<string, Item>): HTMLElement[] {
   const head = h('div', { class: `prompt ${it.type}` }, h('div', { class: 'kind' }, it.type), h('div', { class: 'glyph', lang: 'ja' }, itemText(it)));
@@ -38,18 +38,20 @@ function readingsBlock(k: Kanji) {
 }
 
 export function renderLessons(root: HTMLElement, ctx: Ctx) {
-  const batch = availableLessons(ctx.items, ctx.progress).slice(0, LESSON_BATCH).map((r) => ctx.byId.get(r.id)!);
+  const batch = availableLessons(ctx.items, ctx.progress).slice(0, ctx.settings.lessonBatch).map((r) => ctx.byId.get(r.id)!);
   if (batch.length === 0) {
     return mount(root, h('p', null, 'No lessons available right now.'), h('a', { class: 'primary', href: '#/' }, 'Back'));
   }
   let i = 0;
 
   const showPage = () => {
+    if (ctx.settings.autoAudio && speakText(batch[i]) && batch[i].type === 'vocab') speak(speakText(batch[i])!);
     const last = i === batch.length - 1;
     mount(
       root,
       h('div', { class: 'progress' }, `Lesson ${i + 1} of ${batch.length}`),
       ...lessonPage(batch[i], ctx.byId),
+      speakText(batch[i]) && canSpeak() ? h('button', { onclick: () => speak(speakText(batch[i])!) }, '🔊 Play') : null,
       h('div', { class: 'nav' },
         h('button', { onclick: () => { i--; showPage(); }, disabled: i === 0 }, 'Back'),
         h('button', { class: 'primary', onclick: () => { if (last) quiz(); else { i++; showPage(); } } }, last ? 'Start quiz' : 'Next')),
@@ -59,6 +61,7 @@ export function renderLessons(root: HTMLElement, ctx: Ctx) {
   const quiz = () => {
     const session = new Session(batch, { rng: ctx.rng, otherMeanings: ctx.otherMeanings });
     runSession(root, session, {
+    autoAudio: ctx.settings.autoAudio,
       // wrong answers in a lesson quiz are retried but never penalised: items start at Apprentice 1
       onFinished: async (id) => ctx.save(startSrs(id, ctx.now())),
       onDone: () => mount(root, h('p', null, `Quiz complete: ${batch.length} item${batch.length === 1 ? '' : 's'} added to your reviews.`), h('a', { class: 'primary', href: '#/' }, 'Dashboard')),

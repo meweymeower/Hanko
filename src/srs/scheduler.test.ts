@@ -36,7 +36,7 @@ describe('stageInfo', () => {
 describe('startSrs', () => {
   it('enters at Apprentice 1, due in 4 hours', () => {
     expect(startSrs('k:日', NOW)).toEqual({
-      id: 'k:日', stage: 1, nextReview: NOW + 4 * H, passedAt: null, startedAt: NOW,
+      id: 'k:日', stage: 1, nextReview: NOW + 4 * H, passedAt: null, startedAt: NOW, reviews: 0, lapses: 0,
     });
   });
 });
@@ -119,5 +119,14 @@ describe('isDue', () => {
     expect(isDue(at(1, { nextReview: NOW }), NOW)).toBe(true);
     expect(isDue(at(1, { nextReview: NOW + 1 }), NOW)).toBe(false);
     expect(isDue(at(9, { nextReview: null }), NOW)).toBe(false);
+  });
+});
+
+describe('review counters', () => {
+  it('counts reviews and lapses; works on old records without counters', () => {
+    const p1 = applyReview(at(2), 0, NOW);
+    expect([p1.reviews, p1.lapses]).toEqual([1, 0]);
+    const p2 = applyReview(p1, 2, NOW);
+    expect([p2.reviews, p2.lapses]).toEqual([2, 1]);
   });
 });

@@ -1,0 +1,18 @@
+{
+  "r:鳥": { "meanings": ["bird"], "meaning": "A bird with a beak, an eye and a long tail." },
+  "r:魚": { "meanings": ["fish"], "meaning": "A fish with a head, a body in the middle and a tail of fins." },
+  "r:勿": { "meanings": ["streamers"], "meaning": "Colorful streamers flapping in the wind." },
+  "r:首": { "meanings": ["neck"], "meaning": "A head with horns and an eye sitting on a thin neck." },
+  "r:石": { "meanings": ["stone"], "meaning": "A boulder hanging over a cliff edge." },
+  "r:廾": { "meanings": ["clasped hands"], "meaning": "Two hands clasped together beneath an offering." },
+
+  "k:鳥": { "meanings": ["bird"], "asked": "kun", "meaning": "The bird radical with four little feet at the bottom.", "reading": "TOH-REE (とり): a TOE-REE bird." },
+  "k:魚": { "meanings": ["fish"], "asked": "kun", "meaning": "The fish radical: body in a field, tail below.", "reading": "SAH-KAH-NAH (さかな): 'sock, a nah!' a fish in a sock." },
+  "k:者": { "meanings": ["person", "someone"], "asked": "on", "meaning": "A sun over an old man with a cane: the person who has seen many days.", "reading": "SHA (しゃ): SHARP person." },
+  "k:場": { "meanings": ["place", "location"], "asked": "on", "meaning": "Ground with a sun and streamers: a place with banners where people gather.", "reading": "JOE (じょう): JOE's place." },
+  "k:道": { "meanings": ["road", "way"], "asked": "kun", "meaning": "A road with a nose, twin flags and a neck: the road leads heads forward.", "reading": "MEE-CHEE (みち): 'me, cheese' on the road." },
+  "k:朝": { "meanings": ["morning"], "asked": "kun", "meaning": "A ten of suns and moons: it's morning when the sun and moon still share the sky.", "reading": "AH-SAH (あさ): 'ah, saw!' the morning sun." },
+  "k:住": { "meanings": ["live", "reside"], "asked": "on", "meaning": "A person with a king and a dot: a king lives in his house.", "reading": "JEW (じゅう): JEW-ell lives here." },
+  "k:研": { "meanings": ["polish", "study"], "asked": "on", "meaning": "A stone, a pole and clasped hands: polishing a stone with both hands.", "reading": "KEN (けん): KEN is polishing." },
+  "k:究": { "meanings": ["research", "investigate"], "asked": "on", "meaning": "A hole and a nine: research digs deep into the hole.", "reading": "KYOO (きゅう): 'queue' up to research." }
+}

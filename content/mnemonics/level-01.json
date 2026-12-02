@@ -1,0 +1,20 @@
+{
+  "r:一": { "meanings": ["line", "stroke"], "meaning": "Draw one flat line with a ruler. That's all it is: a line." },
+  "r:人": { "meanings": ["person"], "meaning": "Two legs mid-stride: a person walking away from you." },
+  "r:大": { "meanings": ["big"], "meaning": "A person stretching both arms out wide to show how BIG the fish was." },
+  "r:十": { "meanings": ["cross"], "meaning": "A plain plus sign, like a cross marking the spot on a map." },
+  "r:二": { "meanings": ["pair"], "meaning": "Two lines stacked like a pair of rails." },
+  "r:卜": { "meanings": ["signpost"], "meaning": "A pole with one arm sticking out: a signpost pointing to the side." },
+  "r:九": { "meanings": ["fishhook"], "meaning": "It curls like a fishhook, ready to catch something." },
+  "r:入": { "meanings": ["funnel"], "meaning": "A funnel: wide at the bottom, narrowing as things pour in." },
+
+  "k:一": { "meaning": "A single line. One stroke, one thing.", "reading": "An itch on just ONE spot: 'ee-chee' (いち)." },
+  "k:人": { "meanings": ["person", "people"], "asked": "on", "meaning": "A person walking: two legs, one body.", "reading": "Your friend JIN is a person (じん)." },
+  "k:大": { "meanings": ["big", "large"], "asked": "on", "meaning": "A person with arms spread wide: BIG!", "reading": "Big things DIE hard: 'dye' (だい)." },
+  "k:十": { "meanings": ["ten"], "asked": "on", "meaning": "A cross made of two strokes: ten fingers crossed.", "reading": "Ten glasses of JUICE (じゅう)." },
+  "k:二": { "meanings": ["two"], "asked": "on", "meaning": "Two lines, two things.", "reading": "Two bent KNEES: 'nee' (に)." },
+  "k:三": { "meanings": ["three"], "asked": "on", "meaning": "Three lines for three things.", "reading": "SAM has three dogs (さん)." },
+  "k:上": { "meanings": ["up", "above", "top"], "asked": "on", "meaning": "A signpost standing on a line, pointing up above it.", "reading": "JOE (じょう) sits at the top of the stairs." },
+  "k:九": { "meanings": ["nine"], "asked": "on", "meaning": "The fishhook radical alone: nine fish on the line.", "reading": "Nine people in a CUE (きゅう) to see the fish." },
+  "k:入": { "meanings": ["enter"], "asked": "on", "meaning": "The funnel: water enters from the wide side.", "reading": "NEW (にゅう) guests enter through the funnel." }
+}

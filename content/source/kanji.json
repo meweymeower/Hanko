@@ -1,0 +1,5352 @@
+[
+{
+"char": "一",
+"jlpt": 5,
+"strokes": 1,
+"meanings": [
+"one",
+"one radical (no.1)"
+],
+"on": [
+"いち",
+"いつ"
+],
+"kun": [
+"ひと"
+],
+"components": [
+"一"
+]
+},
+{
+"char": "七",
+"jlpt": 5,
+"strokes": 2,
+"meanings": [
+"seven"
+],
+"on": [
+"しち"
+],
+"kun": [
+"なな",
+"なの"
+],
+"components": [
+"乙",
+"匕",
+"ノ"
+]
+},
+{
+"char": "万",
+"jlpt": 5,
+"strokes": 3,
+"meanings": [
+"ten thousand",
+"10,000"
+],
+"on": [
+"まん",
+"ばん"
+],
+"kun": [
+"よろず"
+],
+"components": [
+"｜",
+"ノ",
+"一"
+]
+},
+{
+"char": "三",
+"jlpt": 5,
+"strokes": 3,
+"meanings": [
+"three"
+],
+"on": [
+"さん",
+"ぞう"
+],
+"kun": [
+"み",
+"みっ"
+],
+"components": [
+"一",
+"二"
+]
+},
+{
+"char": "上",
+"jlpt": 5,
+"strokes": 3,
+"meanings": [
+"above",
+"up"
+],
+"on": [
+"じょう",
+"しょう",
+"しゃん"
+],
+"kun": [
+"うえ",
+"うわ",
+"かみ",
+"あ",
+"のぼ",
+"たてまつ"
+],
+"components": [
+"一",
+"卜"
+]
+},
+{
+"char": "下",
+"jlpt": 5,
+"strokes": 3,
+"meanings": [
+"below",
+"down",
+"descend",
+"give",
+"low",
+"inferior"
+],
+"on": [
+"か",
+"げ"
+],
+"kun": [
+"した",
+"しも",
+"もと",
+"さ",
+"くだ",
+"お"
+],
+"components": [
+"｜",
+"一",
+"卜"
+]
+},
+{
+"char": "不",
+"jlpt": 4,
+"strokes": 4,
+"meanings": [
+"negative",
+"non-",
+"bad",
+"ugly",
+"clumsy"
+],
+"on": [
+"ふ",
+"ぶ"
+],
+"kun": [],
+"components": [
+"｜",
+"ノ",
+"一",
+"丶"
+]
+},
+{
+"char": "世",
+"jlpt": 4,
+"strokes": 5,
+"meanings": [
+"generation",
+"world",
+"society",
+"public"
+],
+"on": [
+"せい",
+"せ",
+"そう"
+],
+"kun": [
+"よ"
+],
+"components": [
+"｜",
+"一",
+"世"
+]
+},
+{
+"char": "中",
+"jlpt": 5,
+"strokes": 4,
+"meanings": [
+"in",
+"inside",
+"middle",
+"mean",
+"center"
+],
+"on": [
+"ちゅう"
+],
+"kun": [
+"なか",
+"うち",
+"あた"
+],
+"components": [
+"｜",
+"口"
+]
+},
+{
+"char": "主",
+"jlpt": 4,
+"strokes": 5,
+"meanings": [
+"lord",
+"chief",
+"master",
+"main thing",
+"principal"
+],
+"on": [
+"しゅ",
+"す",
+"しゅう"
+],
+"kun": [
+"ぬし",
+"おも",
+"あるじ"
+],
+"components": [
+"王",
+"丶"
+]
+},
+{
+"char": "九",
+"jlpt": 5,
+"strokes": 2,
+"meanings": [
+"nine"
+],
+"on": [
+"きゅう",
+"く"
+],
+"kun": [
+"ここの"
+],
+"components": [
+"九"
+]
+},
+{
+"char": "事",
+"jlpt": 4,
+"strokes": 8,
+"meanings": [
+"matter",
+"thing",
+"fact",
+"business",
+"reason",
+"possibly"
+],
+"on": [
+"じ",
+"ず"
+],
+"kun": [
+"こと",
+"つか"
+],
+"components": [
+"一",
+"口",
+"亅",
+"ヨ"
+]
+},
+{
+"char": "二",
+"jlpt": 5,
+"strokes": 2,
+"meanings": [
+"two",
+"two radical (no. 7)"
+],
+"on": [
+"に",
+"じ"
+],
+"kun": [
+"ふた",
+"ふたたび"
+],
+"components": [
+"二"
+]
+},
+{
+"char": "五",
+"jlpt": 5,
+"strokes": 4,
+"meanings": [
+"five"
+],
+"on": [
+"ご"
+],
+"kun": [
+"いつ"
+],
+"components": [
+"一",
+"二",
+"五"
+]
+},
+{
+"char": "京",
+"jlpt": 4,
+"strokes": 8,
+"meanings": [
+"capital",
+"10**16"
+],
+"on": [
+"きょう",
+"けい",
+"きん"
+],
+"kun": [
+"みやこ"
+],
+"components": [
+"口",
+"小",
+"亠"
+]
+},
+{
+"char": "人",
+"jlpt": 5,
+"strokes": 2,
+"meanings": [
+"person"
+],
+"on": [
+"じん",
+"にん"
+],
+"kun": [
+"ひと",
+"り",
+"と"
+],
+"components": [
+"人"
+]
+},
+{
+"char": "今",
+"jlpt": 5,
+"strokes": 4,
+"meanings": [
+"now"
+],
+"on": [
+"こん",
+"きん"
+],
+"kun": [
+"いま"
+],
+"components": [
+"𠆢",
+"一"
+]
+},
+{
+"char": "仕",
+"jlpt": 4,
+"strokes": 5,
+"meanings": [
+"attend",
+"doing",
+"official",
+"serve"
+],
+"on": [
+"し",
+"じ"
+],
+"kun": [
+"つか"
+],
+"components": [
+"⺅",
+"士"
+]
+},
+{
+"char": "代",
+"jlpt": 4,
+"strokes": 5,
+"meanings": [
+"substitute",
+"change",
+"convert",
+"replace",
+"period",
+"age",
+"counter for decades of ages, eras, etc.",
+"generation",
+"charge",
+"rate",
+"fee"
+],
+"on": [
+"だい",
+"たい"
+],
+"kun": [
+"か",
+"かわ",
+"がわ",
+"が",
+"よ",
+"しろ"
+],
+"components": [
+"⺅",
+"弋"
+]
+},
+{
+"char": "以",
+"jlpt": 4,
+"strokes": 5,
+"meanings": [
+"by means of",
+"because",
+"in view of",
+"compared with"
+],
+"on": [
+"い"
+],
+"kun": [
+"もっ"
+],
+"components": [
+"｜",
+"人",
+"丶"
+]
+},
+{
+"char": "休",
+"jlpt": 5,
+"strokes": 6,
+"meanings": [
+"rest",
+"day off",
+"retire",
+"sleep"
+],
+"on": [
+"きゅう"
+],
+"kun": [
+"やす"
+],
+"components": [
+"⺅",
+"木"
+]
+},
+{
+"char": "会",
+"jlpt": 4,
+"strokes": 6,
+"meanings": [
+"meeting",
+"meet",
+"party",
+"association",
+"interview",
+"join"
+],
+"on": [
+"かい",
+"え"
+],
+"kun": [
+"あ",
+"あつ"
+],
+"components": [
+"二",
+"𠆢",
+"厶"
+]
+},
+{
+"char": "住",
+"jlpt": 4,
+"strokes": 7,
+"meanings": [
+"dwell",
+"reside",
+"live",
+"inhabit"
+],
+"on": [
+"じゅう",
+"ぢゅう",
+"ちゅう"
+],
+"kun": [
+"す",
+"ず"
+],
+"components": [
+"王",
+"⺅",
+"丶"
+]
+},
+{
+"char": "体",
+"jlpt": 4,
+"strokes": 7,
+"meanings": [
+"body",
+"substance",
+"object",
+"reality",
+"counter for images"
+],
+"on": [
+"たい",
+"てい"
+],
+"kun": [
+"からだ",
+"かたち"
+],
+"components": [
+"木",
+"一",
+"⺅"
+]
+},
+{
+"char": "何",
+"jlpt": 5,
+"strokes": 7,
+"meanings": [
+"what"
+],
+"on": [
+"か"
+],
+"kun": [
+"なに",
+"なん"
+],
+"components": [
+"⺅",
+"口",
+"亅"
+]
+},
+{
+"char": "作",
+"jlpt": 4,
+"strokes": 7,
+"meanings": [
+"make",
+"production",
+"prepare",
+"build"
+],
+"on": [
+"さく",
+"さ"
+],
+"kun": [
+"つく",
+"づく"
+],
+"components": [
+"｜",
+"ノ",
+"⺅"
+]
+},
+{
+"char": "使",
+"jlpt": 4,
+"strokes": 8,
+"meanings": [
+"use",
+"send on a mission",
+"order",
+"messenger",
+"envoy",
+"ambassador",
+"cause"
+],
+"on": [
+"し"
+],
+"kun": [
+"つか",
+"づか"
+],
+"components": [
+"ノ",
+"一",
+"⺅",
+"口"
+]
+},
+{
+"char": "借",
+"jlpt": 4,
+"strokes": 10,
+"meanings": [
+"borrow",
+"rent"
+],
+"on": [
+"しゃく"
+],
+"kun": [
+"か"
+],
+"components": [
+"⺅",
+"日"
+]
+},
+{
+"char": "元",
+"jlpt": 4,
+"strokes": 4,
+"meanings": [
+"beginning",
+"former time",
+"origin"
+],
+"on": [
+"げん",
+"がん"
+],
+"kun": [
+"もと"
+],
+"components": [
+"二",
+"儿",
+"元"
+]
+},
+{
+"char": "兄",
+"jlpt": 4,
+"strokes": 5,
+"meanings": [
+"elder brother",
+"big brother"
+],
+"on": [
+"けい",
+"きょう"
+],
+"kun": [
+"あに"
+],
+"components": [
+"口",
+"儿"
+]
+},
+{
+"char": "先",
+"jlpt": 5,
+"strokes": 6,
+"meanings": [
+"before",
+"ahead",
+"previous",
+"future",
+"precedence"
+],
+"on": [
+"せん"
+],
+"kun": [
+"さき",
+"ま"
+],
+"components": [
+"ノ",
+"土",
+"儿"
+]
+},
+{
+"char": "入",
+"jlpt": 5,
+"strokes": 2,
+"meanings": [
+"enter",
+"insert"
+],
+"on": [
+"にゅう",
+"じゅ"
+],
+"kun": [
+"い",
+"はい"
+],
+"components": [
+"入"
+]
+},
+{
+"char": "八",
+"jlpt": 5,
+"strokes": 2,
+"meanings": [
+"eight",
+"eight radical (no. 12)"
+],
+"on": [
+"はち"
+],
+"kun": [
+"や",
+"やっ",
+"よう"
+],
+"components": [
+"ハ"
+]
+},
+{
+"char": "公",
+"jlpt": 4,
+"strokes": 4,
+"meanings": [
+"public",
+"prince",
+"official",
+"governmental"
+],
+"on": [
+"こう",
+"く"
+],
+"kun": [
+"おおやけ"
+],
+"components": [
+"ハ",
+"厶"
+]
+},
+{
+"char": "六",
+"jlpt": 5,
+"strokes": 4,
+"meanings": [
+"six"
+],
+"on": [
+"ろく",
+"りく"
+],
+"kun": [
+"む",
+"むっ",
+"むい"
+],
+"components": [
+"ハ",
+"亠"
+]
+},
+{
+"char": "円",
+"jlpt": 5,
+"strokes": 4,
+"meanings": [
+"circle",
+"yen",
+"round"
+],
+"on": [
+"えん"
+],
+"kun": [
+"まる",
+"まど",
+"まろ"
+],
+"components": [
+"冂",
+"亠",
+"一",
+"｜"
+]
+},
+{
+"char": "写",
+"jlpt": 4,
+"strokes": 5,
+"meanings": [
+"copy",
+"be photographed",
+"describe"
+],
+"on": [
+"しゃ",
+"じゃ"
+],
+"kun": [
+"うつ"
+],
+"components": [
+"一",
+"冖",
+"勹"
+]
+},
+{
+"char": "冬",
+"jlpt": 4,
+"strokes": 5,
+"meanings": [
+"winter"
+],
+"on": [
+"とう"
+],
+"kun": [
+"ふゆ"
+],
+"components": [
+"夂",
+"丶",
+"攵"
+]
+},
+{
+"char": "出",
+"jlpt": 5,
+"strokes": 5,
+"meanings": [
+"exit",
+"leave",
+"go out",
+"come out",
+"put out",
+"protrude"
+],
+"on": [
+"しゅつ",
+"すい"
+],
+"kun": [
+"で",
+"だ",
+"い"
+],
+"components": [
+"｜",
+"山"
+]
+},
+{
+"char": "切",
+"jlpt": 4,
+"strokes": 4,
+"meanings": [
+"cut",
+"cutoff",
+"be sharp"
+],
+"on": [
+"せつ",
+"さい"
+],
+"kun": [
+"き",
+"ぎ"
+],
+"components": [
+"刀",
+"匕"
+]
+},
+{
+"char": "別",
+"jlpt": 4,
+"strokes": 7,
+"meanings": [
+"separate",
+"branch off",
+"diverge",
+"fork",
+"another",
+"extra",
+"specially"
+],
+"on": [
+"べつ"
+],
+"kun": [
+"わか",
+"わ"
+],
+"components": [
+"刂",
+"口",
+"力"
+]
+},
+{
+"char": "前",
+"jlpt": 5,
+"strokes": 9,
+"meanings": [
+"in front",
+"before"
+],
+"on": [
+"ぜん"
+],
+"kun": [
+"まえ"
+],
+"components": [
+"一",
+"刂",
+"月",
+"并"
+]
+},
+{
+"char": "力",
+"jlpt": 4,
+"strokes": 2,
+"meanings": [
+"power",
+"strength",
+"strong",
+"strain",
+"bear up",
+"exert"
+],
+"on": [
+"りょく",
+"りき",
+"りい"
+],
+"kun": [
+"ちから"
+],
+"components": [
+"力"
+]
+},
+{
+"char": "勉",
+"jlpt": 4,
+"strokes": 10,
+"meanings": [
+"exertion",
+"endeavour",
+"encourage",
+"strive",
+"make effort",
+"diligent"
+],
+"on": [
+"べん"
+],
+"kun": [
+"つと"
+],
+"components": [
+"力",
+"免",
+"儿"
+]
+},
+{
+"char": "動",
+"jlpt": 4,
+"strokes": 11,
+"meanings": [
+"move",
+"motion",
+"change",
+"confusion",
+"shift",
+"shake"
+],
+"on": [
+"どう"
+],
+"kun": [
+"うご"
+],
+"components": [
+"｜",
+"一",
+"日",
+"力",
+"里"
+]
+},
+{
+"char": "北",
+"jlpt": 5,
+"strokes": 5,
+"meanings": [
+"north"
+],
+"on": [
+"ほく"
+],
+"kun": [
+"きた"
+],
+"components": [
+"匕",
+"爿"
+]
+},
+{
+"char": "医",
+"jlpt": 4,
+"strokes": 7,
+"meanings": [
+"doctor",
+"medicine"
+],
+"on": [
+"い"
+],
+"kun": [
+"い",
+"くすし"
+],
+"components": [
+"矢",
+"匚"
+]
+},
+{
+"char": "十",
+"jlpt": 5,
+"strokes": 2,
+"meanings": [
+"ten"
+],
+"on": [
+"じゅう",
+"じっ",
+"じゅっ"
+],
+"kun": [
+"とお",
+"と",
+"そ"
+],
+"components": [
+"十"
+]
+},
+{
+"char": "千",
+"jlpt": 5,
+"strokes": 3,
+"meanings": [
+"thousand"
+],
+"on": [
+"せん"
+],
+"kun": [
+"ち"
+],
+"components": [
+"ノ",
+"十"
+]
+},
+{
+"char": "午",
+"jlpt": 5,
+"strokes": 4,
+"meanings": [
+"noon",
+"sign of the horse",
+"11AM-1PM",
+"seventh sign of Chinese zodiac"
+],
+"on": [
+"ご"
+],
+"kun": [
+"うま"
+],
+"components": [
+"ノ",
+"干",
+"十"
+]
+},
+{
+"char": "半",
+"jlpt": 5,
+"strokes": 5,
+"meanings": [
+"half",
+"middle",
+"odd number",
+"semi-",
+"part-"
+],
+"on": [
+"はん"
+],
+"kun": [
+"なか"
+],
+"components": [
+"｜",
+"二",
+"并",
+"十"
+]
+},
+{
+"char": "南",
+"jlpt": 5,
+"strokes": 9,
+"meanings": [
+"south"
+],
+"on": [
+"なん",
+"な"
+],
+"kun": [
+"みなみ"
+],
+"components": [
+"干",
+"十",
+"并",
+"冂"
+]
+},
+{
+"char": "去",
+"jlpt": 4,
+"strokes": 5,
+"meanings": [
+"gone",
+"past",
+"quit",
+"leave",
+"elapse",
+"eliminate",
+"divorce"
+],
+"on": [
+"きょ",
+"こ"
+],
+"kun": [
+"さ"
+],
+"components": [
+"土",
+"厶"
+]
+},
+{
+"char": "友",
+"jlpt": 5,
+"strokes": 4,
+"meanings": [
+"friend"
+],
+"on": [
+"ゆう"
+],
+"kun": [
+"とも"
+],
+"components": [
+"ノ",
+"一",
+"又"
+]
+},
+{
+"char": "口",
+"jlpt": 4,
+"strokes": 3,
+"meanings": [
+"mouth"
+],
+"on": [
+"こう",
+"く"
+],
+"kun": [
+"くち"
+],
+"components": [
+"囗",
+"口"
+]
+},
+{
+"char": "古",
+"jlpt": 4,
+"strokes": 5,
+"meanings": [
+"old"
+],
+"on": [
+"こ"
+],
+"kun": [
+"ふる"
+],
+"components": [
+"口",
+"十"
+]
+},
+{
+"char": "台",
+"jlpt": 4,
+"strokes": 5,
+"meanings": [
+"pedestal",
+"a stand",
+"counter for machines and vehicles"
+],
+"on": [
+"だい",
+"たい"
+],
+"kun": [
+"うてな",
+"われ",
+"つかさ"
+],
+"components": [
+"口",
+"厶"
+]
+},
+{
+"char": "右",
+"jlpt": 5,
+"strokes": 5,
+"meanings": [
+"right"
+],
+"on": [
+"う",
+"ゆう"
+],
+"kun": [
+"みぎ"
+],
+"components": [
+"ノ",
+"一",
+"口"
+]
+},
+{
+"char": "同",
+"jlpt": 4,
+"strokes": 6,
+"meanings": [
+"same",
+"agree",
+"equal"
+],
+"on": [
+"どう"
+],
+"kun": [
+"おな"
+],
+"components": [
+"口",
+"冂",
+"一"
+]
+},
+{
+"char": "名",
+"jlpt": 5,
+"strokes": 6,
+"meanings": [
+"name",
+"noted",
+"distinguished",
+"reputation"
+],
+"on": [
+"めい",
+"みょう"
+],
+"kun": [
+"な"
+],
+"components": [
+"口",
+"夕"
+]
+},
+{
+"char": "味",
+"jlpt": 4,
+"strokes": 8,
+"meanings": [
+"flavor",
+"taste"
+],
+"on": [
+"み"
+],
+"kun": [
+"あじ"
+],
+"components": [
+"｜",
+"口",
+"二",
+"ハ",
+"木",
+"亠"
+]
+},
+{
+"char": "品",
+"jlpt": 4,
+"strokes": 9,
+"meanings": [
+"goods",
+"refinement",
+"dignity",
+"article",
+"counter for meal courses"
+],
+"on": [
+"ひん",
+"ほん"
+],
+"kun": [
+"しな"
+],
+"components": [
+"口",
+"品"
+]
+},
+{
+"char": "員",
+"jlpt": 4,
+"strokes": 10,
+"meanings": [
+"employee",
+"member",
+"number",
+"the one in charge"
+],
+"on": [
+"いん"
+],
+"kun": [],
+"components": [
+"貝",
+"目",
+"ハ",
+"口"
+]
+},
+{
+"char": "問",
+"jlpt": 4,
+"strokes": 11,
+"meanings": [
+"question",
+"ask",
+"problem"
+],
+"on": [
+"もん"
+],
+"kun": [
+"と",
+"とん"
+],
+"components": [
+"口",
+"門"
+]
+},
+{
+"char": "四",
+"jlpt": 5,
+"strokes": 5,
+"meanings": [
+"four"
+],
+"on": [
+"し"
+],
+"kun": [
+"よ",
+"よっ",
+"よん"
+],
+"components": [
+"儿",
+"囗"
+]
+},
+{
+"char": "図",
+"jlpt": 4,
+"strokes": 7,
+"meanings": [
+"map",
+"drawing",
+"plan",
+"extraordinary",
+"audacious"
+],
+"on": [
+"ず",
+"と"
+],
+"kun": [
+"え",
+"はか"
+],
+"components": [
+"斗",
+"囗"
+]
+},
+{
+"char": "国",
+"jlpt": 5,
+"strokes": 8,
+"meanings": [
+"country"
+],
+"on": [
+"こく"
+],
+"kun": [
+"くに"
+],
+"components": [
+"王",
+"囗",
+"丶"
+]
+},
+{
+"char": "土",
+"jlpt": 5,
+"strokes": 3,
+"meanings": [
+"soil",
+"earth",
+"ground",
+"Turkey"
+],
+"on": [
+"ど",
+"と"
+],
+"kun": [
+"つち"
+],
+"components": [
+"土"
+]
+},
+{
+"char": "地",
+"jlpt": 4,
+"strokes": 6,
+"meanings": [
+"ground",
+"earth"
+],
+"on": [
+"ち",
+"じ"
+],
+"kun": [],
+"components": [
+"土",
+"也"
+]
+},
+{
+"char": "堂",
+"jlpt": 4,
+"strokes": 11,
+"meanings": [
+"public chamber",
+"hall"
+],
+"on": [
+"どう"
+],
+"kun": [],
+"components": [
+"口",
+"⺌",
+"土",
+"冖"
+]
+},
+{
+"char": "場",
+"jlpt": 4,
+"strokes": 12,
+"meanings": [
+"location",
+"place"
+],
+"on": [
+"じょう",
+"ちょう"
+],
+"kun": [
+"ば"
+],
+"components": [
+"土",
+"日",
+"勿"
+]
+},
+{
+"char": "売",
+"jlpt": 4,
+"strokes": 7,
+"meanings": [
+"sell"
+],
+"on": [
+"ばい"
+],
+"kun": [
+"う"
+],
+"components": [
+"士",
+"儿",
+"冖"
+]
+},
+{
+"char": "夏",
+"jlpt": 4,
+"strokes": 10,
+"meanings": [
+"summer"
+],
+"on": [
+"か",
+"が",
+"げ"
+],
+"kun": [
+"なつ"
+],
+"components": [
+"一",
+"自",
+"夂"
+]
+},
+{
+"char": "夕",
+"jlpt": 4,
+"strokes": 3,
+"meanings": [
+"evening"
+],
+"on": [
+"せき"
+],
+"kun": [
+"ゆう"
+],
+"components": [
+"夕"
+]
+},
+{
+"char": "外",
+"jlpt": 5,
+"strokes": 5,
+"meanings": [
+"outside"
+],
+"on": [
+"がい",
+"げ"
+],
+"kun": [
+"そと",
+"ほか",
+"はず",
+"と"
+],
+"components": [
+"卜",
+"夕"
+]
+},
+{
+"char": "多",
+"jlpt": 4,
+"strokes": 6,
+"meanings": [
+"many",
+"frequent",
+"much"
+],
+"on": [
+"た"
+],
+"kun": [
+"おお",
+"まさ"
+],
+"components": [
+"夕"
+]
+},
+{
+"char": "夜",
+"jlpt": 4,
+"strokes": 8,
+"meanings": [
+"night",
+"evening"
+],
+"on": [
+"や"
+],
+"kun": [
+"よ",
+"よる"
+],
+"components": [
+"⺅",
+"夕",
+"亠"
+]
+},
+{
+"char": "大",
+"jlpt": 5,
+"strokes": 3,
+"meanings": [
+"large",
+"big"
+],
+"on": [
+"だい",
+"たい"
+],
+"kun": [
+"おお"
+],
+"components": [
+"大"
+]
+},
+{
+"char": "天",
+"jlpt": 5,
+"strokes": 4,
+"meanings": [
+"heavens",
+"sky",
+"imperial"
+],
+"on": [
+"てん"
+],
+"kun": [
+"あまつ",
+"あめ",
+"あま"
+],
+"components": [
+"一",
+"大"
+]
+},
+{
+"char": "女",
+"jlpt": 5,
+"strokes": 3,
+"meanings": [
+"woman",
+"female"
+],
+"on": [
+"じょ",
+"にょ",
+"にょう"
+],
+"kun": [
+"おんな",
+"め"
+],
+"components": [
+"女"
+]
+},
+{
+"char": "妹",
+"jlpt": 4,
+"strokes": 8,
+"meanings": [
+"younger sister"
+],
+"on": [
+"まい"
+],
+"kun": [
+"いもうと"
+],
+"components": [
+"｜",
+"女",
+"二",
+"ハ",
+"木",
+"亠"
+]
+},
+{
+"char": "姉",
+"jlpt": 4,
+"strokes": 8,
+"meanings": [
+"elder sister"
+],
+"on": [
+"し"
+],
+"kun": [
+"あね",
+"はは"
+],
+"components": [
+"巾",
+"女",
+"亠"
+]
+},
+{
+"char": "始",
+"jlpt": 4,
+"strokes": 8,
+"meanings": [
+"commence",
+"begin"
+],
+"on": [
+"し"
+],
+"kun": [
+"はじ"
+],
+"components": [
+"口",
+"女",
+"厶"
+]
+},
+{
+"char": "子",
+"jlpt": 5,
+"strokes": 3,
+"meanings": [
+"child",
+"sign of the rat",
+"11PM-1AM",
+"first sign of Chinese zodiac"
+],
+"on": [
+"し",
+"す",
+"つ"
+],
+"kun": [
+"こ",
+"ね"
+],
+"components": [
+"子"
+]
+},
+{
+"char": "字",
+"jlpt": 4,
+"strokes": 6,
+"meanings": [
+"character",
+"letter",
+"word",
+"section of village"
+],
+"on": [
+"じ"
+],
+"kun": [
+"あざ",
+"あざな",
+"な"
+],
+"components": [
+"子",
+"宀"
+]
+},
+{
+"char": "学",
+"jlpt": 5,
+"strokes": 8,
+"meanings": [
+"study",
+"learning",
+"science"
+],
+"on": [
+"がく"
+],
+"kun": [
+"まな"
+],
+"components": [
+"子",
+"⺌",
+"冖"
+]
+},
+{
+"char": "安",
+"jlpt": 4,
+"strokes": 6,
+"meanings": [
+"relax",
+"cheap",
+"low",
+"quiet",
+"rested",
+"contented",
+"peaceful"
+],
+"on": [
+"あん"
+],
+"kun": [
+"やす"
+],
+"components": [
+"女",
+"宀"
+]
+},
+{
+"char": "室",
+"jlpt": 4,
+"strokes": 9,
+"meanings": [
+"room",
+"apartment",
+"chamber",
+"greenhouse",
+"cellar"
+],
+"on": [
+"しつ"
+],
+"kun": [
+"むろ"
+],
+"components": [
+"至",
+"土",
+"厶",
+"宀"
+]
+},
+{
+"char": "家",
+"jlpt": 4,
+"strokes": 10,
+"meanings": [
+"house",
+"home",
+"family",
+"professional",
+"expert",
+"performer"
+],
+"on": [
+"か",
+"け"
+],
+"kun": [
+"いえ",
+"や",
+"うち"
+],
+"components": [
+"宀",
+"豕"
+]
+},
+{
+"char": "小",
+"jlpt": 5,
+"strokes": 3,
+"meanings": [
+"little",
+"small"
+],
+"on": [
+"しょう"
+],
+"kun": [
+"ちい",
+"こ",
+"お",
+"さ"
+],
+"components": [
+"小"
+]
+},
+{
+"char": "少",
+"jlpt": 4,
+"strokes": 4,
+"meanings": [
+"few",
+"little"
+],
+"on": [
+"しょう"
+],
+"kun": [
+"すく",
+"すこ"
+],
+"components": [
+"ノ",
+"小"
+]
+},
+{
+"char": "屋",
+"jlpt": 4,
+"strokes": 9,
+"meanings": [
+"roof",
+"house",
+"shop",
+"dealer",
+"seller"
+],
+"on": [
+"おく"
+],
+"kun": [
+"や"
+],
+"components": [
+"至",
+"土",
+"厶",
+"尸"
+]
+},
+{
+"char": "山",
+"jlpt": 5,
+"strokes": 3,
+"meanings": [
+"mountain"
+],
+"on": [
+"さん",
+"せん"
+],
+"kun": [
+"やま"
+],
+"components": [
+"山"
+]
+},
+{
+"char": "川",
+"jlpt": 5,
+"strokes": 3,
+"meanings": [
+"stream",
+"river",
+"river or three-stroke river radical (no. 47)"
+],
+"on": [
+"せん"
+],
+"kun": [
+"かわ"
+],
+"components": [
+"川"
+]
+},
+{
+"char": "工",
+"jlpt": 4,
+"strokes": 3,
+"meanings": [
+"craft",
+"construction",
+"katakana e radical (no. 48)"
+],
+"on": [
+"こう",
+"く",
+"ぐ"
+],
+"kun": [],
+"components": [
+"工"
+]
+},
+{
+"char": "左",
+"jlpt": 5,
+"strokes": 5,
+"meanings": [
+"left"
+],
+"on": [
+"さ",
+"しゃ"
+],
+"kun": [
+"ひだり"
+],
+"components": [
+"ノ",
+"一",
+"工"
+]
+},
+{
+"char": "帰",
+"jlpt": 4,
+"strokes": 10,
+"meanings": [
+"homecoming",
+"arrive at",
+"lead to",
+"result in"
+],
+"on": [
+"き"
+],
+"kun": [
+"かえ",
+"おく",
+"とつ"
+],
+"components": [
+"ヨ",
+"刂",
+"巾",
+"冖"
+]
+},
+{
+"char": "年",
+"jlpt": 5,
+"strokes": 6,
+"meanings": [
+"year",
+"counter for years"
+],
+"on": [
+"ねん"
+],
+"kun": [
+"とし"
+],
+"components": [
+"ノ",
+"一",
+"干"
+]
+},
+{
+"char": "広",
+"jlpt": 4,
+"strokes": 5,
+"meanings": [
+"wide",
+"broad",
+"spacious"
+],
+"on": [
+"こう"
+],
+"kun": [
+"ひろ"
+],
+"components": [
+"厶",
+"广"
+]
+},
+{
+"char": "店",
+"jlpt": 4,
+"strokes": 8,
+"meanings": [
+"store",
+"shop"
+],
+"on": [
+"てん"
+],
+"kun": [
+"みせ",
+"たな"
+],
+"components": [
+"口",
+"卜",
+"广"
+]
+},
+{
+"char": "度",
+"jlpt": 4,
+"strokes": 9,
+"meanings": [
+"degrees",
+"occurrence",
+"time",
+"counter for occurrences",
+"consider",
+"attitude"
+],
+"on": [
+"ど",
+"と",
+"たく"
+],
+"kun": [
+"たび",
+"た"
+],
+"components": [
+"又",
+"广",
+"一",
+"凵"
+]
+},
+{
+"char": "建",
+"jlpt": 4,
+"strokes": 9,
+"meanings": [
+"build"
+],
+"on": [
+"けん",
+"こん"
+],
+"kun": [
+"た",
+"だ"
+],
+"components": [
+"廴",
+"聿"
+]
+},
+{
+"char": "弟",
+"jlpt": 4,
+"strokes": 7,
+"meanings": [
+"younger brother",
+"faithful service to elders"
+],
+"on": [
+"てい",
+"だい",
+"で"
+],
+"kun": [
+"おとうと"
+],
+"components": [
+"｜",
+"ノ",
+"弓",
+"并"
+]
+},
+{
+"char": "強",
+"jlpt": 4,
+"strokes": 11,
+"meanings": [
+"strong"
+],
+"on": [
+"きょう",
+"ごう"
+],
+"kun": [
+"つよ",
+"し",
+"こわ"
+],
+"components": [
+"弓",
+"虫",
+"厶"
+]
+},
+{
+"char": "待",
+"jlpt": 4,
+"strokes": 9,
+"meanings": [
+"wait",
+"depend on"
+],
+"on": [
+"たい"
+],
+"kun": [
+"ま"
+],
+"components": [
+"寸",
+"土",
+"彳"
+]
+},
+{
+"char": "後",
+"jlpt": 5,
+"strokes": 9,
+"meanings": [
+"behind",
+"back",
+"later"
+],
+"on": [
+"ご",
+"こう"
+],
+"kun": [
+"のち",
+"うし",
+"うしろ",
+"あと",
+"おく"
+],
+"components": [
+"夂",
+"幺",
+"彳"
+]
+},
+{
+"char": "心",
+"jlpt": 4,
+"strokes": 4,
+"meanings": [
+"heart",
+"mind",
+"spirit",
+"heart radical (no. 61)"
+],
+"on": [
+"しん"
+],
+"kun": [
+"こころ",
+"ごころ"
+],
+"components": [
+"心"
+]
+},
+{
+"char": "思",
+"jlpt": 4,
+"strokes": 9,
+"meanings": [
+"think"
+],
+"on": [
+"し"
+],
+"kun": [
+"おも",
+"おもえら",
+"おぼ"
+],
+"components": [
+"心",
+"田"
+]
+},
+{
+"char": "急",
+"jlpt": 4,
+"strokes": 9,
+"meanings": [
+"hurry",
+"emergency",
+"sudden",
+"steep"
+],
+"on": [
+"きゅう"
+],
+"kun": [
+"いそ",
+"せ"
+],
+"components": [
+"ヨ",
+"心",
+"勹"
+]
+},
+{
+"char": "悪",
+"jlpt": 4,
+"strokes": 11,
+"meanings": [
+"bad",
+"vice",
+"rascal",
+"false",
+"evil",
+"wrong"
+],
+"on": [
+"あく",
+"お"
+],
+"kun": [
+"わる",
+"あ",
+"にく",
+"ああ",
+"いずくに",
+"いずくんぞ"
+],
+"components": [
+"｜",
+"一",
+"口",
+"心"
+]
+},
+{
+"char": "意",
+"jlpt": 4,
+"strokes": 13,
+"meanings": [
+"idea",
+"mind",
+"heart",
+"taste",
+"thought",
+"desire",
+"care",
+"liking"
+],
+"on": [
+"い"
+],
+"kun": [],
+"components": [
+"音",
+"心",
+"日",
+"立"
+]
+},
+{
+"char": "手",
+"jlpt": 4,
+"strokes": 4,
+"meanings": [
+"hand"
+],
+"on": [
+"しゅ",
+"ず"
+],
+"kun": [
+"て",
+"た"
+],
+"components": [
+"手"
+]
+},
+{
+"char": "持",
+"jlpt": 4,
+"strokes": 9,
+"meanings": [
+"hold",
+"have"
+],
+"on": [
+"じ"
+],
+"kun": [
+"も"
+],
+"components": [
+"寸",
+"土",
+"扌"
+]
+},
+{
+"char": "教",
+"jlpt": 4,
+"strokes": 11,
+"meanings": [
+"teach",
+"faith",
+"doctrine"
+],
+"on": [
+"きょう"
+],
+"kun": [
+"おし",
+"おそ"
+],
+"components": [
+"子",
+"⺹",
+"攵"
+]
+},
+{
+"char": "文",
+"jlpt": 4,
+"strokes": 4,
+"meanings": [
+"sentence",
+"literature",
+"style",
+"art",
+"decoration",
+"figures",
+"plan",
+"literary radical (no. 67)"
+],
+"on": [
+"ぶん",
+"もん"
+],
+"kun": [
+"ふみ",
+"あや"
+],
+"components": [
+"文"
+]
+},
+{
+"char": "料",
+"jlpt": 4,
+"strokes": 10,
+"meanings": [
+"fee",
+"materials"
+],
+"on": [
+"りょう"
+],
+"kun": [],
+"components": [
+"斗",
+"米"
+]
+},
+{
+"char": "新",
+"jlpt": 4,
+"strokes": 13,
+"meanings": [
+"new"
+],
+"on": [
+"しん"
+],
+"kun": [
+"あたら",
+"あら",
+"にい"
+],
+"components": [
+"斤",
+"十",
+"辛",
+"并",
+"木",
+"立",
+"亠"
+]
+},
+{
+"char": "方",
+"jlpt": 4,
+"strokes": 4,
+"meanings": [
+"direction",
+"person",
+"alternative"
+],
+"on": [
+"ほう"
+],
+"kun": [
+"かた",
+"がた"
+],
+"components": [
+"方"
+]
+},
+{
+"char": "旅",
+"jlpt": 4,
+"strokes": 10,
+"meanings": [
+"trip",
+"travel"
+],
+"on": [
+"りょ"
+],
+"kun": [
+"たび"
+],
+"components": [
+"ノ",
+"方"
+]
+},
+{
+"char": "族",
+"jlpt": 4,
+"strokes": 11,
+"meanings": [
+"tribe",
+"family"
+],
+"on": [
+"ぞく"
+],
+"kun": [],
+"components": [
+"方",
+"矢"
+]
+},
+{
+"char": "日",
+"jlpt": 5,
+"strokes": 4,
+"meanings": [
+"day",
+"sun",
+"Japan",
+"counter for days"
+],
+"on": [
+"にち",
+"じつ"
+],
+"kun": [
+"ひ",
+"び",
+"か"
+],
+"components": [
+"日"
+]
+},
+{
+"char": "早",
+"jlpt": 4,
+"strokes": 6,
+"meanings": [
+"early",
+"fast"
+],
+"on": [
+"そう",
+"さっ"
+],
+"kun": [
+"はや",
+"さ"
+],
+"components": [
+"十",
+"日"
+]
+},
+{
+"char": "明",
+"jlpt": 4,
+"strokes": 8,
+"meanings": [
+"bright",
+"light"
+],
+"on": [
+"めい",
+"みょう",
+"みん"
+],
+"kun": [
+"あ",
+"あか",
+"あき"
+],
+"components": [
+"月",
+"日"
+]
+},
+{
+"char": "映",
+"jlpt": 4,
+"strokes": 9,
+"meanings": [
+"reflect",
+"reflection",
+"projection"
+],
+"on": [
+"えい"
+],
+"kun": [
+"うつ",
+"は",
+"ば"
+],
+"components": [
+"ノ",
+"日",
+"大"
+]
+},
+{
+"char": "春",
+"jlpt": 4,
+"strokes": 9,
+"meanings": [
+"springtime",
+"spring (season)"
+],
+"on": [
+"しゅん"
+],
+"kun": [
+"はる"
+],
+"components": [
+"一",
+"二",
+"日",
+"人"
+]
+},
+{
+"char": "昼",
+"jlpt": 4,
+"strokes": 9,
+"meanings": [
+"daytime",
+"noon"
+],
+"on": [
+"ちゅう"
+],
+"kun": [
+"ひる"
+],
+"components": [
+"一",
+"日",
+"尸",
+"丶"
+]
+},
+{
+"char": "時",
+"jlpt": 5,
+"strokes": 10,
+"meanings": [
+"time",
+"hour"
+],
+"on": [
+"じ"
+],
+"kun": [
+"とき",
+"どき"
+],
+"components": [
+"寸",
+"土",
+"日"
+]
+},
+{
+"char": "曜",
+"jlpt": 4,
+"strokes": 18,
+"meanings": [
+"weekday"
+],
+"on": [
+"よう"
+],
+"kun": [],
+"components": [
+"ヨ",
+"日",
+"隹"
+]
+},
+{
+"char": "書",
+"jlpt": 5,
+"strokes": 10,
+"meanings": [
+"write"
+],
+"on": [
+"しょ"
+],
+"kun": [
+"か",
+"が",
+"がき"
+],
+"components": [
+"日",
+"聿"
+]
+},
+{
+"char": "月",
+"jlpt": 5,
+"strokes": 4,
+"meanings": [
+"month",
+"moon"
+],
+"on": [
+"げつ",
+"がつ"
+],
+"kun": [
+"つき"
+],
+"components": [
+"月"
+]
+},
+{
+"char": "有",
+"jlpt": 4,
+"strokes": 6,
+"meanings": [
+"possess",
+"have",
+"exist",
+"happen",
+"occur",
+"approx"
+],
+"on": [
+"ゆう",
+"う"
+],
+"kun": [
+"あ"
+],
+"components": [
+"ノ",
+"一",
+"月"
+]
+},
+{
+"char": "服",
+"jlpt": 4,
+"strokes": 8,
+"meanings": [
+"clothing",
+"admit",
+"obey",
+"discharge"
+],
+"on": [
+"ふく"
+],
+"kun": [],
+"components": [
+"月",
+"又",
+"卩"
+]
+},
+{
+"char": "朝",
+"jlpt": 4,
+"strokes": 12,
+"meanings": [
+"morning",
+"dynasty",
+"regime",
+"epoch",
+"period",
+"(North) Korea"
+],
+"on": [
+"ちょう"
+],
+"kun": [
+"あさ"
+],
+"components": [
+"月",
+"十",
+"日"
+]
+},
+{
+"char": "木",
+"jlpt": 5,
+"strokes": 4,
+"meanings": [
+"tree",
+"wood"
+],
+"on": [
+"ぼく",
+"もく"
+],
+"kun": [
+"き",
+"こ"
+],
+"components": [
+"木"
+]
+},
+{
+"char": "本",
+"jlpt": 5,
+"strokes": 5,
+"meanings": [
+"book",
+"present",
+"main",
+"origin",
+"true",
+"real",
+"counter for long cylindrical things"
+],
+"on": [
+"ほん"
+],
+"kun": [
+"もと"
+],
+"components": [
+"一",
+"木"
+]
+},
+{
+"char": "来",
+"jlpt": 5,
+"strokes": 7,
+"meanings": [
+"come",
+"due",
+"next",
+"cause",
+"become"
+],
+"on": [
+"らい",
+"たい"
+],
+"kun": [
+"く",
+"きた",
+"き",
+"こ"
+],
+"components": [
+"｜",
+"二",
+"米",
+"亠",
+"木"
+]
+},
+{
+"char": "東",
+"jlpt": 5,
+"strokes": 8,
+"meanings": [
+"east"
+],
+"on": [
+"とう"
+],
+"kun": [
+"ひがし"
+],
+"components": [
+"｜",
+"一",
+"日",
+"木",
+"田"
+]
+},
+{
+"char": "校",
+"jlpt": 5,
+"strokes": 10,
+"meanings": [
+"exam",
+"school",
+"printing",
+"proof",
+"correction"
+],
+"on": [
+"こう",
+"きょう"
+],
+"kun": [],
+"components": [
+"父",
+"木",
+"亠"
+]
+},
+{
+"char": "業",
+"jlpt": 4,
+"strokes": 13,
+"meanings": [
+"business",
+"vocation",
+"arts",
+"performance"
+],
+"on": [
+"ぎょう",
+"ごう"
+],
+"kun": [
+"わざ"
+],
+"components": [
+"｜",
+"一",
+"王",
+"并",
+"木",
+"羊",
+"耒"
+]
+},
+{
+"char": "楽",
+"jlpt": 4,
+"strokes": 13,
+"meanings": [
+"music",
+"comfort",
+"ease"
+],
+"on": [
+"がく",
+"らく",
+"ごう"
+],
+"kun": [
+"たの",
+"この"
+],
+"components": [
+"白",
+"木",
+"冫"
+]
+},
+{
+"char": "歌",
+"jlpt": 4,
+"strokes": 14,
+"meanings": [
+"song",
+"sing"
+],
+"on": [
+"か"
+],
+"kun": [
+"うた"
+],
+"components": [
+"欠",
+"口",
+"亅"
+]
+},
+{
+"char": "止",
+"jlpt": 4,
+"strokes": 4,
+"meanings": [
+"stop",
+"halt"
+],
+"on": [
+"し"
+],
+"kun": [
+"と",
+"ど",
+"とど",
+"や",
+"よ",
+"さ"
+],
+"components": [
+"止"
+]
+},
+{
+"char": "正",
+"jlpt": 4,
+"strokes": 5,
+"meanings": [
+"correct",
+"justice",
+"righteous",
+"10**40"
+],
+"on": [
+"せい",
+"しょう"
+],
+"kun": [
+"ただ",
+"まさ"
+],
+"components": [
+"一",
+"止"
+]
+},
+{
+"char": "歩",
+"jlpt": 4,
+"strokes": 8,
+"meanings": [
+"walk",
+"counter for steps"
+],
+"on": [
+"ほ",
+"ぶ",
+"ふ"
+],
+"kun": [
+"ある",
+"あゆ"
+],
+"components": [
+"ノ",
+"止",
+"小"
+]
+},
+{
+"char": "死",
+"jlpt": 4,
+"strokes": 6,
+"meanings": [
+"death",
+"die"
+],
+"on": [
+"し"
+],
+"kun": [
+"し"
+],
+"components": [
+"一",
+"夕",
+"匕",
+"歹"
+]
+},
+{
+"char": "母",
+"jlpt": 5,
+"strokes": 5,
+"meanings": [
+"mother"
+],
+"on": [
+"ぼ"
+],
+"kun": [
+"はは",
+"も"
+],
+"components": [
+"母",
+"毋"
+]
+},
+{
+"char": "毎",
+"jlpt": 5,
+"strokes": 6,
+"meanings": [
+"every"
+],
+"on": [
+"まい"
+],
+"kun": [
+"ごと"
+],
+"components": [
+"母",
+"毋"
+]
+},
+{
+"char": "気",
+"jlpt": 5,
+"strokes": 6,
+"meanings": [
+"spirit",
+"mind",
+"air",
+"atmosphere",
+"mood"
+],
+"on": [
+"き",
+"け"
+],
+"kun": [
+"き"
+],
+"components": [
+"气",
+"丶",
+"ノ"
+]
+},
+{
+"char": "水",
+"jlpt": 5,
+"strokes": 4,
+"meanings": [
+"water"
+],
+"on": [
+"すい"
+],
+"kun": [
+"みず"
+],
+"components": [
+"水"
+]
+},
+{
+"char": "注",
+"jlpt": 4,
+"strokes": 8,
+"meanings": [
+"pour",
+"irrigate",
+"shed (tears)",
+"flow into",
+"concentrate on",
+"notes",
+"comment",
+"annotate"
+],
+"on": [
+"ちゅう"
+],
+"kun": [
+"そそ",
+"さ",
+"つ"
+],
+"components": [
+"王",
+"氵",
+"丶"
+]
+},
+{
+"char": "洋",
+"jlpt": 4,
+"strokes": 9,
+"meanings": [
+"ocean",
+"sea",
+"foreign",
+"Western style"
+],
+"on": [
+"よう"
+],
+"kun": [],
+"components": [
+"王",
+"氵",
+"并",
+"羊"
+]
+},
+{
+"char": "海",
+"jlpt": 4,
+"strokes": 9,
+"meanings": [
+"sea",
+"ocean"
+],
+"on": [
+"かい"
+],
+"kun": [
+"うみ"
+],
+"components": [
+"氵",
+"母",
+"毋"
+]
+},
+{
+"char": "漢",
+"jlpt": 4,
+"strokes": 13,
+"meanings": [
+"Sino-",
+"China"
+],
+"on": [
+"かん"
+],
+"kun": [],
+"components": [
+"氵",
+"⺾",
+"口",
+"一",
+"大"
+]
+},
+{
+"char": "火",
+"jlpt": 5,
+"strokes": 4,
+"meanings": [
+"fire"
+],
+"on": [
+"か"
+],
+"kun": [
+"ひ",
+"び",
+"ほ"
+],
+"components": [
+"火"
+]
+},
+{
+"char": "父",
+"jlpt": 5,
+"strokes": 4,
+"meanings": [
+"father"
+],
+"on": [
+"ふ"
+],
+"kun": [
+"ちち"
+],
+"components": [
+"父"
+]
+},
+{
+"char": "牛",
+"jlpt": 4,
+"strokes": 4,
+"meanings": [
+"cow"
+],
+"on": [
+"ぎゅう"
+],
+"kun": [
+"うし"
+],
+"components": [
+"牛"
+]
+},
+{
+"char": "物",
+"jlpt": 4,
+"strokes": 8,
+"meanings": [
+"thing",
+"object",
+"matter"
+],
+"on": [
+"ぶつ",
+"もつ"
+],
+"kun": [
+"もの"
+],
+"components": [
+"勿",
+"牛",
+"勹"
+]
+},
+{
+"char": "特",
+"jlpt": 4,
+"strokes": 10,
+"meanings": [
+"special"
+],
+"on": [
+"とく"
+],
+"kun": [],
+"components": [
+"牛",
+"寸",
+"土"
+]
+},
+{
+"char": "犬",
+"jlpt": 4,
+"strokes": 4,
+"meanings": [
+"dog"
+],
+"on": [
+"けん"
+],
+"kun": [
+"いぬ"
+],
+"components": [
+"犬",
+"大",
+"丶"
+]
+},
+{
+"char": "理",
+"jlpt": 4,
+"strokes": 11,
+"meanings": [
+"logic",
+"arrangement",
+"reason",
+"justice",
+"truth"
+],
+"on": [
+"り"
+],
+"kun": [
+"ことわり"
+],
+"components": [
+"王",
+"里"
+]
+},
+{
+"char": "生",
+"jlpt": 5,
+"strokes": 5,
+"meanings": [
+"life",
+"genuine",
+"birth"
+],
+"on": [
+"せい",
+"しょう"
+],
+"kun": [
+"い",
+"う",
+"うま",
+"うまれ",
+"お",
+"は",
+"き",
+"なま",
+"な",
+"む"
+],
+"components": [
+"生"
+]
+},
+{
+"char": "用",
+"jlpt": 4,
+"strokes": 5,
+"meanings": [
+"utilize",
+"business",
+"service",
+"use",
+"employ"
+],
+"on": [
+"よう"
+],
+"kun": [
+"もち"
+],
+"components": [
+"用"
+]
+},
+{
+"char": "田",
+"jlpt": 4,
+"strokes": 5,
+"meanings": [
+"rice field",
+"rice paddy"
+],
+"on": [
+"でん"
+],
+"kun": [
+"た"
+],
+"components": [
+"田"
+]
+},
+{
+"char": "男",
+"jlpt": 5,
+"strokes": 7,
+"meanings": [
+"male"
+],
+"on": [
+"だん",
+"なん"
+],
+"kun": [
+"おとこ",
+"お"
+],
+"components": [
+"田",
+"力"
+]
+},
+{
+"char": "町",
+"jlpt": 4,
+"strokes": 7,
+"meanings": [
+"town",
+"village",
+"block",
+"street"
+],
+"on": [
+"ちょう"
+],
+"kun": [
+"まち"
+],
+"components": [
+"一",
+"田",
+"亅"
+]
+},
+{
+"char": "画",
+"jlpt": 4,
+"strokes": 8,
+"meanings": [
+"brush-stroke",
+"picture"
+],
+"on": [
+"が",
+"かく",
+"え",
+"かい"
+],
+"kun": [
+"えが",
+"かく",
+"かぎ",
+"はかりごと",
+"はか"
+],
+"components": [
+"一",
+"田",
+"凵"
+]
+},
+{
+"char": "界",
+"jlpt": 4,
+"strokes": 9,
+"meanings": [
+"world",
+"boundary"
+],
+"on": [
+"かい"
+],
+"kun": [],
+"components": [
+"田",
+"𠆢",
+"儿"
+]
+},
+{
+"char": "病",
+"jlpt": 4,
+"strokes": 10,
+"meanings": [
+"ill",
+"sick"
+],
+"on": [
+"びょう",
+"へい"
+],
+"kun": [
+"や",
+"やまい"
+],
+"components": [
+"一",
+"人",
+"冂",
+"疒"
+]
+},
+{
+"char": "発",
+"jlpt": 4,
+"strokes": 9,
+"meanings": [
+"departure",
+"discharge",
+"publish",
+"emit",
+"start from",
+"disclose",
+"counter for gunshots"
+],
+"on": [
+"はつ",
+"ほつ"
+],
+"kun": [
+"た",
+"あば",
+"おこ",
+"つか",
+"はな"
+],
+"components": [
+"二",
+"儿",
+"癶"
+]
+},
+{
+"char": "白",
+"jlpt": 5,
+"strokes": 5,
+"meanings": [
+"white"
+],
+"on": [
+"はく",
+"びゃく"
+],
+"kun": [
+"しろ",
+"しら"
+],
+"components": [
+"白"
+]
+},
+{
+"char": "百",
+"jlpt": 5,
+"strokes": 6,
+"meanings": [
+"hundred"
+],
+"on": [
+"ひゃく",
+"びゃく"
+],
+"kun": [
+"もも"
+],
+"components": [
+"一",
+"白"
+]
+},
+{
+"char": "目",
+"jlpt": 4,
+"strokes": 5,
+"meanings": [
+"eye",
+"class",
+"look",
+"insight",
+"experience",
+"care",
+"favor"
+],
+"on": [
+"もく",
+"ぼく"
+],
+"kun": [
+"め",
+"ま"
+],
+"components": [
+"目"
+]
+},
+{
+"char": "真",
+"jlpt": 4,
+"strokes": 10,
+"meanings": [
+"true",
+"reality",
+"Buddhist sect"
+],
+"on": [
+"しん"
+],
+"kun": [
+"ま",
+"まこと"
+],
+"components": [
+"一",
+"十",
+"ハ",
+"目"
+]
+},
+{
+"char": "着",
+"jlpt": 4,
+"strokes": 12,
+"meanings": [
+"don",
+"arrive",
+"wear",
+"counter for suits of clothing"
+],
+"on": [
+"ちゃく",
+"じゃく"
+],
+"kun": [
+"き",
+"つ"
+],
+"components": [
+"ノ",
+"王",
+"并",
+"目",
+"羊"
+]
+},
+{
+"char": "知",
+"jlpt": 4,
+"strokes": 8,
+"meanings": [
+"know",
+"wisdom"
+],
+"on": [
+"ち"
+],
+"kun": [
+"し"
+],
+"components": [
+"口",
+"矢"
+]
+},
+{
+"char": "研",
+"jlpt": 4,
+"strokes": 9,
+"meanings": [
+"polish",
+"study of",
+"sharpen"
+],
+"on": [
+"けん"
+],
+"kun": [
+"と"
+],
+"components": [
+"｜",
+"口",
+"石",
+"亅",
+"廾",
+"ノ"
+]
+},
+{
+"char": "社",
+"jlpt": 4,
+"strokes": 7,
+"meanings": [
+"company",
+"firm",
+"office",
+"association",
+"shrine"
+],
+"on": [
+"しゃ"
+],
+"kun": [
+"やしろ"
+],
+"components": [
+"土",
+"礻"
+]
+},
+{
+"char": "私",
+"jlpt": 4,
+"strokes": 7,
+"meanings": [
+"private",
+"I",
+"me"
+],
+"on": [
+"し"
+],
+"kun": [
+"わたくし",
+"わたし"
+],
+"components": [
+"禾",
+"厶"
+]
+},
+{
+"char": "秋",
+"jlpt": 4,
+"strokes": 9,
+"meanings": [
+"autumn"
+],
+"on": [
+"しゅう"
+],
+"kun": [
+"あき",
+"とき"
+],
+"components": [
+"火",
+"禾"
+]
+},
+{
+"char": "究",
+"jlpt": 4,
+"strokes": 7,
+"meanings": [
+"research",
+"study"
+],
+"on": [
+"きゅう",
+"く"
+],
+"kun": [
+"きわ"
+],
+"components": [
+"穴",
+"九",
+"儿",
+"宀"
+]
+},
+{
+"char": "空",
+"jlpt": 4,
+"strokes": 8,
+"meanings": [
+"empty",
+"sky",
+"void",
+"vacant",
+"vacuum"
+],
+"on": [
+"くう"
+],
+"kun": [
+"そら",
+"あ",
+"から",
+"す",
+"むな"
+],
+"components": [
+"穴",
+"工",
+"儿",
+"宀"
+]
+},
+{
+"char": "立",
+"jlpt": 4,
+"strokes": 5,
+"meanings": [
+"stand up",
+"rise",
+"set up",
+"erect"
+],
+"on": [
+"りつ",
+"りゅう",
+"りっとる"
+],
+"kun": [
+"た",
+"たて",
+"だ"
+],
+"components": [
+"立"
+]
+},
+{
+"char": "答",
+"jlpt": 4,
+"strokes": 12,
+"meanings": [
+"solution",
+"answer"
+],
+"on": [
+"とう"
+],
+"kun": [
+"こた"
+],
+"components": [
+"口",
+"竹",
+"𠆢"
+]
+},
+{
+"char": "紙",
+"jlpt": 4,
+"strokes": 10,
+"meanings": [
+"paper"
+],
+"on": [
+"し"
+],
+"kun": [
+"かみ"
+],
+"components": [
+"氏",
+"糸",
+"幺",
+"小"
+]
+},
+{
+"char": "終",
+"jlpt": 4,
+"strokes": 11,
+"meanings": [
+"end",
+"finish"
+],
+"on": [
+"しゅう"
+],
+"kun": [
+"お",
+"おわ",
+"つい"
+],
+"components": [
+"糸",
+"幺",
+"小",
+"夂"
+]
+},
+{
+"char": "習",
+"jlpt": 4,
+"strokes": 11,
+"meanings": [
+"learn"
+],
+"on": [
+"しゅう",
+"じゅ"
+],
+"kun": [
+"なら"
+],
+"components": [
+"羽",
+"白",
+"冫"
+]
+},
+{
+"char": "考",
+"jlpt": 4,
+"strokes": 6,
+"meanings": [
+"consider",
+"think over"
+],
+"on": [
+"こう"
+],
+"kun": [
+"かんが"
+],
+"components": [
+"⺹",
+"勹"
+]
+},
+{
+"char": "者",
+"jlpt": 4,
+"strokes": 8,
+"meanings": [
+"someone",
+"person"
+],
+"on": [
+"しゃ"
+],
+"kun": [
+"もの"
+],
+"components": [
+"日",
+"⺹"
+]
+},
+{
+"char": "聞",
+"jlpt": 5,
+"strokes": 14,
+"meanings": [
+"hear",
+"ask",
+"listen"
+],
+"on": [
+"ぶん",
+"もん"
+],
+"kun": [
+"き"
+],
+"components": [
+"耳",
+"門"
+]
+},
+{
+"char": "肉",
+"jlpt": 4,
+"strokes": 6,
+"meanings": [
+"meat"
+],
+"on": [
+"にく"
+],
+"kun": [
+"しし"
+],
+"components": [
+"肉",
+"冂",
+"人"
+]
+},
+{
+"char": "自",
+"jlpt": 4,
+"strokes": 6,
+"meanings": [
+"oneself"
+],
+"on": [
+"じ",
+"し"
+],
+"kun": [
+"みずか",
+"おの"
+],
+"components": [
+"自"
+]
+},
+{
+"char": "色",
+"jlpt": 4,
+"strokes": 6,
+"meanings": [
+"color"
+],
+"on": [
+"しょく",
+"しき"
+],
+"kun": [
+"いろ"
+],
+"components": [
+"色",
+"巴",
+"勹"
+]
+},
+{
+"char": "花",
+"jlpt": 4,
+"strokes": 7,
+"meanings": [
+"flower"
+],
+"on": [
+"か",
+"け"
+],
+"kun": [
+"はな"
+],
+"components": [
+"⺅",
+"匕",
+"⺾"
+]
+},
+{
+"char": "英",
+"jlpt": 4,
+"strokes": 8,
+"meanings": [
+"England",
+"English",
+"hero",
+"outstanding",
+"calyx"
+],
+"on": [
+"えい"
+],
+"kun": [
+"はなぶさ"
+],
+"components": [
+"ノ",
+"⺾",
+"大"
+]
+},
+{
+"char": "茶",
+"jlpt": 4,
+"strokes": 9,
+"meanings": [
+"tea"
+],
+"on": [
+"ちゃ",
+"さ"
+],
+"kun": [],
+"components": [
+"𠆢",
+"⺾",
+"木"
+]
+},
+{
+"char": "行",
+"jlpt": 5,
+"strokes": 6,
+"meanings": [
+"going",
+"journey",
+"carry out",
+"conduct",
+"act",
+"line",
+"row",
+"bank"
+],
+"on": [
+"こう",
+"ぎょう",
+"あん"
+],
+"kun": [
+"い",
+"ゆ",
+"ゆき",
+"いき",
+"おこな",
+"おこ"
+],
+"components": [
+"行",
+"彳"
+]
+},
+{
+"char": "西",
+"jlpt": 5,
+"strokes": 6,
+"meanings": [
+"west",
+"Spain"
+],
+"on": [
+"せい",
+"さい",
+"す"
+],
+"kun": [
+"にし"
+],
+"components": [
+"西"
+]
+},
+{
+"char": "見",
+"jlpt": 5,
+"strokes": 7,
+"meanings": [
+"see",
+"hopes",
+"chances",
+"idea",
+"opinion",
+"look at",
+"visible"
+],
+"on": [
+"けん"
+],
+"kun": [
+"み"
+],
+"components": [
+"見",
+"目",
+"儿"
+]
+},
+{
+"char": "親",
+"jlpt": 4,
+"strokes": 16,
+"meanings": [
+"parent",
+"intimacy",
+"relative",
+"familiarity",
+"dealer (cards)"
+],
+"on": [
+"しん"
+],
+"kun": [
+"おや",
+"した"
+],
+"components": [
+"見",
+"十",
+"辛",
+"并",
+"木",
+"立",
+"亠"
+]
+},
+{
+"char": "言",
+"jlpt": 4,
+"strokes": 7,
+"meanings": [
+"say",
+"word"
+],
+"on": [
+"げん",
+"ごん"
+],
+"kun": [
+"い",
+"こと"
+],
+"components": [
+"言"
+]
+},
+{
+"char": "計",
+"jlpt": 4,
+"strokes": 9,
+"meanings": [
+"plot",
+"plan",
+"scheme",
+"measure"
+],
+"on": [
+"けい"
+],
+"kun": [
+"はか"
+],
+"components": [
+"言",
+"十"
+]
+},
+{
+"char": "試",
+"jlpt": 4,
+"strokes": 13,
+"meanings": [
+"test",
+"try",
+"attempt",
+"experiment",
+"ordeal"
+],
+"on": [
+"し"
+],
+"kun": [
+"こころ",
+"ため"
+],
+"components": [
+"言",
+"工",
+"弋"
+]
+},
+{
+"char": "話",
+"jlpt": 5,
+"strokes": 13,
+"meanings": [
+"tale",
+"talk"
+],
+"on": [
+"わ"
+],
+"kun": [
+"はな",
+"はなし"
+],
+"components": [
+"言",
+"口",
+"舌"
+]
+},
+{
+"char": "語",
+"jlpt": 5,
+"strokes": 14,
+"meanings": [
+"word",
+"speech",
+"language"
+],
+"on": [
+"ご"
+],
+"kun": [
+"かた"
+],
+"components": [
+"一",
+"言",
+"口",
+"五"
+]
+},
+{
+"char": "読",
+"jlpt": 5,
+"strokes": 14,
+"meanings": [
+"read"
+],
+"on": [
+"どく",
+"とく",
+"とう"
+],
+"kun": [
+"よ"
+],
+"components": [
+"言",
+"士",
+"儿",
+"冖"
+]
+},
+{
+"char": "買",
+"jlpt": 4,
+"strokes": 12,
+"meanings": [
+"buy"
+],
+"on": [
+"ばい"
+],
+"kun": [
+"か"
+],
+"components": [
+"貝",
+"目",
+"ハ",
+"罒"
+]
+},
+{
+"char": "貸",
+"jlpt": 4,
+"strokes": 12,
+"meanings": [
+"lend"
+],
+"on": [
+"たい"
+],
+"kun": [
+"か",
+"かし"
+],
+"components": [
+"⺅",
+"貝",
+"目",
+"ハ",
+"弋"
+]
+},
+{
+"char": "質",
+"jlpt": 4,
+"strokes": 15,
+"meanings": [
+"substance",
+"quality",
+"matter",
+"temperament"
+],
+"on": [
+"しつ",
+"しち",
+"ち"
+],
+"kun": [
+"たち",
+"ただ",
+"もと",
+"わりふ"
+],
+"components": [
+"貝",
+"目",
+"ハ",
+"斤"
+]
+},
+{
+"char": "赤",
+"jlpt": 4,
+"strokes": 7,
+"meanings": [
+"red"
+],
+"on": [
+"せき",
+"しゃく"
+],
+"kun": [
+"あか"
+],
+"components": [
+"赤",
+"土"
+]
+},
+{
+"char": "走",
+"jlpt": 4,
+"strokes": 7,
+"meanings": [
+"run"
+],
+"on": [
+"そう"
+],
+"kun": [
+"はし"
+],
+"components": [
+"走",
+"土"
+]
+},
+{
+"char": "起",
+"jlpt": 4,
+"strokes": 10,
+"meanings": [
+"rouse",
+"wake up",
+"get up"
+],
+"on": [
+"き"
+],
+"kun": [
+"お",
+"おこ",
+"た"
+],
+"components": [
+"走",
+"土",
+"已"
+]
+},
+{
+"char": "足",
+"jlpt": 4,
+"strokes": 7,
+"meanings": [
+"leg",
+"foot",
+"be sufficient",
+"counter for pairs of footwear"
+],
+"on": [
+"そく"
+],
+"kun": [
+"あし",
+"た"
+],
+"components": [
+"口",
+"足"
+]
+},
+{
+"char": "車",
+"jlpt": 5,
+"strokes": 7,
+"meanings": [
+"car"
+],
+"on": [
+"しゃ"
+],
+"kun": [
+"くるま"
+],
+"components": [
+"車"
+]
+},
+{
+"char": "転",
+"jlpt": 4,
+"strokes": 11,
+"meanings": [
+"revolve",
+"turn around",
+"change"
+],
+"on": [
+"てん"
+],
+"kun": [
+"ころ",
+"まろ",
+"うたた",
+"うつ",
+"くる"
+],
+"components": [
+"車",
+"二",
+"厶"
+]
+},
+{
+"char": "近",
+"jlpt": 4,
+"strokes": 7,
+"meanings": [
+"near",
+"early",
+"akin",
+"tantamount"
+],
+"on": [
+"きん",
+"こん"
+],
+"kun": [
+"ちか"
+],
+"components": [
+"斤",
+"辶"
+]
+},
+{
+"char": "送",
+"jlpt": 4,
+"strokes": 9,
+"meanings": [
+"escort",
+"send"
+],
+"on": [
+"そう"
+],
+"kun": [
+"おく"
+],
+"components": [
+"辶",
+"并",
+"大",
+"一"
+]
+},
+{
+"char": "通",
+"jlpt": 4,
+"strokes": 10,
+"meanings": [
+"traffic",
+"pass through",
+"avenue",
+"commute",
+"counter for letters, notes, documents, etc."
+],
+"on": [
+"つう",
+"つ"
+],
+"kun": [
+"とお",
+"どお",
+"かよ"
+],
+"components": [
+"辶",
+"用",
+"マ"
+]
+},
+{
+"char": "週",
+"jlpt": 4,
+"strokes": 11,
+"meanings": [
+"week"
+],
+"on": [
+"しゅう"
+],
+"kun": [],
+"components": [
+"口",
+"辶",
+"土",
+"冂"
+]
+},
+{
+"char": "運",
+"jlpt": 4,
+"strokes": 12,
+"meanings": [
+"carry",
+"luck",
+"destiny",
+"fate",
+"lot",
+"transport",
+"progress",
+"advance"
+],
+"on": [
+"うん"
+],
+"kun": [
+"はこ"
+],
+"components": [
+"辶",
+"車",
+"冖"
+]
+},
+{
+"char": "道",
+"jlpt": 4,
+"strokes": 12,
+"meanings": [
+"road-way",
+"street",
+"district",
+"journey",
+"course",
+"moral",
+"teachings"
+],
+"on": [
+"どう",
+"とう"
+],
+"kun": [
+"みち",
+"いう"
+],
+"components": [
+"辶",
+"自",
+"并",
+"首"
+]
+},
+{
+"char": "重",
+"jlpt": 4,
+"strokes": 9,
+"meanings": [
+"heavy",
+"important",
+"esteem",
+"respect",
+"heap up",
+"pile up",
+"nest of boxes",
+"-fold"
+],
+"on": [
+"じゅう",
+"ちょう"
+],
+"kun": [
+"え",
+"おも",
+"かさ"
+],
+"components": [
+"｜",
+"ノ",
+"一",
+"日",
+"里"
+]
+},
+{
+"char": "野",
+"jlpt": 4,
+"strokes": 11,
+"meanings": [
+"plains",
+"field",
+"rustic",
+"civilian life"
+],
+"on": [
+"や",
+"しょ"
+],
+"kun": [
+"の"
+],
+"components": [
+"矛",
+"里",
+"亅"
+]
+},
+{
+"char": "金",
+"jlpt": 5,
+"strokes": 8,
+"meanings": [
+"gold"
+],
+"on": [
+"きん",
+"こん",
+"ごん"
+],
+"kun": [
+"かね",
+"かな",
+"がね"
+],
+"components": [
+"金"
+]
+},
+{
+"char": "銀",
+"jlpt": 4,
+"strokes": 14,
+"meanings": [
+"silver"
+],
+"on": [
+"ぎん"
+],
+"kun": [
+"しろがね"
+],
+"components": [
+"金",
+"艮"
+]
+},
+{
+"char": "長",
+"jlpt": 5,
+"strokes": 8,
+"meanings": [
+"long",
+"leader",
+"superior",
+"senior"
+],
+"on": [
+"ちょう"
+],
+"kun": [
+"なが",
+"おさ"
+],
+"components": [
+"長"
+]
+},
+{
+"char": "開",
+"jlpt": 4,
+"strokes": 12,
+"meanings": [
+"open",
+"unfold",
+"unseal"
+],
+"on": [
+"かい"
+],
+"kun": [
+"ひら",
+"びら",
+"あ"
+],
+"components": [
+"一",
+"門",
+"廾"
+]
+},
+{
+"char": "間",
+"jlpt": 5,
+"strokes": 12,
+"meanings": [
+"interval",
+"space"
+],
+"on": [
+"かん",
+"けん"
+],
+"kun": [
+"あいだ",
+"ま",
+"あい"
+],
+"components": [
+"日",
+"門"
+]
+},
+{
+"char": "院",
+"jlpt": 4,
+"strokes": 10,
+"meanings": [
+"Inst.",
+"institution",
+"temple",
+"mansion",
+"school"
+],
+"on": [
+"いん"
+],
+"kun": [],
+"components": [
+"二",
+"儿",
+"宀",
+"⻖",
+"元"
+]
+},
+{
+"char": "集",
+"jlpt": 4,
+"strokes": 12,
+"meanings": [
+"gather",
+"meet",
+"congregate",
+"swarm",
+"flock"
+],
+"on": [
+"しゅう"
+],
+"kun": [
+"あつ",
+"つど"
+],
+"components": [
+"木",
+"隹"
+]
+},
+{
+"char": "雨",
+"jlpt": 5,
+"strokes": 8,
+"meanings": [
+"rain"
+],
+"on": [
+"う"
+],
+"kun": [
+"あめ",
+"あま",
+"さめ"
+],
+"components": [
+"雨"
+]
+},
+{
+"char": "電",
+"jlpt": 5,
+"strokes": 13,
+"meanings": [
+"electricity"
+],
+"on": [
+"でん"
+],
+"kun": [],
+"components": [
+"雨",
+"田",
+"乙"
+]
+},
+{
+"char": "青",
+"jlpt": 4,
+"strokes": 8,
+"meanings": [
+"blue",
+"green"
+],
+"on": [
+"せい",
+"しょう"
+],
+"kun": [
+"あお"
+],
+"components": [
+"月",
+"青",
+"土",
+"二",
+"亠"
+]
+},
+{
+"char": "音",
+"jlpt": 4,
+"strokes": 9,
+"meanings": [
+"sound",
+"noise"
+],
+"on": [
+"おん",
+"いん",
+"-のん"
+],
+"kun": [
+"おと",
+"ね"
+],
+"components": [
+"音",
+"日",
+"立"
+]
+},
+{
+"char": "題",
+"jlpt": 4,
+"strokes": 18,
+"meanings": [
+"topic",
+"subject"
+],
+"on": [
+"だい"
+],
+"kun": [],
+"components": [
+"貝",
+"目",
+"ハ",
+"日",
+"疋",
+"頁"
+]
+},
+{
+"char": "風",
+"jlpt": 4,
+"strokes": 9,
+"meanings": [
+"wind",
+"air",
+"style",
+"manner"
+],
+"on": [
+"ふう",
+"ふ"
+],
+"kun": [
+"かぜ",
+"かざ"
+],
+"components": [
+"風",
+"冂",
+"虫",
+"ノ"
+]
+},
+{
+"char": "食",
+"jlpt": 5,
+"strokes": 9,
+"meanings": [
+"eat",
+"food"
+],
+"on": [
+"しょく",
+"じき"
+],
+"kun": [
+"く",
+"た",
+"は"
+],
+"components": [
+"食"
+]
+},
+{
+"char": "飯",
+"jlpt": 4,
+"strokes": 12,
+"meanings": [
+"meal",
+"boiled rice"
+],
+"on": [
+"はん"
+],
+"kun": [
+"めし"
+],
+"components": [
+"食",
+"又",
+"厂"
+]
+},
+{
+"char": "飲",
+"jlpt": 4,
+"strokes": 12,
+"meanings": [
+"drink",
+"smoke",
+"take"
+],
+"on": [
+"いん",
+"おん"
+],
+"kun": [
+"の"
+],
+"components": [
+"欠",
+"食"
+]
+},
+{
+"char": "館",
+"jlpt": 4,
+"strokes": 16,
+"meanings": [
+"building",
+"mansion",
+"large building",
+"palace"
+],
+"on": [
+"かん"
+],
+"kun": [
+"やかた",
+"たて"
+],
+"components": [
+"口",
+"食",
+"宀"
+]
+},
+{
+"char": "駅",
+"jlpt": 4,
+"strokes": 14,
+"meanings": [
+"station"
+],
+"on": [
+"えき"
+],
+"kun": [],
+"components": [
+"馬",
+"尸"
+]
+},
+{
+"char": "験",
+"jlpt": 4,
+"strokes": 18,
+"meanings": [
+"verification",
+"effect",
+"testing"
+],
+"on": [
+"けん",
+"げん"
+],
+"kun": [
+"あかし",
+"しるし",
+"ため",
+"ためし"
+],
+"components": [
+"口",
+"人",
+"馬",
+"𠆢"
+]
+},
+{
+"char": "高",
+"jlpt": 5,
+"strokes": 10,
+"meanings": [
+"tall",
+"high",
+"expensive"
+],
+"on": [
+"こう"
+],
+"kun": [
+"たか",
+"だか"
+],
+"components": [
+"口",
+"高",
+"亠",
+"冂"
+]
+},
+{
+"char": "魚",
+"jlpt": 4,
+"strokes": 11,
+"meanings": [
+"fish"
+],
+"on": [
+"ぎょ"
+],
+"kun": [
+"うお",
+"さかな",
+"ざかな"
+],
+"components": [
+"魚",
+"田",
+"灬"
+]
+},
+{
+"char": "鳥",
+"jlpt": 4,
+"strokes": 11,
+"meanings": [
+"bird",
+"chicken"
+],
+"on": [
+"ちょう"
+],
+"kun": [
+"とり"
+],
+"components": [
+"鳥",
+"灬"
+]
+},
+{
+"char": "黒",
+"jlpt": 4,
+"strokes": 11,
+"meanings": [
+"black"
+],
+"on": [
+"こく"
+],
+"kun": [
+"くろ"
+],
+"components": [
+"黒",
+"里",
+"灬"
+]
+}
+]
